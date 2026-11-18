@@ -1,0 +1,25 @@
+flowchart TD
+    subgraph S1["1. Foundations & Motivation"]
+        A["Comparison Model Lower Bound<br/>Omega(n log n) sorting, Omega(log n) pred"] --> B["Real Computers: Word RAM Model<br/>w-bit words, w >= log n, O(1) bitwise & math"]
+        B --> C["Predecessor Problem<br/>S in {0, ..., u-1}, u = 2^w<br/>pred(x) = max{y in S : y < x}"]
+    end
+
+    subgraph S2["2. Divide & Conquer over Universe: van Emde Boas Trees"]
+        C --> D["Two-Level sqrt(u) Blocks<br/>O(sqrt(u)) query"]
+        D --> E["Recursive vEB Trees<br/>u -> sqrt(u) x sqrt(u)<br/>O(log log u) = O(log w) time"]
+        E --> F["The Min Buffer Trick<br/>min not stored in clusters<br/>Guarantees <= 1 recursive call"]
+        F --> G["Space Bottleneck & Hashing<br/>Array vEB: Theta(u) space<br/>Hashed vEB: O(n log w) or O(n) space"]
+    end
+
+    subgraph S3["3. Trie-Based Universe Partitioning & Indirection"]
+        C --> H["Complete Binary Trie over Leaves<br/>Height w = log u"]
+        H --> I["X-Fast Trie Willard 1982<br/>Binary search on prefix levels via Hash Tables<br/>O(log w) query, O(nw) space, O(w) update"]
+        I --> J["Y-Fast Trie Willard 1982<br/>Indirection: Top X-Fast Trie on n/w elements<br/>Bottom Balanced BSTs of size Theta(w)"]
+        J --> K["Optimal Bounds<br/>O(log w) query, O(log w) amortized update<br/>O(n) linear space"]
+    end
+
+    subgraph S4["4. Algorithmic Impact: Sorting Beyond Comparison"]
+        G --> L["O(n log w) Integer Sorting"]
+        K --> L
+        L --> M["Preview: Fusion Trees & min(log w, log_w n)<br/>O(n sqrt(log n)) Sorting"]
+    end

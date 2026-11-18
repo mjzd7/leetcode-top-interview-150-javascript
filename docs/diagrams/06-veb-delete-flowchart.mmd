@@ -1,0 +1,22 @@
+flowchart TD
+    Start(["delete(V, x)"]) --> CheckSingle{"V.min == V.max ?<br/>(Only 1 element in node)"}
+    CheckSingle -- Yes --> ClearNode["V.min = null<br/>V.max = null<br/>Return O(1)"]
+    CheckSingle -- No --> CheckDelMin{"x == V.min ?"}
+    
+    CheckDelMin -- Yes --> FindNewMin["first_cluster = V.summary.min<br/>x = index(first_cluster, V.cluster[first_cluster].min)<br/>V.min = x<br/>(Promote next smallest element to min buffer)"]
+    CheckDelMin -- No --> Proceed
+    FindNewMin --> Proceed["Extract c = high(x), i = low(x)"]
+    
+    Proceed --> RecDelCluster["delete(V.cluster[c], i)<br/>(Recursive delete in cluster)"]
+    RecDelCluster --> CheckClusterNowEmpty{"V.cluster[c].min == null ?<br/>(Cluster became empty!)"}
+    
+    CheckClusterNowEmpty -- Yes --> RecDelSummary["delete(V.summary, c)<br/>(Delete from summary)<br/>Note: Previous cluster delete hit O(1) base case!"]
+    CheckClusterNowEmpty -- No --> CheckDelMax
+    
+    RecDelSummary --> CheckDelMax{"x == V.max ?"}
+    CheckDelMax -- Yes --> UpdateMaxLogic{"V.summary.min == null ?"}
+    UpdateMaxLogic -- Yes --> MaxIsMin["V.max = V.min"]
+    UpdateMaxLogic -- No --> MaxFromSummary["last_cluster = V.summary.max<br/>V.max = index(last_cluster, V.cluster[last_cluster].max)"]
+    CheckDelMax -- No --> Done(["Finish O(log log u)"])
+    MaxIsMin --> Done
+    MaxFromSummary --> Done

@@ -1259,7 +1259,7 @@
       wrap.appendChild(retry);
 
       var restore = document.createElement('button');
-      restore.className = 'ltc-retry ltc-restore';
+      restore.className = 'ltc-restore';
       restore.type = 'button';
       restore.textContent = 'Restore to input';
       restore.setAttribute('aria-label', 'Restore question to input');

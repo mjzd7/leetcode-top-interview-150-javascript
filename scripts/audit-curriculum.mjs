@@ -33,7 +33,7 @@ export const ROOT_DIR = path.resolve(__dirname, '..');
 // document that is not a guide, and the luck ran out: 151 guides, 4 bogus errors.
 // Name the directory instead of relying on every future file happening to match a
 // skip pattern.
-const SKIP_DIRS = new Set(['00-foundations', '24-maang-guides', 'modern-engineer-skills', 'fresher-roadmap', 'mid-level-roadmap', 'scratch', 'test-results', 'playwright-report', 'docs']);
+const SKIP_DIRS = new Set(['00-foundations', '24-maang-guides', 'modern-engineer-skills', 'fresher-roadmap', 'mid-level-roadmap', 'Advanced Algorithms', 'scratch', 'test-results', 'playwright-report', 'docs']);
 const SKIP_FILES = new Set(['_TEMPLATE-subpage.md', '00-INDEX.md']);
 const SKIP_INDEX_PARENTS = new Set(['modern-engineer-skills', 'fresher-roadmap', 'mid-level-roadmap']);
 

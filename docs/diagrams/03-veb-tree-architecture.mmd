@@ -1,0 +1,19 @@
+flowchart TD
+    subgraph V["vEB Node V (Universe u = 16, w = 4, sqrt(u) = 4)"]
+        MinMax["Direct Fields:<br/>V.min (Buffered, NOT in clusters)<br/>V.max (Cached maximum)"]
+        
+        Summary["V.summary: vEB Tree (Universe sqrt(u) = 4)<br/>Tracks which clusters are non-empty"]
+        
+        subgraph Clusters["V.cluster Array of sqrt(u) = 4 vEB Trees (Universe sqrt(u) = 4)"]
+            C0["V.cluster[0]<br/>Universe 4<br/>Keys [0..3]"]
+            C1["V.cluster[1]<br/>Universe 4<br/>Keys [4..7]"]
+            C2["V.cluster[2]<br/>Universe 4<br/>Keys [8..11]"]
+            C3["V.cluster[3]<br/>Universe 4<br/>Keys [12..15]"]
+        end
+        
+        MinMax -.-> Summary
+        Summary -->|tracks non-empty| C0
+        Summary -->|tracks non-empty| C1
+        Summary -->|tracks non-empty| C2
+        Summary -->|tracks non-empty| C3
+    end

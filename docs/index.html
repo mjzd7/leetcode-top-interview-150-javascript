@@ -150,6 +150,10 @@
     .katex { font-size: 1.02em; position: relative; }
     .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.4rem 0; }
     .prose blockquote { border-left: 3px solid var(--accent); padding-left: 1rem; color: var(--muted); margin: 1rem 0; }
+    .prose img { max-width: 100%; height: auto; display: block; margin: 1.25rem auto; border-radius: 0.75rem; border: 1px solid var(--border-soft); }
+    .prose details { border: 1px solid var(--line); border-radius: 0.75rem; padding: 0.85rem 1.1rem; background: var(--canvas-sub); margin: 1rem 0; }
+    .prose details > summary { cursor: pointer; font-weight: 600; color: var(--accent); user-select: none; }
+    .prose details[open] > summary { margin-bottom: 0.75rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--line); }
     .mermaid {
       background: var(--canvas-ins); border: 1px solid var(--border-soft); border-radius: 0.75rem;
       padding: 1.25rem; margin: 1.4rem 0; display: flex; justify-content: center; overflow-x: auto;
@@ -320,13 +324,15 @@
       #sidebar[data-stage="2"] .nav-group-label,
       #sidebar[data-stage="2"] .nav-group-count { display: none; }
       /* At 56px these collapse to unusable slivers, so they go too — including
-         the relative wrapper and `/` keycap badge around #searchInput. */
+         the progress ring, search wrapper, and difficulty filters. */
+      #sidebar[data-stage="2"] #ringSvg,
+      #sidebar[data-stage="2"] #ringBlock,
       #sidebar[data-stage="2"] #navSearchWrapper,
       #sidebar[data-stage="2"] #searchInput,
-      #sidebar[data-stage="2"] #searchInput + kbd,
-      #sidebar[data-stage="2"] div:has(> #searchInput),
       #sidebar[data-stage="2"] #difficultyFilters,
-      #sidebar[data-stage="2"] .mod-bar { display: none !important; }
+      #sidebar[data-stage="2"] .mod-bar {
+        display: none !important;
+      }
       /* 16px of padding plus the 12px flex gap pushed the 32px collapse button
          to x=28..60 inside a 56px rail, so it hung 4px over the content edge.
          Match both :first-child and #ltNavResizer + div so the resizer node
@@ -334,8 +340,10 @@
       #sidebar[data-stage="2"] #sidebarHeader,
       #sidebar[data-stage="2"] > div:first-child,
       #sidebar[data-stage="2"] > #ltNavResizer + div {
+        display: flex !important;
+        flex-direction: column !important;
         padding: 12px 0 10px 0;
-        gap: 6px;
+        gap: 8px;
         align-items: center;
         justify-content: center;
       }
@@ -343,9 +351,10 @@
          block gone the button is the row's only child, so it centres on the
          icon column's line instead of starting at the rail's left edge. */
       #sidebar[data-stage="2"] #sidebarHeader > div:first-child,
-      #sidebar[data-stage="2"] > div:first-child > div,
-      #sidebar[data-stage="2"] > #ltNavResizer + div > div {
+      #sidebar[data-stage="2"] > div:first-child > div:first-child,
+      #sidebar[data-stage="2"] > #ltNavResizer + div > div:first-child {
         width: 100%;
+        display: flex !important;
         justify-content: center;
         gap: 0;
       }
@@ -1250,7 +1259,7 @@ body[data-resizing] * { user-select: none !important; }
       text-underline-offset: 2px; font-weight: 600; white-space: nowrap;
     }
     .ltc-gate a:hover { color: #D6FF63; }
-    .ltc-retry {
+    .ltc-retry, .ltc-restore {
       align-self: flex-start; margin-top: 0.3rem;
       border: 1px solid rgba(200, 250, 75, 0.35); background: rgba(200, 250, 75, 0.07);
       color: var(--accent); border-radius: 0.5rem; padding: 0.3rem 0.65rem;
@@ -1757,6 +1766,7 @@ body[data-resizing] * { user-select: none !important; }
       'MAANG GUIDES': 2,
       'FRESHER ROADMAP': 3,
       'MID-LEVEL ROADMAP': 4,
+      'ADVANCED ALGORITHMS': 6,
     };
     const catOrderKey = (cat) => (cat in CATEGORY_ORDER ? CATEGORY_ORDER[cat] : 5);
     DATA.sort((a, b) => catOrderKey(a.category) - catOrderKey(b.category));
@@ -1774,7 +1784,8 @@ body[data-resizing] * { user-select: none !important; }
       'MAANG GUIDES',
       'MODERN ENGINEER SKILLS',
       'FRESHER ROADMAP',
-      'MID-LEVEL ROADMAP'
+      'MID-LEVEL ROADMAP',
+      'ADVANCED ALGORITHMS'
     ]);
     function isQuestionCategory(cat) {
       return cat && !NON_QUESTION_CATEGORIES.has(cat.category);
@@ -1834,6 +1845,7 @@ body[data-resizing] * { user-select: none !important; }
       'DIVIDE CONQUER': '<path d="M12 3v5M12 8L5.5 15M12 8l6.5 7"/><circle cx="5.5" cy="18" r="2"/><circle cx="18.5" cy="18" r="2"/><path d="M4 21.5h16"/>',
       'BIT MANIPULATION': '<path d="M6 4v16M11 4v16M16 4v16M21 4v16"/><path d="M3.5 8.5h5M8.5 15.5h5M13.5 8.5h5M18.5 15.5h5"/>',
       'KADANES ALGORITHM': '<path d="M3 17l4.5-6 4 3.5L21 6"/><path d="M15.5 6H21v5.5"/>',
+      'ADVANCED ALGORITHMS': '<path d="M4 19L10 5l6 14M6.5 14h7M16 12h4M18 10v4"/>',
     };
     const catIcon = (cat) =>
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" '
@@ -1844,7 +1856,7 @@ body[data-resizing] * { user-select: none !important; }
        problems keep their own LeetCode number, which a reader already knows.
        The 25 non-problem rows would collide with problems 1..4 on a bare leading
        digit, so they get a letter that says which kind of guide they are. */
-    const PRIMER_CODE = { 'FOUNDATIONS': 'P', 'MAANG GUIDES': 'G', 'MODERN ENGINEER SKILLS': 'S', 'FRESHER ROADMAP': 'F', 'MID-LEVEL ROADMAP': 'M' };
+    const PRIMER_CODE = { 'FOUNDATIONS': 'P', 'MAANG GUIDES': 'G', 'MODERN ENGINEER SKILLS': 'S', 'FRESHER ROADMAP': 'F', 'MID-LEVEL ROADMAP': 'M', 'ADVANCED ALGORITHMS': 'A' };
     const guideCode = (entry, indexInCategory) => {
       const cat = entry.category;
       const letter = PRIMER_CODE[cat];
@@ -1854,7 +1866,7 @@ body[data-resizing] * { user-select: none !important; }
       }
       if (cat === 'MAANG GUIDES') return maangCode(entry.item);
       const own = new RegExp('^\\s*(?:' + letter + ')?(\\d{1,2})\\s*(?:[.)]|—)').exec(entry.item.title);
-      if (own) return letter + own[1];
+      if (own) return letter + Number(own[1]);
       return letter;
     };
     /* MAANG's five guides carry no number in their titles, so the letter alone
@@ -2703,7 +2715,7 @@ body[data-resizing] * { user-select: none !important; }
       crumbRow.classList.add('hidden');
       crumbRow.classList.remove('flex');
       articleHead.innerHTML = '';
-      const ROADMAP_CATS = new Set(['MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP']);
+      const ROADMAP_CATS = new Set(['MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'ADVANCED ALGORITHMS']);
       const problemTracks = DATA.filter(c => c.category !== 'FOUNDATIONS' && c.category !== 'MAANG GUIDES' && !ROADMAP_CATS.has(c.category));
       const trackCount = problemTracks.length;
       const problemCount = problemTracks.reduce((n, c) => n + c.items.length, 0);
@@ -2813,6 +2825,11 @@ body[data-resizing] * { user-select: none !important; }
         '<div class="grid sm:grid-cols-2 gap-2.5 my-4">' +
           guideCard('architecture-spec', 'System Architecture &amp; ADRs', '15 Technical Decisions &amp; Governance', 'QuickJS WASM sandbox, zero-dependency vanilla DOM, 240Hz Euler spring cursor, and delimiter-fenced Edge AI streaming.') +
           guideCard('edge-cases-matrix', 'Edge-Case Verification Matrix', '24-Chapter Exhaustive Test Coverage', '828 curriculum assertions, 395 chat security assertions, 64 sandbox judge assertions, and AST execution traces.') +
+        '</div>' +
+        '<h2 id="sec-adv-alg">Advanced Algorithms · Harvard CS 224</h2>' +
+        '<p>Beyond comparison-based limits: graduate-level lecture notes, blackboard frame captures, flowcharts, and formal proofs from Prof. Jelani Nelson’s Harvard CS 224 course:</p>' +
+        '<div class="grid sm:grid-cols-1 gap-2.5 my-4">' +
+          guideCard('Advanced Algorithms_01-Lecture-01-Word-RAM-Predecessor-vEB-Trees-and-Y-Fast-Tries', 'Lecture 01 · Harvard CS 224', 'Word RAM, Predecessor Problem, van Emde Boas Trees &amp; Y-Fast Tries', 'Breaking Ω(n log n) sorting and Ω(log n) search via w-bit Word RAM operations, vEB unstored-min recursion, X-Fast Tries, and Y-Fast Trie indirection.') +
         '</div>';
       enhanceCodeBlocks();
       renderPrevNext();

@@ -25,9 +25,11 @@ const GUIDE_DIRS = [
   { dir: 'docs/modern-engineer-skills', category: 'MODERN ENGINEER SKILLS', pattern: 'Modern Engineer Skills' },
   { dir: 'docs/fresher-roadmap', category: 'FRESHER ROADMAP', pattern: 'Fresher Roadmap' },
   { dir: 'docs/mid-level-roadmap', category: 'MID-LEVEL ROADMAP', pattern: 'Mid-level Roadmap' },
+  { dir: 'Advanced Algorithms', category: 'ADVANCED ALGORITHMS', pattern: 'Harvard CS 224 · Advanced Algorithms' },
 ];
 // Portal-internal files inside the guide dirs (never curriculum items).
 const GUIDE_SKIP_FILES = new Set(['_TEMPLATE-subpage.md', '00-INDEX.md', '00-IA-PLAN.md']);
+const SUBDIR_SKIP = new Set(['node_modules', 'scripts', 'docs', 'diagrams', 'transcripts', 'video-assets']);
 
 function stripFrontmatter(rawContent) {
   return rawContent.replace(/^---\n[\s\S]*?\n---\n/, '');
@@ -39,7 +41,7 @@ function scanDirectory(dir, categoryName) {
 
   for (const entry of entries) {
     if (entry.isDirectory()) {
-      if (!entry.name.startsWith('.') && entry.name !== 'node_modules' && entry.name !== 'scripts' && entry.name !== 'docs') {
+      if (!entry.name.startsWith('.') && !SUBDIR_SKIP.has(entry.name)) {
         const subCatName = entry.name.replace(/^\d+-/, '').replace(/-/g, ' ').toUpperCase();
         scanDirectory(path.join(dir, entry.name), subCatName);
       }
@@ -106,15 +108,27 @@ for (const g of GUIDE_DIRS) {
 // 4. FRESHER ROADMAP
 // 5. MID-LEVEL ROADMAP
 // 6. Question categories in track order (01-array-string .. 23-kadanes-algorithm)
+// 7. ADVANCED ALGORITHMS (last option after all 150 questions)
 const CATEGORY_ORDER = {
   'FOUNDATIONS': 0,
   'MODERN ENGINEER SKILLS': 1,
   'MAANG GUIDES': 2,
   'FRESHER ROADMAP': 3,
   'MID-LEVEL ROADMAP': 4,
+  'ADVANCED ALGORITHMS': 6,
 };
 const orderKey = (name) => (name in CATEGORY_ORDER ? CATEGORY_ORDER[name] : 5);
 curriculum.sort((a, b) => orderKey(a.category) - orderKey(b.category));
+
+// Copy Advanced Algorithms visual assets (diagrams/ and video-assets/) into docs/ so
+// relative links inside lecture notes resolve cleanly in the static web portal.
+for (const assetSubdir of ['diagrams', 'video-assets']) {
+  const srcAssetDir = path.join(ROOT_DIR, 'Advanced Algorithms', assetSubdir);
+  const destAssetDir = path.join(DOCS_DIR, assetSubdir);
+  if (fs.existsSync(srcAssetDir)) {
+    fs.cpSync(srcAssetDir, destAssetDir, { recursive: true });
+  }
+}
 
 // Architecture & Decisions + Verification Matrix Ingestion
 const archSpecPath = path.join(DOCS_DIR, 'PROJECT_ARCHITECTURE_AND_DECISIONS.md');

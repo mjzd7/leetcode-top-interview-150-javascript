@@ -1,0 +1,13 @@
+flowchart LR
+    subgraph Word["Machine Word: w bits (Universe u = 2^w)"]
+        direction LR
+        High["High Half: c = high(x)<br/>w/2 bits<br/>c = x >> (w/2) = floor(x / sqrt(u))"]
+        Low["Low Half: i = low(x)<br/>w/2 bits<br/>i = x & (sqrt(u) - 1) = x mod sqrt(u)"]
+    end
+
+    High --> Cluster["Cluster Index c<br/>Determines which vEB sub-tree contains x"]
+    Low --> Offset["Intra-Cluster Offset i<br/>The key inserted into V.cluster[c]"]
+    
+    Reconstruct["Reconstruction Formula<br/>x = index(c, i) = (c << (w/2)) | i = c * sqrt(u) + i"]
+    Cluster --> Reconstruct
+    Offset --> Reconstruct

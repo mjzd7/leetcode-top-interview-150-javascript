@@ -23,6 +23,26 @@ import { buildChatRequest, DEFAULT_MODEL } from './_lib/chat-prompt.mjs';
 import { checkOrigin, rateLimit, clientIp, allowedOrigins, SIGNED_IN_RATE_LIMIT, DAILY_RATE_LIMIT, DAILY_RATE_WINDOW_MS, DAY_PREFIX } from './_lib/chat-security.mjs';
 import { MAX_COMPLETION_TOKENS, MAX_TOOL_ROUNDS, MAX_TOOL_RESULT_TOKENS, completionParams, unknownModelHint, countTokens } from './_lib/chat-tokens.mjs';
 import { availableTools, createToolBudget, runTool } from './_lib/chat-tools.mjs';
+import { createOutputGuard } from './_lib/chat-output-guard.mjs';
+import {
+  computeScopeKey,
+  lookupCache,
+  storeCache,
+  resetSemanticCache,
+} from './_lib/cache/semantic-cache.mjs';
+import {
+  createTraceRecord,
+  flushTrace,
+  estimateCostUsd,
+} from './_lib/telemetry/tracing.mjs';
+import {
+  getCircuit,
+  getCircuitState,
+  resetGateway,
+  resolveCandidateProviders,
+  resolvePrimaryKeys,
+  createClient,
+} from './_lib/gateway/llm-gateway.mjs';
 import { getSession } from './_lib/session.mjs';
 
 /** Vercel platform limit for this function. Streaming needs headroom. */
@@ -124,6 +144,10 @@ export function formatToolStatus(call) {
     const q = typeof args.query === 'string' ? args.query.trim().slice(0, 40) : '';
     return q ? `Searching guides for "${q}"…` : 'Searching guides…';
   }
+  if (name === 'verify_js_code') {
+    const slug = typeof args.problemSlug === 'string' ? args.problemSlug.trim() : '';
+    return slug ? `Verifying JS code for "${slug}" in QuickJS sandbox…` : 'Verifying JS code in QuickJS sandbox…';
+  }
   if (name === 'web_search') {
     const q = typeof args.query === 'string' ? args.query.trim().slice(0, 40) : '';
     return q ? `Searching the web for "${q}"…` : 'Searching the web…';
@@ -194,6 +218,8 @@ async function providerClient() {
 export function resetProviderClient() {
   keyPool = null;
   keyIndex = 0;
+  resetGateway();
+  resetSemanticCache();
 }
 
 function readBody(req) {
@@ -344,6 +370,42 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'Could not assemble the request' });
   }
 
+  // Check context-scoped semantic cache before initiating provider streaming
+  const scopeKey = computeScopeKey({
+    corpusHash: 'invariant-150-v3',
+    pageTitle: typeof pageTitle === 'string' ? pageTitle : '',
+    pageCategory: typeof pageCategory === 'string' ? pageCategory : '',
+    pageContext: typeof pageContext === 'string' ? pageContext : '',
+    history: messages,
+  });
+
+  const cached = await lookupCache(scopeKey, last.content);
+  if (cached.status === 'HIT') {
+    res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
+    res.setHeader('Cache-Control', 'no-store, no-transform');
+    res.setHeader('Connection', 'keep-alive');
+    res.setHeader('X-Accel-Buffering', 'no');
+    res.setHeader('X-Cache', 'HIT');
+    res.status(200);
+    res.flushHeaders?.();
+    res.write(`data: ${JSON.stringify({ choices: [{ index: 0, delta: { content: cached.answer }, finish_reason: 'stop' }] })}\n\n`);
+    res.write('data: [DONE]\n\n');
+    res.end();
+    log('chat.cache_hit', { ip, scopeKey, tier: cached.tier, similarity: cached.similarity });
+    const trace = createTraceRecord({
+      ip,
+      authenticated: Boolean(session),
+      pageScope: { title: pageTitle, category: pageCategory },
+      cache: { status: 'HIT', tier: cached.tier, similarity: cached.similarity },
+      tokens: { promptTokens: prepared.meta?.totalTokens ?? 0, completionTokens: 0 },
+      startedAt,
+      endedAt: Date.now(),
+    });
+    await flushTrace(trace);
+    return;
+  }
+  res.setHeader('X-Cache', 'MISS');
+
   // Stream is authoritative only from here on: no JSON responses past this line.
   res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
   res.setHeader('Cache-Control', 'no-store, no-transform');
@@ -489,6 +551,7 @@ export default async function handler(req, res) {
 
     /** index -> { id, name, args } accumulated across deltas. */
     const calls = new Map();
+    const outputGuard = createOutputGuard();
     let released = false;
     let turnText = '';
     // Upstream says how a turn ended on its LAST payload line. `length` means the
@@ -591,8 +654,28 @@ export default async function handler(req, res) {
           if (typeof delta?.content === 'string' && delta.content) {
             released = true;
             turnText += delta.content;
+            const guarded = outputGuard.push(delta.content);
+            if (guarded) {
+              if (guarded === delta.content) {
+                res.write(`data: ${line}\n\n`);
+              } else {
+                const guardedLine = JSON.stringify({
+                  ...parsed,
+                  choices: [{ ...(choice || {}), delta: { ...(delta || {}), content: guarded } }],
+                });
+                res.write(`data: ${guardedLine}\n\n`);
+              }
+            }
+          } else if (released) {
+            res.write(`data: ${line}\n\n`);
           }
-          if (released) res.write(`data: ${line}\n\n`);
+        }
+      }
+
+      if (released) {
+        const flushed = outputGuard.flush();
+        if (flushed && !res.writableEnded) {
+          res.write(`data: ${JSON.stringify({ choices: [{ index: 0, delta: { content: flushed } }] })}\n\n`);
         }
       }
     } catch (e) {
@@ -774,7 +857,37 @@ export default async function handler(req, res) {
       res.write('data: [DONE]\n\n');
       res.end();
     }
+    if (totalStreamedText && stats.finishReason === 'stop' && !truncatedAnswer) {
+      await storeCache(scopeKey, last.content, totalStreamedText, {
+        finishReason: stats.finishReason,
+        truncatedAnswer,
+        assistantContent: totalStreamedText,
+        toolErrors: stats.toolsUsed.filter((t) => t.endsWith('!')).length,
+        usedWebTools: stats.toolsUsed.some((t) => t.includes('web') || t.includes('fetch')),
+      });
+    }
     const outputTokens = await countTokens(totalStreamedText, model);
+    const trace = createTraceRecord({
+      ip,
+      authenticated: Boolean(session),
+      pageScope: {
+        title: typeof pageTitle === 'string' ? pageTitle : '',
+        category: typeof pageCategory === 'string' ? pageCategory : '',
+      },
+      cache: { status: 'MISS' },
+      gateway: { model, attempts: stats.rounds || 1 },
+      tools: {
+        count: stats.toolCalls,
+        names: stats.toolsUsed,
+      },
+      tokens: {
+        promptTokens: prepared?.meta?.totalTokens ?? 0,
+        completionTokens: outputTokens,
+      },
+      startedAt,
+      endedAt: Date.now(),
+    });
+    await flushTrace(trace);
     log('chat.completed', {
       ip,
       scope: ipLimit.scope,

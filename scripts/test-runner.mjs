@@ -2051,7 +2051,7 @@ function collectProblemFiles() {
   // needed no entry while every markdown file in it matched a skip name — the
   // walk passed by luck, and the guide-quality rubric is a real document that is
   // not a guide.
-  const SKIP_DIRS = new Set(['00-foundations', '24-maang-guides', 'modern-engineer-skills', 'fresher-roadmap', 'mid-level-roadmap', 'scratch', 'test-results', 'playwright-report', 'docs']);
+  const SKIP_DIRS = new Set(['00-foundations', '24-maang-guides', 'modern-engineer-skills', 'fresher-roadmap', 'mid-level-roadmap', 'Advanced Algorithms', 'scratch', 'test-results', 'playwright-report', 'docs']);
   const SKIP_FILES = new Set(['_TEMPLATE-subpage.md', '00-INDEX.md']);
   const SKIP_INDEX_PARENTS = new Set(['modern-engineer-skills', 'fresher-roadmap', 'mid-level-roadmap']);
   function scan(dir) {

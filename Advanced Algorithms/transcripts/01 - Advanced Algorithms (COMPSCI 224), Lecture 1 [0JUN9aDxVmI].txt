@@ -1,0 +1,1101 @@
+Title: Advanced Algorithms (COMPSCI 224), Lecture 1
+Video ID: 0JUN9aDxVmI
+URL: https://www.youtube.com/watch?v=0JUN9aDxVmI
+Snippets: 1087
+================================================================================
+
+--- TIMESTAMPED TRANSCRIPT ---
+
+[00:00] JELANI NELSON: So this is CS224, Advanced Algorithms.
+[00:05] My name is Jelani Nelson.
+[00:12] And we have a TF, who's in the back.
+[00:15] It's Jeffery with his hand up.
+[00:25] If you want to contact us, you should email
+[00:30] cs224-f-14-staff@cs.harvard.edu.
+[00:40] Also, there's a yellow sheet of paper that's going around.
+[00:44] You should fill it out.
+[00:47] Let's see, what else should I say?
+[00:49] And there's a course website, so I
+[00:52] won't bother writing the URL of the course website on the board.
+[00:55] Just Google the course or Google my name,
+[00:57] and it's linked from my website.
+[01:01] One thing I will say about the course website
+[01:03] is we have a mailing list.
+[01:06] So please go to the website and sign up.
+[01:09] Put yourself on the mailing list.
+[01:12] Before I get started with things,
+[01:15] I guess I'll tell you some logistical things
+[01:18] about the course.
+[01:19] Then I'll tell you what the course--
+[01:21] what the goals of the course are, and then I'll
+[01:24] start on something.
+[01:26] So logistics-- oh, wait, I completely did it backwards.
+[01:41] So there are three components to this course in terms of grading.
+[01:45] One is scribing.
+[01:49] And this is 10% of your grade.
+[01:53] Basically, you just do it, and you get the 10%
+[01:56] So there's no textbook for this course.
+[01:59] Students will take turns taking notes on what I say in lecture.
+[02:03] And the course is recorded, so you can go back over the lecture
+[02:07] and see anything you missed and then
+[02:09] basically write up some lecture notes in LaTeX
+[02:14] describing the lecture.
+[02:16] And there's a template on the website, a LaTeX template
+[02:19] to use.
+[02:20] Two is P sets.
+[02:24] That's 60% of your grade.
+[02:27] OK, and the third one is a final project,
+[02:34] which is the remaining 30%, And that's just written.
+[02:39] So there are details on the website about the final project.
+[02:42] You do it the last day of reading period.
+[02:44] You submit your project, and I grade it.
+[02:50] So let's, see final project--
+[02:53] so there's a proposal for your final project.
+[02:59] It's on the website, but I think it's October 30.
+[03:03] And then project due last day of reading period.
+[03:18] So yeah, I'll read through the proposals
+[03:22] and make sure I like the idea of the project
+[03:24] and give you feedback regarding it.
+[03:26] And then you spend the last six weeks
+[03:28] working on the project, roughly six weeks.
+[03:32] Let's see what else.
+[03:34] P sets-- all P sets should be LaTeXed,
+[03:39] and you submit them by email.
+[03:42] And also P sets have page limits, meaning your P set
+[03:47] should not be longer than the specified page limit
+[03:49] to avoid people just typing mindlessly if they don't the
+[03:57] answer to a problem.
+[03:59] Actually, brief solutions are appreciated.
+[04:03] There's one part of the course that--
+[04:07] so we'll see how many people actually stay in this class.
+[04:10] Right now, it looks like a lot, but it's shopping period.
+[04:14] Depending on the final size of the class--
+[04:16] or actually, this will most likely happen.
+[04:19] Students will also take turns being graders.
+[04:23] You probably only have to do it once during the semester,
+[04:25] but a team of maybe three to four or some number of students
+[04:29] together with the TF will meet once a week or once per P
+[04:34] set and do--
+[04:35] and grade that P set.
+[04:36] OK, so that's a required part of the class.
+[04:43] Students have to be graders at least once.
+[04:56] And these things are first come, first serve.
+[04:59] And you have to describe at least once, possibly twice
+[05:01] if the class gets very small.
+[05:03] These things are first come first, serve.
+[05:05] So if there's a date that you really
+[05:07] want-- you know you'll be available to scribe,
+[05:10] for example, then sign up right away before it gets taken.
+[05:12] Also, scribe notes are due the following day,
+[05:15] so you have a little more than 24 hours
+[05:18] to scribe your lecture notes.
+[05:20] They're due 9:00 PM on the following day.
+[05:23] And is there something I wanted to say about that?
+[05:28] Yeah, I mean, I know it's a short amount of time,
+[05:31] so just do the best job you can.
+[05:32] And then I might make a pass over them
+[05:35] myself and make some edits.
+[05:37] OK, good.
+[05:40] So I think that's all I want to say about logistics.
+[05:44] Any questions about that?
+[05:47] STUDENT: May I suggest having the lecture
+[05:50] notes in some sort of Git repository or something so we
+[05:52] can see changes and change them after the fact
+[05:55] rather than just putting PDFs on the website.
+[05:59] Seems more sensible.
+[06:00] JELANI NELSON: I'll put them in.
+[06:03] Maybe talk to me afterward because I-- yeah.
+[06:05] And-- Anything else?
+[06:09] Yeah.
+[06:09] STUDENT: Only a subset of students
+[06:11] will be scribing each lecture, or everyone scribes
+[06:13] every lecture?
+[06:15] JELANI NELSON: One person will be the scribe for that lecture.
+[06:18] Actually, yeah, I need a scribe for today.
+[06:20] Who thinks that they're going to be in this class for sure
+[06:23] and is willing to scribe today's lecture?
+[06:26] OK, good.
+[06:31] Any other questions?
+[06:40] Good, so this is Advanced Algorithms.
+[06:44] Who has taken CS 124 or some form of algorithms course
+[06:47] before this?
+[06:50] OK, a lot, most people, I guess.
+[06:53] So I guess the main difference between CS124 and CS224--
+[07:00] well, well, first of all, I guess algorithms is very broad.
+[07:03] So even though 124 was a whole semester of algorithms,
+[07:06] we didn't see all there is to about algorithms,
+[07:10] even in terms of topics.
+[07:12] So in 224, we'll see some models for analyzing efficiency
+[07:17] or some measures of efficiency or models of algorithms
+[07:20] that we didn't see in 124.
+[07:23] Also, I guess it will be more theory focused.
+[07:27] There won't be any programming assignments,
+[07:29] although for the final project, you
+[07:30] can do an implementation project that's described on the website,
+[07:34] but the D sets will be purely just written--
+[07:37] written P sets, no programming.
+[07:44] What else do I want to say?
+[07:49] So I guess the goals of this course--
+[07:57] I guess they're what you would expect--
+[08:02] increased ability to analyze and create algorithms.
+[08:17] We're going to see lots of different techniques
+[08:19] in this class for analyzing algorithms,
+[08:21] some of-- many of which were not in 124, and also modeling,
+[08:29] creating-- so looking at different models.
+[08:42] We're seeing inspiration for models,
+[08:44] looking at different models within which
+[08:49] to analyze algorithms.
+[08:53] So in 124, we usually just looked at, say, running time,
+[08:57] and running time, we didn't, I guess, really ever define it.
+[09:00] It was just the number of steps of the algorithm.
+[09:02] And we also looked at memory, minimizing the amount of memory
+[09:05] used by the algorithm.
+[09:06] But here there will be other parameters
+[09:08] that we'll look at as well.
+[09:15] So I think I'm just going to get started.
+[09:21] And I used the wrong board first.
+[09:29] So speaking of models, so who here has seen sorting?
+[09:39] OK, good.
+[09:39] That's what I expected.
+[09:41] Who here knows that you can't n numbers faster than n log n?
+[09:47] So that's actually-- I lied to you.
+[09:54] You can n numbers faster than n log n.
+[09:56] OK, so today and the next lecture,
+[09:59] we're going to see something.
+[10:00] We're not going to do the full sorting algorithm.
+[10:02] But we're going to look at a related problem, a data
+[10:04] structural problem, which is a predecessor.
+[10:11] We'll look at the static predecessor problem.
+[10:14] We say static predecessor problem.
+[10:23] So this is a data structural problem.
+[10:27] So the data structure represents a set, S of items x1 up to xn.
+[10:52] And we support one kind of query,
+[11:04] which is predecessor of x.
+[11:10] Predecessor of x is the max element which is less than x,
+[11:19] or let me say predecessor of z is the maximum of x and S.
+[11:27] Let me write it like this.
+[11:28] The maximum x and S such that x is less than z.
+[11:44] We want low space and fast query.
+[11:55] And this word predecessor, you see why that's there.
+[11:58] Static, in data structure speak, static just
+[12:02] means that the set S of items doesn't change.
+[12:05] If you had said a dynamic data structure problem,
+[12:07] like dynamic predecessor, you would also
+[12:09] support the insertion and deletion of items.
+[12:13] We'll also look at--
+[12:15] so static versus dynamic.
+[12:21] Static, no insertions, dynamic insertions.
+[12:40] OK, so what's one way someone knows
+[12:46] how to solve a dynamic or static predecessor quickly using,
+[12:54] say, linear space?
+[13:06] STUDENT: You just store the numbers in a binary search.
+[13:09] JELANI NELSON: In a binary search tree, or store
+[13:10] the numbers in two binary search trees.
+[13:12] STUDENT: Binary search.
+[13:12] JELANI NELSON: Yeah.
+[13:14] So an example solution that works--
+[13:25] store numbers sorted and then do binary search.
+[13:37] Is this static or dynamic?
+[13:39] STUDENT: Static.
+[13:40] JELANI NELSON: OK.
+[13:41] So this is static.
+[13:42] And what's the query time?
+[13:43] STUDENT: Log n.
+[13:44] JELANI NELSON: Log n.
+[13:45] And what if you wanted log n dynamic query time?
+[13:53] STUDENT: Some sort of balanced tree.
+[13:55] JELANI NELSON: Yeah, so.
+[13:59] log n-- so a log n dynamic query using a balanced BST--
+[14:11] say like a red-black tree or something.
+[14:19] And the second solution also supports log n for updates,
+[14:22] for insertions and deletions.
+[14:28] I mean, this is not Shayna?
+[14:36] No?
+[14:37] OK.
+[14:39] This is not usually the way people teach
+[14:42] sorting algorithms at first.
+[14:44] But I claim that if you have such a solution
+[14:47] to dynamic predecessor, then you can get--
+[14:54] and let's say all the numbers are distinct.
+[14:56] You can get a fast sorting algorithm.
+[15:00] So what do you do to get a fast sorting algorithm using
+[15:02] dynamic predecessor?
+[15:04] You first go through in linear time your input
+[15:09] and find the maximum, and then you go through the input
+[15:12] again and just insert them all into a predecessor data
+[15:16] structure.
+[15:18] And then now you output the max.
+[15:19] You compute its predecessor.
+[15:21] Now you have the second biggest compute its predecessor,
+[15:23] et cetera, and you'll retrieve all the items in sorted order.
+[15:26] So you've just sorted the elements
+[15:27] using a dynamic predecessor data structure.
+[15:31] And what I'm going to show you today,
+[15:33] and as well as Thursday, is a faster, dynamic predecessor,
+[15:38] faster than log n.
+[15:40] So actually, I won't exactly show you that.
+[15:44] Today, I'll show you.
+[15:47] I'll show you two data structures, one of which
+[15:52] is dynamic, and the other, I'll show you the static version.
+[15:54] It can be made dynamic, but it's more complicated.
+[15:57] I'll just show you the basic ideas
+[15:59] to get the static data structure.
+[16:00] But I promise I'll give you a reference that shows you
+[16:03] it can be made dynamic.
+[16:04] And if you use those data structures,
+[16:06] you can beat-- you can beat n log n for sorting.
+[16:11] OK, but some people raise their hand
+[16:13] when they said that they knew that sorting couldn't
+[16:15] be done faster than n log n.
+[16:18] So for the people who said they knew sorting
+[16:21] can't be done faster than n log n,
+[16:23] what assumption are you making about the sorting algorithm?
+[16:31] Comparison-- it's comparison sort.
+[16:32] It's comparison-based sorting, which means you have n items.
+[16:36] And in each step, your algorithm is allowed to choose two items
+[16:40] and compare them.
+[16:41] And based on the results of the comparison,
+[16:43] it can make further comparisons.
+[16:44] OK, but that's not how real computers work.
+[16:49] So when you code in C, first of all, all the input numbers
+[16:55] are integers, let's say, or floats.
+[16:57] They're something that fit in some, say, 32 or 64-bit word.
+[17:02] And you can do bitwise XOR and bit shifting
+[17:04] and all kinds of other operations
+[17:06] which are not just comparison and multiplication.
+[17:08] So that inspires the word-RAM model.
+[17:24] So items are integers in the range from 0, 1, up to 2
+[17:36] to the w minus 1, and W is the word size.
+[17:49] And the universe size u is 2 to the W. That's 2 to the w minus 1
+[17:54] it's 2 to the W minus 1.
+[17:57] And we also assume--
+[18:02] also assume that pointers fit in a word.
+[18:22] So for the last assumption, if you have a data structure that's
+[18:26] storing n items, presumably--
+[18:33] presumably your data structure is using at least n space
+[18:36] to even remember what the items were.
+[18:38] So we know that space is at least n.
+[18:45] And if a pointer fits in a word, well, a pointer
+[18:49] is what, an address into our space.
+[18:51] So W should be at least log of the space, which we just
+[18:58] said is at least log n.
+[19:01] So we're always going to assume that our word size
+[19:05] W is at least log n.
+[19:10] And what I'm going to show you today
+[19:12] and on Thursday are two different predecessor data
+[19:15] structures that get different bounds.
+[19:18] One is going to be better when W is small, like closer to log n.
+[19:21] One is going to be better when W is very large.
+[19:25] So two data structures.
+[19:36] So one is the--
+[19:41] it's called the van--
+[19:44] well, that's the lowercase--
+[19:47] van Emde Boas trees.
+[19:56] This is from what year?
+[19:58] Somewhere sometime in the '70s.
+[20:06] So I'll frequently put the conference or journal
+[20:13] name in the year.
+[20:14] So this is for the scribes.
+[20:17] And this is due to van Emde Boas.
+[20:23] And if you Google it, you'll find a reference.
+[20:24] So please put a reference in the scribe notes.
+[20:29] And what this gets is update this dynamic,
+[20:38] so it supports updates.
+[20:40] Update and query are both going to be log W time.
+[20:51] And the second thing that I'm going to cover, and it's--
+[20:58] and we're going to show also that-- well, let me
+[21:00] say something else.
+[21:02] The unfortunate thing, though, is going to be that the space--
+[21:07] the space is going to be u.
+[21:12] I like linear space independent of the universe size.
+[21:16] Imagine if you have a 64-bit machine.
+[21:18] U is 2 to the 64.
+[21:20] So I don't want to use to the 64 space ever.
+[21:26] And we'll see that this can be made theta n with randomization.
+[21:44] And we'll also see a related data structure called y-fast--
+[21:51] y-fast trees, tries, which get the same bounds.
+[22:03] And this is due to Willard in IPL 83.
+[22:15] So, originally, van Emde Boas and his paper
+[22:17] didn't get linear space, but the move
+[22:23] from u-space to linear space is going to turn out
+[22:25] to be pretty simple.
+[22:42] And the second data structure we're going to see--
+[22:46] so this is the one that can be made dynamic.
+[22:48] But I'm only going to present the static version in class.
+[22:51] Otherwise, it gets too complicated.
+[22:53] These are fusion trees.
+[23:02] And this is due to Fredman and Willard.
+[23:10] I believe in JCSS '93.
+[23:16] And these support query in time log base W of n.
+[23:31] And it's also linear space.
+[23:35] So already, this beats binary search trees.
+[23:38] If W is at least log n, log--
+[23:42] remember log base W of n is the same thing as log n over log W.
+[23:46] So this is never going to be more than log n over log log n.
+[23:53] But of course, we could choose--
+[23:55] if we know W, I mean, we know the machine
+[23:57] that we're coding on.
+[23:58] If we know W, we can choose the better
+[24:01] of fusion, trees and let's say, van Emde Boas
+[24:04] trees or y-fast trees.
+[24:06] So that implies that we can achieve the min of log W
+[24:16] and log base W of n.
+[24:23] And the min of this is--
+[24:31] if we want to maximize this expression,
+[24:34] we'll do it when these two things are equal,
+[24:37] which means log W equals log n over log W, which
+[24:41] means log n is the square of log W.
+[24:47] So this will be always at most square root log n.
+[25:01] OK, good.
+[25:03] And I mentioned that this can be made dynamic.
+[25:05] So in particular, that means you can sort in time n times
+[25:08] the square root of log n.
+[25:13] Things that I won't cover in this class--
+[25:18] this implies with dynamic fusion trees O of n root log n sorting.
+[25:38] OK, question.
+[25:40] STUDENT: So first thing, why do we
+[25:41] need dynamic random static [INAUDIBLE]?
+[25:45] JELANI NELSON: So there's going to be an--
+[25:48] yeah, so there's an issue, which I haven't discussed,
+[25:51] which is the pre-processing time to actually create
+[25:53] the data structure.
+[25:55] So in the dynamic case, when you start with an empty data
+[25:58] structure, that doesn't come into play,
+[26:01] but with the static case, we're going
+[26:03] to spend polynomial time to actually create this fusion
+[26:06] tree.
+[26:07] And that's going to be bad for sorting.
+[26:12] Any other questions?
+[26:18] So you could ask is n root log n the best sorting
+[26:21] algorithm in this model?
+[26:25] And you can actually get faster sorting.
+[26:36] So you can get O of n log log n deterministic.
+[26:45] This is due to Han and Stock 2002.
+[26:53] You can also get O of n square root log log n,
+[27:00] expected time randomized.
+[27:03] This is due to Han and Thorup in Fox of 2002, which
+[27:16] is about five months later.
+[27:20] And it's an open question whether or not
+[27:22] you can get a linear time sorting algorithm in this model.
+[27:26] So it's possible.
+[27:28] There's nothing saying that you can't do it.
+[27:41] And let me go back to the word-RAM model
+[27:45] before I actually present the van Emde Boas data structure.
+[27:53] So I mentioned we can do more than just compare.
+[27:55] So what can we do?
+[27:56] So in word-RAM, assume that given X, Y fitting in a word,
+[28:18] we can do basically all the things that you
+[28:24] can do in, say, C.
+[28:26] So you can do integer arithmetic.
+[28:28] So plus, minus--
+[28:30] I mean divide times minus.
+[28:32] And this is integer division, so it rounds down.
+[28:38] You can also do a bitwise negation XOR, OR, and AND.
+[28:51] I can't write and properly.
+[28:58] And you can also do bit shifting with some fixed constant
+[29:04] or with each other.
+[29:09] OK, yeah.
+[29:10] STUDENT: So the result of the calculation,
+[29:12] like in multiplication, you also have to pick a number
+[29:15] and that can be whatever.
+[29:16] JELANI NELSON: So we'll assume that for multiplication, it
+[29:19] fits in two words.
+[29:21] So the upper bits will be in the second word.
+[29:23] Yeah.
+[29:28] OK, any other questions?
+[29:39] Do I think it's also--
+[29:43] I think it's also accurate to say--
+[29:44] I mean, we don't need to I think make that assumption.
+[29:48] There could be integer overflow, in which case, we'll
+[29:50] get the overflow of the correct answer.
+[29:52] But you can simulate multiplying bigger numbers using--
+[30:00] in the word-RAM, anyway.
+[30:01] Yeah, so maybe I'll leave that as an exercise.
+[30:06] You might need to use a couple of words yourself
+[30:08] when you do the arithmetic.
+[30:14] So we can do these in constant time.
+[30:25] So just out of curiosity, who's seen van Emde Boas Trees?
+[30:30] So one.
+[30:32] Who's seen fusion trees?
+[30:36] OK, good, just making sure I'm not teaching you
+[30:40] something you've seen.
+[30:51] So we're doing van Emde Boas.
+[31:11] So the basic idea is--
+[31:18] well, I guess you guessed that we're
+[31:19] going to do something with fudging with bits
+[31:22] because we can't just do comparisons.
+[31:26] The basic idea is some divide and conquer.
+[31:37] So VEB trees will be defined recursively--
+[31:54] so what a VEB tree will look like.
+[32:03] And it'll be parametrized by the universe size.
+[32:05] So let's say this is on a universe, say of size u.
+[32:19] It will look like--
+[32:21] if I open up what it looks like inside of that data structure,
+[32:34] it'll have square root u VEB data structures each
+[32:45] on a universe of size square root 2u.
+[32:49] And there will also be a top one of size of-- on universes
+[32:54] of size square root u.
+[32:58] And separately, we'll also store one extra element,
+[33:04] which is the minimum element in the data structure.
+[33:09] And I'm going to say more.
+[33:36] So let's say you're using some object-oriented programming
+[33:42] language, and you wanted to declare the fields that your VEB
+[33:46] data structure has--
+[33:48] so the fields of VEB, let's say, on a size u universe.
+[34:02] You would have an array of size root u-- a root u size array.
+[34:14] Let's call this thing v. V is our VEB data structure.
+[34:19] You'd have v dot cluster 0 up until v dot cluster square root
+[34:30] u minus 1.
+[34:36] And this is a VEB square root u data structure.
+[34:47] What I mean is the elements in here are numbers between 0
+[34:50] and square root u minus 1.
+[34:56] We'll also store the Max.
+[34:57] Maybe I'll say that too.
+[34:58] Let's say we also store the Max.
+[35:00] So I'm going to write that down here.
+[35:02] We also have a v.summary is a VEB square root u
+[35:14] instance as well.
+[35:22] And v.Min v.Max are integers in the range from 0 to u minus 1.
+[35:49] Any questions?
+[35:52] I haven't actually told you how you insert into the state.
+[35:54] This will be a dynamic data structure.
+[35:56] So I haven't told you how you query, and I haven't told you
+[35:58] how you insert.
+[36:03] So let's see that.
+[36:12] So say we have an item that we want to have
+[36:16] living in this data structure.
+[36:21] So x is some integer.
+[36:31] So we can write x in binary.
+[36:48] And we can divide x into the leftmost half of the bits
+[36:53] and the rightmost half of the bits.
+[36:58] Let me call this C, and we call this I. So let's write x as ci.
+[37:06] And notice that these numbers C and I
+[37:14] are in the range from up to root u minus 1.
+[37:29] So we're basically writing x in base root u.
+[37:36] And the idea behind van Emde Boas trees
+[37:39] is that we will store--
+[37:43] if x lives in the data structure,
+[37:46] then we will store the number I in the cth
+[37:50] cluster in this picture.
+[37:58] So now tell me, if given what I just said,
+[38:09] how would you, say, do a query for the predecessor of x?
+[38:14] And people hopefully people agree that you can extract--
+[38:17] you can extract C and I each in constant time
+[38:20] just by bitwise anding and shifting.
+[38:28] So how would you search for the predecessor
+[38:31] of x in this recursive data structure, as I've defined it?
+[38:41] So I didn't tell you what the summary does.
+[38:45] Let me tell you what the summary does too.
+[38:49] So I told you that I'll insert I into the cth cluster.
+[38:55] Also, if the cth cluster happened
+[39:00] to be empty when I did the insertion,
+[39:04] I'll also insert C itself into the summary.
+[39:08] So the summary keeps track of which clusters are non-empty.
+[39:15] That's the point of the summary.
+[39:17] So now how would you do a predecessor?
+[39:20] Yeah.
+[39:21] STUDENT: You have your query element look--
+[39:23] extract the query element.
+[39:27] Look in that cluster.
+[39:28] Do the recursive query on that cluster.
+[39:30] And if it's the lowest element in that cluster,
+[39:33] you find the next lowest non-empty cluster in the summary
+[39:36] and look at the maximum.
+[39:37] JELANI NELSON: OK, yeah.
+[39:38] So what you said works.
+[39:41] There's one recursive call you could save,
+[39:44] which is we store the Min in explicitly.
+[39:48] So let me just say--
+[39:52] repeat what you said but using that fact.
+[39:56] Are you here for Advanced Algorithms?
+[39:58] STUDENT: Yeah
+[39:59] JELANI NELSON: OK.
+[40:01] STUDENT: You just don't worry about that.
+[40:04] JELANI NELSON: So here is the idea.
+[40:06] So I can extract C and I each in constant time using shifts
+[40:10] and masking with bitwise AND.
+[40:14] And then what I do is I look in the cth cluster.
+[40:20] And I look at the Min, the minimum element,
+[40:23] in the cth cluster.
+[40:25] If I'm bigger than it, then I know my predecessor lives
+[40:29] in the same cluster as me, and I can just recursively do
+[40:31] a predecessor in that cluster--
+[40:33] a predecessor on I in that cluster.
+[40:37] If there is no minimum element, if that cluster happened
+[40:40] to be empty, or maybe I'm bigger than the Min,
+[40:44] bigger than or equal to the Min, then
+[40:46] I know my predecessor is not in my cluster.
+[40:52] He's in the largest cluster before me that's non-empty.
+[40:56] And how do I find that?
+[40:57] I find that by doing a predecessor on C in the summary,
+[41:01] and then I return the Max inside of that cluster.
+[41:06] OK, good.
+[41:08] I don't need to recurse on that cluster.
+[41:10] I just returned the Max.
+[41:13] Good, so let me write that down.
+[41:22] So Predecessor takes as input V as well as this X,
+[41:44] which I write as CI.
+[41:49] And I say the first if is if x is bigger than v.Max--
+[42:00] so if x is bigger than everything
+[42:02] in my data structure--
+[42:04] I just return v.Max.
+[42:11] Otherwise, I look at the cth cluster of v,
+[42:21] and I check its Min and compare its Min to me.
+[42:24] L sub v.cluster C Min is less than x.
+[42:40] Then I'll just recurse.
+[43:07] Otherwise, what?
+[43:08] I have to look in the summary for the predecessor cluster.
+[43:14] So C prime will be my predecessor cluster.
+[43:28] And then I return the maximum element in that cluster.
+[43:58] OK, so the next thing is the insertion algorithm.
+[44:16] So the first thing is--
+[44:22] we're going to see why in a moment,
+[44:24] but I'm going to treat the minimum element
+[44:26] as being special.
+[44:29] So the minimum element will be stored in this minimum field.
+[44:33] Where are my fields?
+[44:35] The minimum element will be stored in the minimum field,
+[44:37] but I won't also store it in its appropriate cluster.
+[44:42] So it could be that the v.Min is some non-empty value,
+[44:50] and everything else in the data structure is empty.
+[44:54] So if v is empty, I'm going to say v.Min gets assigned to x,
+[45:14] and then I'll return.
+[45:18] Sorry for my pseudocode is like changing between C and Python,
+[45:23] but you know what I mean, I think.
+[45:26] Otherwise, what do I do based on what I've told you?
+[45:43] And also with this constraint that the Min only
+[45:46] lives in v.Min.
+[45:56] I'll say one thing.
+[45:57] If the Min only lives in v.Min, I'll do if x is less than v.Min.
+[46:06] Then I'll swap x with v.Min before I continue.
+[46:13] OK, so now, I know that the x I'm actually inserting
+[46:15] is not the minimum element.
+[46:17] Think of this v dot min field as being like a buffer.
+[46:20] So the minimum always lives in that buffer.
+[46:22] And it's not actually recursively stored.
+[46:28] So first, I make sure that the thing
+[46:29] I'm inserting recursively into the structure
+[46:31] is not the minimum.
+[46:33] And then where do I have to put it?
+[46:39] And let's pretend that when I do this swap,
+[46:42] the c and i are for the new x.
+[46:44] So I don't want to write more code.
+[46:49] So what I do is--
+[46:52] oh, and there's also this issue of,
+[46:55] before I recursively insert it into the cluster,
+[46:58] I should check the summary to see if that cluster was empty.
+[47:01] If so, I need to insert it into there as well.
+[47:03] So how can I check if.--
+[47:08] if the cluster is empty, I can just check its minimum element
+[47:11] and check that it's empty.
+[47:13] So if v dot cluster c dot min is a null value,
+[47:30] then I need to insert c into the summary.
+[47:33] Then v dot summary, I'll insert into v dot summary the value c.
+[47:51] And then I'll insert i into cluster c.
+[48:16] And you can think about what you would do for deletion.
+[48:18] It's not really that much different conceptually.
+[48:29] So let's just analyze the running time
+[48:31] of each of these procedures.
+[48:33] So predecessor-- there's only ever,
+[48:40] I guess, one recursive call.
+[48:45] In any of the if cases, you'll have at most one recursive call.
+[48:48] So we have the recurrence.
+[48:53] So for predecessor, time, we have the recurrence
+[48:59] that t of u--
+[49:01] we start off with the universe of size u--
+[49:03] is equal to t of u over 2 plus--
+[49:08] t of root u, sorry.
+[49:13] And if you remember your recurrences,
+[49:14] this implies that t of u is o of log log
+[49:19] u, which is equal to log w.
+[49:30] Remember, u is basically 2 to the w.
+[49:34] u is 2 to the w.
+[49:36] How about insertion?
+[49:46] STUDENT: So accessing any element in the array
+[49:49] is constant time and not--
+[49:53] Accessing any element in an array [INAUDIBLE].
+[49:57] JELANI NELSON: That's right.
+[49:58] So in constant time, you can follow a pointer
+[50:01] and read the value in that memory address.
+[50:09] So how about insertion time?
+[50:12] It looks a little worrisome because this
+[50:15] if doesn't necessarily return after the if.
+[50:19] So if v dot cluster min is empty,
+[50:20] you insert it into the summary.
+[50:23] And then you, again, do another insertion.
+[50:27] So it looks like t of u is at most 2 times t of root u
+[50:39] plus o of 1.
+[50:48] So another way of thinking about this is--
+[50:50] maybe this will make it more obvious--
+[50:52] is that t of w is at most 2 times t of w over 2 plus o of 1.
+[51:00] So if we're saying that w is getting square rooted,
+[51:03] that basically means this-- if we're
+[51:04] saying u get square rooted, that's
+[51:05] like saying w got cut in two.
+[51:07] So what does this resolve to?
+[51:18] It should.
+[51:21] Yeah, w.
+[51:29] So this solves the w.
+[51:33] So that's not great.
+[51:38] We're trying to get log w here.
+[51:40] But I claim that this is overly pessimistic.
+[51:44] Why?
+[51:47] STUDENT: We did the first answer.
+[51:48] [INAUDIBLE] That means that the second instance.
+[51:52] So we're doing a constant time because of the first if.
+[51:57] JELANI NELSON: Yeah, exactly.
+[51:58] So what [INAUDIBLE] said is if this
+[52:01] if actually happens, then the second
+[52:04] if will be shallow and not recurse further
+[52:06] because the second if will be in this case
+[52:08] and will immediately return.
+[52:12] So actually, this 2 really can be written as a 1.
+[52:19] You can think about this one as-- in that case,
+[52:21] you can think about just moving this line here
+[52:24] and then this being another else.
+[52:30] And this implies that t of u is also o of log log u.
+[52:46] So that's the basic Van Emde Boas tree data structure.
+[52:59] And that's also why we stored the min kind of separately,
+[53:04] to make the insertion cost log log u as opposed
+[53:07] to w, which would be log u.
+[53:13] STUDENT: So if you're going to store them separately,
+[53:15] then [INAUDIBLE].
+[53:18] JELANI NELSON: Yeah.
+[53:20] If you treat the min as the same as any other object
+[53:22] and start recursively in the data structure,
+[53:24] then there will be times when you have to recursively insert
+[53:27] into the summary and recursively insert into the cluster.
+[53:32] And that will make things w.
+[53:35] Yeah.
+[53:37] STUDENT: I guess you will have to check the max.
+[53:39] JELANI NELSON: Oh, yeah.
+[53:40] I keep forgetting about these maxes.
+[53:42] Yeah.
+[53:42] STUDENT: [INAUDIBLE]
+[53:44] JELANI NELSON: You don't have to.
+[53:54] Yes.
+[53:55] That's a good point.
+[54:02] And where's that paper where people are signing off?
+[54:05] Has it been passing around?
+[54:07] Everyone saw the paper?
+[54:08] Raise your hand if you didn't write your name down
+[54:09] on that piece of paper.
+[54:11] So toward the front, I guess.
+[54:26] OK, so how about the space?
+[54:37] What's the space of the Van Emde Boas data structure?
+[54:44] What's the recurrence, anyway?
+[54:55] STUDENT: And so it goes for s of u.
+[54:59] JELANI NELSON: s of u is equal to square root of u plus 1
+[55:04] for the summary s of square root of u plus a constant
+[55:10] to store, say, the min.
+[55:16] So this, I'm not going to solve it here.
+[55:20] This implies that's s of u is theta of u.
+[55:28] So this is u space, which is not great.
+[55:35] So we're going to get instead linear space.
+[55:39] So what's something that intuitively
+[55:44] seems a little bit silly about this space requirement?
+[55:54] STUDENT: You have a lot of empty clusters.
+[55:55] JELANI NELSON: You have a lot of empty clusters.
+[55:57] I mean, yeah, that's it.
+[56:02] So what could you imagine doing instead--
+[56:10] so we will see--
+[56:12] who here has seen hashing?
+[56:17] So I gave you a hint.
+[56:18] So you know that there's something called hashing.
+[56:22] What would you do with this hashing in order
+[56:25] to improve the space?
+[56:33] STUDENT: Instead of having a thing,
+[56:35] that would be a hash table.
+[56:36] JELANI NELSON: Yeah.
+[57:00] So we're going to have a hash table.
+[57:02] What does this hash table store?
+[57:06] Sorry?
+[57:07] What are the keys in the-- so in hash tables,
+[57:09] there are keys and values.
+[57:10] So what are the keys that will live in this hash table?
+[57:13] And what will the values be?
+[57:17] So we'll have a hash table.
+[57:30] The keys will be?
+[57:33] Yes.
+[57:33] The keys will be these cluster IDs.
+[57:36] So keys are cluster IDs.
+[57:48] So what will the value be?
+[57:51] Yeah, a pointer to some.
+[57:53] So value is a pointer to corresponding non-empty cluster.
+[58:12] So for the empty clusters, they don't live here.
+[58:17] And I claim that the space of--
+[58:21] now, this scheme is linear.
+[58:23] It's theta of n.
+[58:25] Why is it theta of n?
+[58:38] How would you account for all the space
+[58:41] that's being used in a way that makes it clear it's theta of n?
+[59:13] Yeah.
+[59:16] Yeah, each tree has a minimum element.
+[59:18] So we can charge this pointer and value.
+[59:23] This is two words.
+[59:26] We can charge the cost of these two
+[59:28] words of storing this cluster ID and pointer
+[59:32] to the minimum element that's contained in that cluster.
+[59:38] And now each element is stored as a minimum somewhere.
+[59:44] Maybe at a leaf cluster in this recursion.
+[59:47] But it's stored as a minimum somewhere.
+[59:51] And each minimum element is charged exactly once
+[59:54] in this way.
+[59:56] It's charged in the parent of the EB tree that contains it.
+[01:00:00] So charge the cost of storing C pointer to cluster C
+[01:00:18] to the minimum element of cluster
+[01:00:27] C. Each minimum is charged.
+[01:00:39] So each item in this set, let's say each X of S
+[01:00:43] actually is charged exactly once.
+[01:01:03] Does that make sense?
+[01:01:04] Questions about it?
+[01:01:06] Yeah.
+[01:01:07] STUDENT: [INAUDIBLE]
+[01:01:15] JELANI NELSON: This assumes that--
+[01:01:17] Yeah, so I guess I haven't covered hashing yet.
+[01:01:22] We will see hashing later in the course,
+[01:01:24] but it turns out that it's possible to--
+[01:01:27] So first of all, let me say something about hashing.
+[01:01:30] Maybe this will-- tell me if it doesn't answer your question
+[01:01:33] once I say it.
+[01:01:43] So I think it's good to think in terms of problems,
+[01:01:48] and then there are algorithms or data structures that
+[01:01:50] solve those problems.
+[01:01:51] So let's forget about hashing.
+[01:01:53] What's the problem that we want to solve?
+[01:01:54] The problem we want to solve is what's
+[01:01:55] called the dictionary problem.
+[01:01:57] So short aside.
+[01:02:02] So we have something called the dictionary problem.
+[01:02:13] And the goal of this problem is to store key value pairs.
+[01:02:24] I'm going to assume that the keys and the values each
+[01:02:27] fit in a machine word.
+[01:02:31] And the semantics are as follows.
+[01:02:33] So query K, what should that do?
+[01:02:41] It should return value associated with key K
+[01:02:54] or null if K is not associated to anyone.
+[01:03:05] And there's also insert or you can think of it as associate.
+[01:03:09] So insert a key with a value which
+[01:03:16] associates value V with key K.
+[01:03:29] So you can look at both the static and dynamic versions
+[01:03:32] of the dictionary problem.
+[01:03:34] So in the static version you're told all the key value pairs
+[01:03:39] up front and you never do feature associations.
+[01:03:42] And the dynamic version you can make updates to what keys
+[01:03:45] are associated with, and you can also delete keys
+[01:03:48] from the dictionary.
+[01:03:52] And it turns out, I don't know if we'll see exactly
+[01:03:59] this solution later in the course,
+[01:04:00] but we'll see some solutions to the dictionary problem.
+[01:04:06] Dynamic dictionary is possible with linear space.
+[01:04:22] constant query time-- worst case query time--
+[01:04:32] as well as constant expected insertion or updates.
+[01:04:42] Insertion and also deletion.
+[01:04:48] Let me write.
+[01:04:48] So this is from--
+[01:04:51] it's actually not that--
+[01:04:53] it's fairly recent.
+[01:05:00] I need to look back at the reference,
+[01:05:01] but this is by Dietzfelbinger and others.
+[01:05:14] And yeah, I mean, it's some form of hash table.
+[01:05:22] If you know about universal hashing,
+[01:05:25] it wouldn't get worst case constant query.
+[01:05:28] It would get expected constant query.
+[01:05:30] It turns out you can get worst case.
+[01:05:33] So the point is that whether it's expected or worst case,
+[01:05:38] and actually you can even do better
+[01:05:39] than expected constant time.
+[01:05:41] You can do constant time with high probability.
+[01:05:43] But the point is really what we need here is a dictionary.
+[01:05:47] We need a dictionary that stores the keys
+[01:05:51] or the cluster IDs and the values
+[01:05:53] are these pointers to those non-empty clusters.
+[01:05:56] And that's a solved problem, which we'll just
+[01:05:59] take as a black box for now.
+[01:06:03] Did that answer your question?
+[01:06:05] STUDENT: Yeah.
+[01:06:05] JELANI NELSON: Any other questions?
+[01:06:09] STUDENT: [INAUDIBLE]
+[01:06:13] JELANI NELSON: Yeah, I believe--
+[01:06:17] I can even say that you can even make this with high probability.
+[01:06:22] So I guess the question is, can this--
+[01:06:24] I mean, the only thing you could hope to improve here
+[01:06:26] is make it fully deterministic.
+[01:06:29] I don't know offhand whether that's been ruled out
+[01:06:34] as a possibility.
+[01:06:43] So I have about a little more than 15 minutes left.
+[01:06:50] I mentioned that there's another data structure called
+[01:06:52] a Y-fast tree or Y-fast trie.
+[01:06:57] Which also gets this bound.
+[01:07:04] I'll just sketch the idea which apparently
+[01:07:10] is the original way Van Emde Boas Trees were made to support
+[01:07:19] the bounds that I stated.
+[01:07:21] And then much later, other people
+[01:07:22] came along and reinterpreted the data structural ideas
+[01:07:28] and came up with what I showed you.
+[01:07:31] But the Y-fast trie--
+[01:07:33] I mean, originally Van Emde Boas data structures
+[01:07:36] were described in a way that got you space.
+[01:07:39] And it wasn't as clear as change this to a hash table in the way
+[01:07:43] that it was described to make it linear space.
+[01:07:45] So I'll show you another way that you can get the same bound.
+[01:07:52] So what's one way that-- pretend you didn't care about query time
+[01:07:57] and you're willing to use U-space,
+[01:07:59] what's a very, very simple data structure for predecessor?
+[01:08:06] I want you to use exactly U bits of space.
+[01:08:12] Yeah a bit array.
+[01:08:14] So have a bit array of size U, of length U,
+[01:08:17] and the Ith bit is one if I is in your set,
+[01:08:20] otherwise the Ith bit is 0.
+[01:08:23] So use a bit array.
+[01:08:24] So another solution.
+[01:08:34] We can use a bit array of length U.
+[01:08:40] So let's say U is 16 or something.
+[01:08:44] So 1011000111001100.
+[01:09:01] So this corresponds to elements 0, 1, 2, 3 up to 15.
+[01:09:11] And so what's the running time of predecessor now?
+[01:09:18] It's U. That's terrible.
+[01:09:21] So we're going to make one small tweak
+[01:09:23] to this, which is we're going to build a perfect binary
+[01:09:27] tree over all of these leaves.
+[01:09:32] And each internal node is going to store the ore of its two
+[01:09:38] children And we end up with a tree that looks like this.
+[01:10:07] Suppose now someone gives me a 0--
+[01:10:16] suppose someone gives me a 0 and asks for the predecessor.
+[01:10:24] Well, OK.
+[01:10:25] So let me also say this.
+[01:10:31] I'll do one more thing too.
+[01:10:36] I'll store all the ones in a doubly linked list.
+[01:10:50] OK, so suppose someone asked me for the predecessor
+[01:10:54] of a one, what would I do?
+[01:10:59] Yeah, go back one in the linked list.
+[01:11:00] Constant time.
+[01:11:02] Suppose someone asked me for a predecessor of a 0.
+[01:11:06] So, for example, they asked me for the predecessor
+[01:11:10] of this element.
+[01:11:15] What would I do?
+[01:11:18] And then what?
+[01:11:20] STUDENT: Go down to the right [INAUDIBLE]
+[01:11:24] JELANI NELSON: So I go up the tree until I find a one.
+[01:11:29] And then I know that--
+[01:11:32] so here when I transitioned into a 1, I went up this way.
+[01:11:37] So then I know that I am bigger than everything
+[01:11:41] on the left-hand side, so I should just
+[01:11:43] find the maximum element in this subtree, which I can do by going
+[01:11:49] down to ones, for example.
+[01:11:54] But what if someone asked me for the predecessor of this element?
+[01:12:02] I would go up.
+[01:12:03] And here's the first one.
+[01:12:07] So now I don't go and find the minimum element here.
+[01:12:11] That's not my predecessor.
+[01:12:12] But what is the minimum element here?
+[01:12:18] It's my successor.
+[01:12:20] The minimum element here is my successor.
+[01:12:22] And all the ones are stored in a doubly linked list.
+[01:12:25] So I can just go back one and that will be my predecessor.
+[01:12:29] So I can just keep going up until I find a one,
+[01:12:33] and then either I will find the predecessor or the successor,
+[01:12:37] depending on whether I went up that way or went back that way.
+[01:12:40] And I can get this--
+[01:12:41] I can get the predecessor.
+[01:12:45] So now there's still one problem though,
+[01:12:48] which is what's the running time of this--
+[01:12:50] What's the height of this tree?
+[01:12:53] Log of U. So my running time, it seems like it would be log of U.
+[01:12:59] So I'm trying to get log log U. So what does that suggest?
+[01:13:12] STUDENT: [INAUDIBLE]
+[01:13:16] JELANI NELSON: Binary search.
+[01:13:17] Yeah actually I do want to do a binary search, but so justify
+[01:13:22] where am I doing a binary search and why am I
+[01:13:24] doing a binary search.
+[01:13:27] STUDENT:
+[01:13:31] JELANI NELSON: The lowest one.
+[01:13:33] Right.
+[01:13:35] Exactly.
+[01:13:36] So the point is on any leaf to root path,
+[01:13:45] the bits are monotone.
+[01:13:56] Meaning that they're 0 for a while
+[01:13:59] and then they're one after that.
+[01:14:01] So I can binary search and find the first one.
+[01:14:04] And that will give me log log U. There's still a catch, though,
+[01:14:09] which is how do I binary search on following pointers.
+[01:14:13] If I need to follow seven pointers,
+[01:14:16] I need to actually them.
+[01:14:18] How can I just access the guy who's seven above me?
+[01:14:23] Do you see what I mean?
+[01:14:28] Any ideas on that?
+[01:14:30] Yeah.
+[01:14:30] STUDENT: [INAUDIBLE]
+[01:14:32] JELANI NELSON: Yeah, so if it's stored the right way.
+[01:14:34] So what's the right way?
+[01:14:37] Yeah, so you could store this entire tree.
+[01:14:41] So if people remember binary heaps,
+[01:14:44] you can store this entire tree as an array.
+[01:14:48] This is index 0, that's index 1, and that's index 2.
+[01:14:54] So in general let me write this.
+[01:14:58] Store tree as an array, root is at index 0,
+[01:15:14] node V has left child at 2V plus 1 and right child at 2V plus 2.
+[01:15:34] So if I want to find the ancestor whose K above me,
+[01:15:38] what do I need to do?
+[01:15:41] STUDENT: [INAUDIBLE]
+[01:15:43] JELANI NELSON: Divide by what?
+[01:15:45] By 2 to the K, by integer division.
+[01:15:49] So that's a bit shift.
+[01:15:51] So I can find anyone who's K above me in constant time.
+[01:15:58] So there's that.
+[01:16:04] So this implies I can find Kth ancestor in constant time
+[01:16:22] by doing bit shift to the right by K. That's a bit shift.
+[01:16:34] Another thing you could do which uses more space
+[01:16:39] is to actually store the tree using pointers.
+[01:16:42] But for each node you don't just store its parent,
+[01:16:47] but you store its 2 to the Kth ancestor for every K.
+[01:16:54] So it could also, for each node, store its 2 to the Kth ancestor
+[01:17:12] for each K going from 0 up to log log U because the tree has
+[01:17:22] height log U. That would make the space of the data structure
+[01:17:28] U times log log U or U times log W. OK,
+[01:17:43] but there's still the dominant part of the space is U. Yeah.
+[01:17:47] STUDENT: [INAUDIBLE]
+[01:17:58] JELANI NELSON: What do you mean?
+[01:18:00] STUDENT: [INAUDIBLE]
+[01:18:07] JELANI NELSON: You mean the height of the tree is 16?
+[01:18:09] STUDENT: [INAUDIBLE]
+[01:18:33] JELANI NELSON: Oh, I see.
+[01:18:34] You're saying I only need--
+[01:18:35] STUDENT: [INAUDIBLE]
+[01:18:41] JELANI NELSON: OK, so suppose the 8 one fails,
+[01:18:44] so let's do a bigger power of two, 1,024.
+[01:18:46] Suppose 512 fails and now I have to go to 256.
+[01:18:49] That fails and I have to go to 128.
+[01:18:52] Would I need all those?
+[01:18:53] Oh, I could just use the ancestor of that node.
+[01:18:59] I have to think about it.
+[01:19:00] Maybe what you're saying is accurate.
+[01:19:02] STUDENT: [INAUDIBLE]
+[01:19:04] JELANI NELSON: So he's saying--
+[01:19:05] STUDENT: [INAUDIBLE]
+[01:19:15] JELANI NELSON: Your height of the tree is 2 to the L?
+[01:19:17] STUDENT: No, no, no.
+[01:19:18] [INAUDIBLE]
+[01:19:48] JELANI NELSON: OK, well, maybe what you're saying--
+[01:19:50] I have to think about what you're saying.
+[01:19:52] But anyway, I'm going to do better space
+[01:19:54] right now because I'm still using U-space.
+[01:19:56] I'm still using more than U-space
+[01:19:58] and I want to use linear space.
+[01:20:04] I mean, so the main trick to getting linear space in the Van
+[01:20:07] Emde Boas data structure was to use a hash table
+[01:20:10] to store non-empty clusters.
+[01:20:12] So I want to do something similar here.
+[01:20:15] So any thoughts, again, using hash tables?
+[01:20:32] So this one maybe is a little trickier, so I'll just say it.
+[01:20:36] To save space only store the ones in a hash table.
+[01:20:56] So at each level of the tree there are at most n ones,
+[01:21:00] so this hash table contains n times W items in it.
+[01:21:04] So I'm using n times W space.
+[01:21:06] Or you could imagine having W different hash tables, one
+[01:21:09] for each level of the tree which stores all the ones that
+[01:21:12] occur in that level.
+[01:21:13] So for each level of tree, hash table stores locations of ones.
+[01:21:32] So as I'm doing my binary search,
+[01:21:34] if I want to know whether something is a one or a 0,
+[01:21:37] I just look it up in the hash table.
+[01:21:39] And if it's a miss in the hash table,
+[01:21:40] if it's not in my dictionary, then I know it's a 0.
+[01:21:48] This implies space n times W, and this
+[01:21:55] is called an X-fast trie.
+[01:22:00] So if you look at the paper by--
+[01:22:03] I mentioned that Y-fast tries are due to Willard.
+[01:22:07] That was an 83.
+[01:22:08] It's like a four page paper including
+[01:22:10] the intro and bibliography.
+[01:22:12] And in the first page or two he describes X-fast tries, and then
+[01:22:19] he gives a Y-fast tries in the very next section, which
+[01:22:24] eliminates that W.
+[01:22:30] And the trick to eliminating that W
+[01:22:33] is a trick that is good to know, because I mentioned
+[01:22:38] one goal of this course was knowing the right techniques
+[01:22:41] to apply to data structures and algorithms.
+[01:22:43] So this is a technique that gets used a lot.
+[01:22:48] So from X-fast to Y-fast you use what's called indirection.
+[01:23:08] So the basic idea is I'll have my data structure--
+[01:23:20] I'll have my X-fast trie, it takes nW space.
+[01:23:24] This is an X-fast trie on n over W items.
+[01:23:36] What do you know?
+[01:23:36] It uses n space.
+[01:23:39] But what's each item?
+[01:23:44] So these are my n over W items.
+[01:23:46] Each item if you open it up it's actually
+[01:23:51] like a super item that contains roughly W items.
+[01:24:05] So approximately this contains the first W items, the next W
+[01:24:08] items, et cetera.
+[01:24:11] And one of them will be like the representative item
+[01:24:15] that actually lives in the X-fast trie.
+[01:24:20] And the way that I'll store these items
+[01:24:24] is, I'll build a balanced binary search tree on them.
+[01:24:35] STUDENT: [INAUDIBLE]
+[01:24:38] JELANI NELSON: Yes.
+[01:24:40] Theta W, let's say.
+[01:24:46] I mean, there's a problem besides the space.
+[01:24:49] There's one minute left, let me just say this.
+[01:24:51] I'll just sketch this.
+[01:24:52] You've already seen a solution that gets this bound.
+[01:24:55] So if you want to see the full details of the Y-fast trie
+[01:24:58] you can read about it on your own.
+[01:25:01] But I just want to give you a flavor of what's going on here.
+[01:25:03] So the space is nW.
+[01:25:09] But actually the time is also W instead of log W.
+[01:25:13] Why is the time W?
+[01:25:15] The time is W because if you think about this tree,
+[01:25:19] if I insert a guy and change him to one,
+[01:25:21] I need to or all the way up the tree.
+[01:25:24] I need to change W things.
+[01:25:25] So the time is W and the space is off by a factor of W.
+[01:25:30] And this idea basically fixes both issues.
+[01:25:34] So in terms of the space, this is now
+[01:25:36] definitely using linear space.
+[01:25:38] In terms of the query time, the query time
+[01:25:41] is still log log U because I can search in an X-fast try and log
+[01:25:45] log U time, and then I reach the BST containing that super item,
+[01:25:49] and to search in that BST takes log W time, which is,
+[01:25:52] again log log U.
+[01:25:54] How about insertions?
+[01:25:56] So the point is these super items contain somewhere between
+[01:26:08] let's say W over 2, and 2W items.
+[01:26:25] So they're going to contain theta W items.
+[01:26:29] And the basic idea is going to be when I do an insertion,
+[01:26:35] I'm not going to actually insert into the X-fast trie,
+[01:26:38] I'm going to find where it goes and insert it
+[01:26:39] into the balanced BST.
+[01:26:42] And only when this thing overflows,
+[01:26:44] when it becomes size bigger than 2W,
+[01:26:47] I'll split it into two super items and then insert those
+[01:26:52] into the above 1.
+[01:26:53] But approximately that only happens like every W steps.
+[01:26:58] OK, so in an amortized sense, it only costs me
+[01:27:02] a constant to do that.
+[01:27:03] Well it only costs me--
+[01:27:06] I only have to do that once every W steps.
+[01:27:08] And then when I do it, it costs me log of W.
+[01:27:12] So I know I didn't go into the full details on that,
+[01:27:14] but I'm not going to get too deep into Y-fast tries
+[01:27:18] since they get the same exact bound as this,
+[01:27:20] I think simpler one.
+[01:27:23] But that's the basic idea.
+[01:27:27] So questions?
+[01:27:29] Class is basically done.
+[01:27:31] Any final questions before next time we'll see fusion trees?
+[01:27:40] Oh, and actually I do want to say one thing which is--
+[01:27:43] so I told you the balance for fusion trees
+[01:27:45] and I told you the balance for Van Emde Boas trees.
+[01:27:49] There's actually a paper that shows a matching lower bound,
+[01:27:53] which shows that you can never do better than the mean of Van
+[01:27:56] Emde Boas and fusion trees, or a slightly tweaked version
+[01:28:00] of Van Emde Boas.
+[01:28:02] So these are known to be optimal for linear space
+[01:28:05] or for nearly linear space data structures.
+
+================================================================================
+
+--- FULL TEXT ---
+
+JELANI NELSON: So this is CS224, Advanced Algorithms. My name is Jelani Nelson. And we have a TF, who's in the back. It's Jeffery with his hand up. If you want to contact us, you should email cs224-f-14-staff@cs.harvard.edu. Also, there's a yellow sheet of paper that's going around. You should fill it out. Let's see, what else should I say? And there's a course website, so I won't bother writing the URL of the course website on the board. Just Google the course or Google my name, and it's linked from my website. One thing I will say about the course website is we have a mailing list. So please go to the website and sign up. Put yourself on the mailing list. Before I get started with things, I guess I'll tell you some logistical things about the course. Then I'll tell you what the course-- what the goals of the course are, and then I'll start on something. So logistics-- oh, wait, I completely did it backwards. So there are three components to this course in terms of grading. One is scribing. And this is 10% of your grade. Basically, you just do it, and you get the 10% So there's no textbook for this course. Students will take turns taking notes on what I say in lecture. And the course is recorded, so you can go back over the lecture and see anything you missed and then basically write up some lecture notes in LaTeX describing the lecture. And there's a template on the website, a LaTeX template to use. Two is P sets. That's 60% of your grade. OK, and the third one is a final project, which is the remaining 30%, And that's just written. So there are details on the website about the final project. You do it the last day of reading period. You submit your project, and I grade it. So let's, see final project-- so there's a proposal for your final project. It's on the website, but I think it's October 30. And then project due last day of reading period. So yeah, I'll read through the proposals and make sure I like the idea of the project and give you feedback regarding it. And then you spend the last six weeks working on the project, roughly six weeks. Let's see what else. P sets-- all P sets should be LaTeXed, and you submit them by email. And also P sets have page limits, meaning your P set should not be longer than the specified page limit to avoid people just typing mindlessly if they don't the answer to a problem. Actually, brief solutions are appreciated. There's one part of the course that-- so we'll see how many people actually stay in this class. Right now, it looks like a lot, but it's shopping period. Depending on the final size of the class-- or actually, this will most likely happen. Students will also take turns being graders. You probably only have to do it once during the semester, but a team of maybe three to four or some number of students together with the TF will meet once a week or once per P set and do-- and grade that P set. OK, so that's a required part of the class. Students have to be graders at least once. And these things are first come, first serve. And you have to describe at least once, possibly twice if the class gets very small. These things are first come first, serve. So if there's a date that you really want-- you know you'll be available to scribe, for example, then sign up right away before it gets taken. Also, scribe notes are due the following day, so you have a little more than 24 hours to scribe your lecture notes. They're due 9:00 PM on the following day. And is there something I wanted to say about that? Yeah, I mean, I know it's a short amount of time, so just do the best job you can. And then I might make a pass over them myself and make some edits. OK, good. So I think that's all I want to say about logistics. Any questions about that? STUDENT: May I suggest having the lecture notes in some sort of Git repository or something so we can see changes and change them after the fact rather than just putting PDFs on the website. Seems more sensible. JELANI NELSON: I'll put them in. Maybe talk to me afterward because I-- yeah. And-- Anything else? Yeah. STUDENT: Only a subset of students will be scribing each lecture, or everyone scribes every lecture? JELANI NELSON: One person will be the scribe for that lecture. Actually, yeah, I need a scribe for today. Who thinks that they're going to be in this class for sure and is willing to scribe today's lecture? OK, good. Any other questions? Good, so this is Advanced Algorithms. Who has taken CS 124 or some form of algorithms course before this? OK, a lot, most people, I guess. So I guess the main difference between CS124 and CS224-- well, well, first of all, I guess algorithms is very broad. So even though 124 was a whole semester of algorithms, we didn't see all there is to about algorithms, even in terms of topics. So in 224, we'll see some models for analyzing efficiency or some measures of efficiency or models of algorithms that we didn't see in 124. Also, I guess it will be more theory focused. There won't be any programming assignments, although for the final project, you can do an implementation project that's described on the website, but the D sets will be purely just written-- written P sets, no programming. What else do I want to say? So I guess the goals of this course-- I guess they're what you would expect-- increased ability to analyze and create algorithms. We're going to see lots of different techniques in this class for analyzing algorithms, some of-- many of which were not in 124, and also modeling, creating-- so looking at different models. We're seeing inspiration for models, looking at different models within which to analyze algorithms. So in 124, we usually just looked at, say, running time, and running time, we didn't, I guess, really ever define it. It was just the number of steps of the algorithm. And we also looked at memory, minimizing the amount of memory used by the algorithm. But here there will be other parameters that we'll look at as well. So I think I'm just going to get started. And I used the wrong board first. So speaking of models, so who here has seen sorting? OK, good. That's what I expected. Who here knows that you can't n numbers faster than n log n? So that's actually-- I lied to you. You can n numbers faster than n log n. OK, so today and the next lecture, we're going to see something. We're not going to do the full sorting algorithm. But we're going to look at a related problem, a data structural problem, which is a predecessor. We'll look at the static predecessor problem. We say static predecessor problem. So this is a data structural problem. So the data structure represents a set, S of items x1 up to xn. And we support one kind of query, which is predecessor of x. Predecessor of x is the max element which is less than x, or let me say predecessor of z is the maximum of x and S. Let me write it like this. The maximum x and S such that x is less than z. We want low space and fast query. And this word predecessor, you see why that's there. Static, in data structure speak, static just means that the set S of items doesn't change. If you had said a dynamic data structure problem, like dynamic predecessor, you would also support the insertion and deletion of items. We'll also look at-- so static versus dynamic. Static, no insertions, dynamic insertions. OK, so what's one way someone knows how to solve a dynamic or static predecessor quickly using, say, linear space? STUDENT: You just store the numbers in a binary search. JELANI NELSON: In a binary search tree, or store the numbers in two binary search trees. STUDENT: Binary search. JELANI NELSON: Yeah. So an example solution that works-- store numbers sorted and then do binary search. Is this static or dynamic? STUDENT: Static. JELANI NELSON: OK. So this is static. And what's the query time? STUDENT: Log n. JELANI NELSON: Log n. And what if you wanted log n dynamic query time? STUDENT: Some sort of balanced tree. JELANI NELSON: Yeah, so. log n-- so a log n dynamic query using a balanced BST-- say like a red-black tree or something. And the second solution also supports log n for updates, for insertions and deletions. I mean, this is not Shayna? No? OK. This is not usually the way people teach sorting algorithms at first. But I claim that if you have such a solution to dynamic predecessor, then you can get-- and let's say all the numbers are distinct. You can get a fast sorting algorithm. So what do you do to get a fast sorting algorithm using dynamic predecessor? You first go through in linear time your input and find the maximum, and then you go through the input again and just insert them all into a predecessor data structure. And then now you output the max. You compute its predecessor. Now you have the second biggest compute its predecessor, et cetera, and you'll retrieve all the items in sorted order. So you've just sorted the elements using a dynamic predecessor data structure. And what I'm going to show you today, and as well as Thursday, is a faster, dynamic predecessor, faster than log n. So actually, I won't exactly show you that. Today, I'll show you. I'll show you two data structures, one of which is dynamic, and the other, I'll show you the static version. It can be made dynamic, but it's more complicated. I'll just show you the basic ideas to get the static data structure. But I promise I'll give you a reference that shows you it can be made dynamic. And if you use those data structures, you can beat-- you can beat n log n for sorting. OK, but some people raise their hand when they said that they knew that sorting couldn't be done faster than n log n. So for the people who said they knew sorting can't be done faster than n log n, what assumption are you making about the sorting algorithm? Comparison-- it's comparison sort. It's comparison-based sorting, which means you have n items. And in each step, your algorithm is allowed to choose two items and compare them. And based on the results of the comparison, it can make further comparisons. OK, but that's not how real computers work. So when you code in C, first of all, all the input numbers are integers, let's say, or floats. They're something that fit in some, say, 32 or 64-bit word. And you can do bitwise XOR and bit shifting and all kinds of other operations which are not just comparison and multiplication. So that inspires the word-RAM model. So items are integers in the range from 0, 1, up to 2 to the w minus 1, and W is the word size. And the universe size u is 2 to the W. That's 2 to the w minus 1 it's 2 to the W minus 1. And we also assume-- also assume that pointers fit in a word. So for the last assumption, if you have a data structure that's storing n items, presumably-- presumably your data structure is using at least n space to even remember what the items were. So we know that space is at least n. And if a pointer fits in a word, well, a pointer is what, an address into our space. So W should be at least log of the space, which we just said is at least log n. So we're always going to assume that our word size W is at least log n. And what I'm going to show you today and on Thursday are two different predecessor data structures that get different bounds. One is going to be better when W is small, like closer to log n. One is going to be better when W is very large. So two data structures. So one is the-- it's called the van-- well, that's the lowercase-- van Emde Boas trees. This is from what year? Somewhere sometime in the '70s. So I'll frequently put the conference or journal name in the year. So this is for the scribes. And this is due to van Emde Boas. And if you Google it, you'll find a reference. So please put a reference in the scribe notes. And what this gets is update this dynamic, so it supports updates. Update and query are both going to be log W time. And the second thing that I'm going to cover, and it's-- and we're going to show also that-- well, let me say something else. The unfortunate thing, though, is going to be that the space-- the space is going to be u. I like linear space independent of the universe size. Imagine if you have a 64-bit machine. U is 2 to the 64. So I don't want to use to the 64 space ever. And we'll see that this can be made theta n with randomization. And we'll also see a related data structure called y-fast-- y-fast trees, tries, which get the same bounds. And this is due to Willard in IPL 83. So, originally, van Emde Boas and his paper didn't get linear space, but the move from u-space to linear space is going to turn out to be pretty simple. And the second data structure we're going to see-- so this is the one that can be made dynamic. But I'm only going to present the static version in class. Otherwise, it gets too complicated. These are fusion trees. And this is due to Fredman and Willard. I believe in JCSS '93. And these support query in time log base W of n. And it's also linear space. So already, this beats binary search trees. If W is at least log n, log-- remember log base W of n is the same thing as log n over log W. So this is never going to be more than log n over log log n. But of course, we could choose-- if we know W, I mean, we know the machine that we're coding on. If we know W, we can choose the better of fusion, trees and let's say, van Emde Boas trees or y-fast trees. So that implies that we can achieve the min of log W and log base W of n. And the min of this is-- if we want to maximize this expression, we'll do it when these two things are equal, which means log W equals log n over log W, which means log n is the square of log W. So this will be always at most square root log n. OK, good. And I mentioned that this can be made dynamic. So in particular, that means you can sort in time n times the square root of log n. Things that I won't cover in this class-- this implies with dynamic fusion trees O of n root log n sorting. OK, question. STUDENT: So first thing, why do we need dynamic random static [INAUDIBLE]? JELANI NELSON: So there's going to be an-- yeah, so there's an issue, which I haven't discussed, which is the pre-processing time to actually create the data structure. So in the dynamic case, when you start with an empty data structure, that doesn't come into play, but with the static case, we're going to spend polynomial time to actually create this fusion tree. And that's going to be bad for sorting. Any other questions? So you could ask is n root log n the best sorting algorithm in this model? And you can actually get faster sorting. So you can get O of n log log n deterministic. This is due to Han and Stock 2002. You can also get O of n square root log log n, expected time randomized. This is due to Han and Thorup in Fox of 2002, which is about five months later. And it's an open question whether or not you can get a linear time sorting algorithm in this model. So it's possible. There's nothing saying that you can't do it. And let me go back to the word-RAM model before I actually present the van Emde Boas data structure. So I mentioned we can do more than just compare. So what can we do? So in word-RAM, assume that given X, Y fitting in a word, we can do basically all the things that you can do in, say, C. So you can do integer arithmetic. So plus, minus-- I mean divide times minus. And this is integer division, so it rounds down. You can also do a bitwise negation XOR, OR, and AND. I can't write and properly. And you can also do bit shifting with some fixed constant or with each other. OK, yeah. STUDENT: So the result of the calculation, like in multiplication, you also have to pick a number and that can be whatever. JELANI NELSON: So we'll assume that for multiplication, it fits in two words. So the upper bits will be in the second word. Yeah. OK, any other questions? Do I think it's also-- I think it's also accurate to say-- I mean, we don't need to I think make that assumption. There could be integer overflow, in which case, we'll get the overflow of the correct answer. But you can simulate multiplying bigger numbers using-- in the word-RAM, anyway. Yeah, so maybe I'll leave that as an exercise. You might need to use a couple of words yourself when you do the arithmetic. So we can do these in constant time. So just out of curiosity, who's seen van Emde Boas Trees? So one. Who's seen fusion trees? OK, good, just making sure I'm not teaching you something you've seen. So we're doing van Emde Boas. So the basic idea is-- well, I guess you guessed that we're going to do something with fudging with bits because we can't just do comparisons. The basic idea is some divide and conquer. So VEB trees will be defined recursively-- so what a VEB tree will look like. And it'll be parametrized by the universe size. So let's say this is on a universe, say of size u. It will look like-- if I open up what it looks like inside of that data structure, it'll have square root u VEB data structures each on a universe of size square root 2u. And there will also be a top one of size of-- on universes of size square root u. And separately, we'll also store one extra element, which is the minimum element in the data structure. And I'm going to say more. So let's say you're using some object-oriented programming language, and you wanted to declare the fields that your VEB data structure has-- so the fields of VEB, let's say, on a size u universe. You would have an array of size root u-- a root u size array. Let's call this thing v. V is our VEB data structure. You'd have v dot cluster 0 up until v dot cluster square root u minus 1. And this is a VEB square root u data structure. What I mean is the elements in here are numbers between 0 and square root u minus 1. We'll also store the Max. Maybe I'll say that too. Let's say we also store the Max. So I'm going to write that down here. We also have a v.summary is a VEB square root u instance as well. And v.Min v.Max are integers in the range from 0 to u minus 1. Any questions? I haven't actually told you how you insert into the state. This will be a dynamic data structure. So I haven't told you how you query, and I haven't told you how you insert. So let's see that. So say we have an item that we want to have living in this data structure. So x is some integer. So we can write x in binary. And we can divide x into the leftmost half of the bits and the rightmost half of the bits. Let me call this C, and we call this I. So let's write x as ci. And notice that these numbers C and I are in the range from up to root u minus 1. So we're basically writing x in base root u. And the idea behind van Emde Boas trees is that we will store-- if x lives in the data structure, then we will store the number I in the cth cluster in this picture. So now tell me, if given what I just said, how would you, say, do a query for the predecessor of x? And people hopefully people agree that you can extract-- you can extract C and I each in constant time just by bitwise anding and shifting. So how would you search for the predecessor of x in this recursive data structure, as I've defined it? So I didn't tell you what the summary does. Let me tell you what the summary does too. So I told you that I'll insert I into the cth cluster. Also, if the cth cluster happened to be empty when I did the insertion, I'll also insert C itself into the summary. So the summary keeps track of which clusters are non-empty. That's the point of the summary. So now how would you do a predecessor? Yeah. STUDENT: You have your query element look-- extract the query element. Look in that cluster. Do the recursive query on that cluster. And if it's the lowest element in that cluster, you find the next lowest non-empty cluster in the summary and look at the maximum. JELANI NELSON: OK, yeah. So what you said works. There's one recursive call you could save, which is we store the Min in explicitly. So let me just say-- repeat what you said but using that fact. Are you here for Advanced Algorithms? STUDENT: Yeah JELANI NELSON: OK. STUDENT: You just don't worry about that. JELANI NELSON: So here is the idea. So I can extract C and I each in constant time using shifts and masking with bitwise AND. And then what I do is I look in the cth cluster. And I look at the Min, the minimum element, in the cth cluster. If I'm bigger than it, then I know my predecessor lives in the same cluster as me, and I can just recursively do a predecessor in that cluster-- a predecessor on I in that cluster. If there is no minimum element, if that cluster happened to be empty, or maybe I'm bigger than the Min, bigger than or equal to the Min, then I know my predecessor is not in my cluster. He's in the largest cluster before me that's non-empty. And how do I find that? I find that by doing a predecessor on C in the summary, and then I return the Max inside of that cluster. OK, good. I don't need to recurse on that cluster. I just returned the Max. Good, so let me write that down. So Predecessor takes as input V as well as this X, which I write as CI. And I say the first if is if x is bigger than v.Max-- so if x is bigger than everything in my data structure-- I just return v.Max. Otherwise, I look at the cth cluster of v, and I check its Min and compare its Min to me. L sub v.cluster C Min is less than x. Then I'll just recurse. Otherwise, what? I have to look in the summary for the predecessor cluster. So C prime will be my predecessor cluster. And then I return the maximum element in that cluster. OK, so the next thing is the insertion algorithm. So the first thing is-- we're going to see why in a moment, but I'm going to treat the minimum element as being special. So the minimum element will be stored in this minimum field. Where are my fields? The minimum element will be stored in the minimum field, but I won't also store it in its appropriate cluster. So it could be that the v.Min is some non-empty value, and everything else in the data structure is empty. So if v is empty, I'm going to say v.Min gets assigned to x, and then I'll return. Sorry for my pseudocode is like changing between C and Python, but you know what I mean, I think. Otherwise, what do I do based on what I've told you? And also with this constraint that the Min only lives in v.Min. I'll say one thing. If the Min only lives in v.Min, I'll do if x is less than v.Min. Then I'll swap x with v.Min before I continue. OK, so now, I know that the x I'm actually inserting is not the minimum element. Think of this v dot min field as being like a buffer. So the minimum always lives in that buffer. And it's not actually recursively stored. So first, I make sure that the thing I'm inserting recursively into the structure is not the minimum. And then where do I have to put it? And let's pretend that when I do this swap, the c and i are for the new x. So I don't want to write more code. So what I do is-- oh, and there's also this issue of, before I recursively insert it into the cluster, I should check the summary to see if that cluster was empty. If so, I need to insert it into there as well. So how can I check if.-- if the cluster is empty, I can just check its minimum element and check that it's empty. So if v dot cluster c dot min is a null value, then I need to insert c into the summary. Then v dot summary, I'll insert into v dot summary the value c. And then I'll insert i into cluster c. And you can think about what you would do for deletion. It's not really that much different conceptually. So let's just analyze the running time of each of these procedures. So predecessor-- there's only ever, I guess, one recursive call. In any of the if cases, you'll have at most one recursive call. So we have the recurrence. So for predecessor, time, we have the recurrence that t of u-- we start off with the universe of size u-- is equal to t of u over 2 plus-- t of root u, sorry. And if you remember your recurrences, this implies that t of u is o of log log u, which is equal to log w. Remember, u is basically 2 to the w. u is 2 to the w. How about insertion? STUDENT: So accessing any element in the array is constant time and not-- Accessing any element in an array [INAUDIBLE]. JELANI NELSON: That's right. So in constant time, you can follow a pointer and read the value in that memory address. So how about insertion time? It looks a little worrisome because this if doesn't necessarily return after the if. So if v dot cluster min is empty, you insert it into the summary. And then you, again, do another insertion. So it looks like t of u is at most 2 times t of root u plus o of 1. So another way of thinking about this is-- maybe this will make it more obvious-- is that t of w is at most 2 times t of w over 2 plus o of 1. So if we're saying that w is getting square rooted, that basically means this-- if we're saying u get square rooted, that's like saying w got cut in two. So what does this resolve to? It should. Yeah, w. So this solves the w. So that's not great. We're trying to get log w here. But I claim that this is overly pessimistic. Why? STUDENT: We did the first answer. [INAUDIBLE] That means that the second instance. So we're doing a constant time because of the first if. JELANI NELSON: Yeah, exactly. So what [INAUDIBLE] said is if this if actually happens, then the second if will be shallow and not recurse further because the second if will be in this case and will immediately return. So actually, this 2 really can be written as a 1. You can think about this one as-- in that case, you can think about just moving this line here and then this being another else. And this implies that t of u is also o of log log u. So that's the basic Van Emde Boas tree data structure. And that's also why we stored the min kind of separately, to make the insertion cost log log u as opposed to w, which would be log u. STUDENT: So if you're going to store them separately, then [INAUDIBLE]. JELANI NELSON: Yeah. If you treat the min as the same as any other object and start recursively in the data structure, then there will be times when you have to recursively insert into the summary and recursively insert into the cluster. And that will make things w. Yeah. STUDENT: I guess you will have to check the max. JELANI NELSON: Oh, yeah. I keep forgetting about these maxes. Yeah. STUDENT: [INAUDIBLE] JELANI NELSON: You don't have to. Yes. That's a good point. And where's that paper where people are signing off? Has it been passing around? Everyone saw the paper? Raise your hand if you didn't write your name down on that piece of paper. So toward the front, I guess. OK, so how about the space? What's the space of the Van Emde Boas data structure? What's the recurrence, anyway? STUDENT: And so it goes for s of u. JELANI NELSON: s of u is equal to square root of u plus 1 for the summary s of square root of u plus a constant to store, say, the min. So this, I'm not going to solve it here. This implies that's s of u is theta of u. So this is u space, which is not great. So we're going to get instead linear space. So what's something that intuitively seems a little bit silly about this space requirement? STUDENT: You have a lot of empty clusters. JELANI NELSON: You have a lot of empty clusters. I mean, yeah, that's it. So what could you imagine doing instead-- so we will see-- who here has seen hashing? So I gave you a hint. So you know that there's something called hashing. What would you do with this hashing in order to improve the space? STUDENT: Instead of having a thing, that would be a hash table. JELANI NELSON: Yeah. So we're going to have a hash table. What does this hash table store? Sorry? What are the keys in the-- so in hash tables, there are keys and values. So what are the keys that will live in this hash table? And what will the values be? So we'll have a hash table. The keys will be? Yes. The keys will be these cluster IDs. So keys are cluster IDs. So what will the value be? Yeah, a pointer to some. So value is a pointer to corresponding non-empty cluster. So for the empty clusters, they don't live here. And I claim that the space of-- now, this scheme is linear. It's theta of n. Why is it theta of n? How would you account for all the space that's being used in a way that makes it clear it's theta of n? Yeah. Yeah, each tree has a minimum element. So we can charge this pointer and value. This is two words. We can charge the cost of these two words of storing this cluster ID and pointer to the minimum element that's contained in that cluster. And now each element is stored as a minimum somewhere. Maybe at a leaf cluster in this recursion. But it's stored as a minimum somewhere. And each minimum element is charged exactly once in this way. It's charged in the parent of the EB tree that contains it. So charge the cost of storing C pointer to cluster C to the minimum element of cluster C. Each minimum is charged. So each item in this set, let's say each X of S actually is charged exactly once. Does that make sense? Questions about it? Yeah. STUDENT: [INAUDIBLE] JELANI NELSON: This assumes that-- Yeah, so I guess I haven't covered hashing yet. We will see hashing later in the course, but it turns out that it's possible to-- So first of all, let me say something about hashing. Maybe this will-- tell me if it doesn't answer your question once I say it. So I think it's good to think in terms of problems, and then there are algorithms or data structures that solve those problems. So let's forget about hashing. What's the problem that we want to solve? The problem we want to solve is what's called the dictionary problem. So short aside. So we have something called the dictionary problem. And the goal of this problem is to store key value pairs. I'm going to assume that the keys and the values each fit in a machine word. And the semantics are as follows. So query K, what should that do? It should return value associated with key K or null if K is not associated to anyone. And there's also insert or you can think of it as associate. So insert a key with a value which associates value V with key K. So you can look at both the static and dynamic versions of the dictionary problem. So in the static version you're told all the key value pairs up front and you never do feature associations. And the dynamic version you can make updates to what keys are associated with, and you can also delete keys from the dictionary. And it turns out, I don't know if we'll see exactly this solution later in the course, but we'll see some solutions to the dictionary problem. Dynamic dictionary is possible with linear space. constant query time-- worst case query time-- as well as constant expected insertion or updates. Insertion and also deletion. Let me write. So this is from-- it's actually not that-- it's fairly recent. I need to look back at the reference, but this is by Dietzfelbinger and others. And yeah, I mean, it's some form of hash table. If you know about universal hashing, it wouldn't get worst case constant query. It would get expected constant query. It turns out you can get worst case. So the point is that whether it's expected or worst case, and actually you can even do better than expected constant time. You can do constant time with high probability. But the point is really what we need here is a dictionary. We need a dictionary that stores the keys or the cluster IDs and the values are these pointers to those non-empty clusters. And that's a solved problem, which we'll just take as a black box for now. Did that answer your question? STUDENT: Yeah. JELANI NELSON: Any other questions? STUDENT: [INAUDIBLE] JELANI NELSON: Yeah, I believe-- I can even say that you can even make this with high probability. So I guess the question is, can this-- I mean, the only thing you could hope to improve here is make it fully deterministic. I don't know offhand whether that's been ruled out as a possibility. So I have about a little more than 15 minutes left. I mentioned that there's another data structure called a Y-fast tree or Y-fast trie. Which also gets this bound. I'll just sketch the idea which apparently is the original way Van Emde Boas Trees were made to support the bounds that I stated. And then much later, other people came along and reinterpreted the data structural ideas and came up with what I showed you. But the Y-fast trie-- I mean, originally Van Emde Boas data structures were described in a way that got you space. And it wasn't as clear as change this to a hash table in the way that it was described to make it linear space. So I'll show you another way that you can get the same bound. So what's one way that-- pretend you didn't care about query time and you're willing to use U-space, what's a very, very simple data structure for predecessor? I want you to use exactly U bits of space. Yeah a bit array. So have a bit array of size U, of length U, and the Ith bit is one if I is in your set, otherwise the Ith bit is 0. So use a bit array. So another solution. We can use a bit array of length U. So let's say U is 16 or something. So 1011000111001100. So this corresponds to elements 0, 1, 2, 3 up to 15. And so what's the running time of predecessor now? It's U. That's terrible. So we're going to make one small tweak to this, which is we're going to build a perfect binary tree over all of these leaves. And each internal node is going to store the ore of its two children And we end up with a tree that looks like this. Suppose now someone gives me a 0-- suppose someone gives me a 0 and asks for the predecessor. Well, OK. So let me also say this. I'll do one more thing too. I'll store all the ones in a doubly linked list. OK, so suppose someone asked me for the predecessor of a one, what would I do? Yeah, go back one in the linked list. Constant time. Suppose someone asked me for a predecessor of a 0. So, for example, they asked me for the predecessor of this element. What would I do? And then what? STUDENT: Go down to the right [INAUDIBLE] JELANI NELSON: So I go up the tree until I find a one. And then I know that-- so here when I transitioned into a 1, I went up this way. So then I know that I am bigger than everything on the left-hand side, so I should just find the maximum element in this subtree, which I can do by going down to ones, for example. But what if someone asked me for the predecessor of this element? I would go up. And here's the first one. So now I don't go and find the minimum element here. That's not my predecessor. But what is the minimum element here? It's my successor. The minimum element here is my successor. And all the ones are stored in a doubly linked list. So I can just go back one and that will be my predecessor. So I can just keep going up until I find a one, and then either I will find the predecessor or the successor, depending on whether I went up that way or went back that way. And I can get this-- I can get the predecessor. So now there's still one problem though, which is what's the running time of this-- What's the height of this tree? Log of U. So my running time, it seems like it would be log of U. So I'm trying to get log log U. So what does that suggest? STUDENT: [INAUDIBLE] JELANI NELSON: Binary search. Yeah actually I do want to do a binary search, but so justify where am I doing a binary search and why am I doing a binary search. STUDENT: JELANI NELSON: The lowest one. Right. Exactly. So the point is on any leaf to root path, the bits are monotone. Meaning that they're 0 for a while and then they're one after that. So I can binary search and find the first one. And that will give me log log U. There's still a catch, though, which is how do I binary search on following pointers. If I need to follow seven pointers, I need to actually them. How can I just access the guy who's seven above me? Do you see what I mean? Any ideas on that? Yeah. STUDENT: [INAUDIBLE] JELANI NELSON: Yeah, so if it's stored the right way. So what's the right way? Yeah, so you could store this entire tree. So if people remember binary heaps, you can store this entire tree as an array. This is index 0, that's index 1, and that's index 2. So in general let me write this. Store tree as an array, root is at index 0, node V has left child at 2V plus 1 and right child at 2V plus 2. So if I want to find the ancestor whose K above me, what do I need to do? STUDENT: [INAUDIBLE] JELANI NELSON: Divide by what? By 2 to the K, by integer division. So that's a bit shift. So I can find anyone who's K above me in constant time. So there's that. So this implies I can find Kth ancestor in constant time by doing bit shift to the right by K. That's a bit shift. Another thing you could do which uses more space is to actually store the tree using pointers. But for each node you don't just store its parent, but you store its 2 to the Kth ancestor for every K. So it could also, for each node, store its 2 to the Kth ancestor for each K going from 0 up to log log U because the tree has height log U. That would make the space of the data structure U times log log U or U times log W. OK, but there's still the dominant part of the space is U. Yeah. STUDENT: [INAUDIBLE] JELANI NELSON: What do you mean? STUDENT: [INAUDIBLE] JELANI NELSON: You mean the height of the tree is 16? STUDENT: [INAUDIBLE] JELANI NELSON: Oh, I see. You're saying I only need-- STUDENT: [INAUDIBLE] JELANI NELSON: OK, so suppose the 8 one fails, so let's do a bigger power of two, 1,024. Suppose 512 fails and now I have to go to 256. That fails and I have to go to 128. Would I need all those? Oh, I could just use the ancestor of that node. I have to think about it. Maybe what you're saying is accurate. STUDENT: [INAUDIBLE] JELANI NELSON: So he's saying-- STUDENT: [INAUDIBLE] JELANI NELSON: Your height of the tree is 2 to the L? STUDENT: No, no, no. [INAUDIBLE] JELANI NELSON: OK, well, maybe what you're saying-- I have to think about what you're saying. But anyway, I'm going to do better space right now because I'm still using U-space. I'm still using more than U-space and I want to use linear space. I mean, so the main trick to getting linear space in the Van Emde Boas data structure was to use a hash table to store non-empty clusters. So I want to do something similar here. So any thoughts, again, using hash tables? So this one maybe is a little trickier, so I'll just say it. To save space only store the ones in a hash table. So at each level of the tree there are at most n ones, so this hash table contains n times W items in it. So I'm using n times W space. Or you could imagine having W different hash tables, one for each level of the tree which stores all the ones that occur in that level. So for each level of tree, hash table stores locations of ones. So as I'm doing my binary search, if I want to know whether something is a one or a 0, I just look it up in the hash table. And if it's a miss in the hash table, if it's not in my dictionary, then I know it's a 0. This implies space n times W, and this is called an X-fast trie. So if you look at the paper by-- I mentioned that Y-fast tries are due to Willard. That was an 83. It's like a four page paper including the intro and bibliography. And in the first page or two he describes X-fast tries, and then he gives a Y-fast tries in the very next section, which eliminates that W. And the trick to eliminating that W is a trick that is good to know, because I mentioned one goal of this course was knowing the right techniques to apply to data structures and algorithms. So this is a technique that gets used a lot. So from X-fast to Y-fast you use what's called indirection. So the basic idea is I'll have my data structure-- I'll have my X-fast trie, it takes nW space. This is an X-fast trie on n over W items. What do you know? It uses n space. But what's each item? So these are my n over W items. Each item if you open it up it's actually like a super item that contains roughly W items. So approximately this contains the first W items, the next W items, et cetera. And one of them will be like the representative item that actually lives in the X-fast trie. And the way that I'll store these items is, I'll build a balanced binary search tree on them. STUDENT: [INAUDIBLE] JELANI NELSON: Yes. Theta W, let's say. I mean, there's a problem besides the space. There's one minute left, let me just say this. I'll just sketch this. You've already seen a solution that gets this bound. So if you want to see the full details of the Y-fast trie you can read about it on your own. But I just want to give you a flavor of what's going on here. So the space is nW. But actually the time is also W instead of log W. Why is the time W? The time is W because if you think about this tree, if I insert a guy and change him to one, I need to or all the way up the tree. I need to change W things. So the time is W and the space is off by a factor of W. And this idea basically fixes both issues. So in terms of the space, this is now definitely using linear space. In terms of the query time, the query time is still log log U because I can search in an X-fast try and log log U time, and then I reach the BST containing that super item, and to search in that BST takes log W time, which is, again log log U. How about insertions? So the point is these super items contain somewhere between let's say W over 2, and 2W items. So they're going to contain theta W items. And the basic idea is going to be when I do an insertion, I'm not going to actually insert into the X-fast trie, I'm going to find where it goes and insert it into the balanced BST. And only when this thing overflows, when it becomes size bigger than 2W, I'll split it into two super items and then insert those into the above 1. But approximately that only happens like every W steps. OK, so in an amortized sense, it only costs me a constant to do that. Well it only costs me-- I only have to do that once every W steps. And then when I do it, it costs me log of W. So I know I didn't go into the full details on that, but I'm not going to get too deep into Y-fast tries since they get the same exact bound as this, I think simpler one. But that's the basic idea. So questions? Class is basically done. Any final questions before next time we'll see fusion trees? Oh, and actually I do want to say one thing which is-- so I told you the balance for fusion trees and I told you the balance for Van Emde Boas trees. There's actually a paper that shows a matching lower bound, which shows that you can never do better than the mean of Van Emde Boas and fusion trees, or a slightly tweaked version of Van Emde Boas. So these are known to be optimal for linear space or for nearly linear space data structures.

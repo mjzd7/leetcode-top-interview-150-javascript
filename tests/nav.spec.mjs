@@ -99,10 +99,10 @@ test.describe('the collapsed rail', () => {
           }).length,
       };
     });
-    expect(r.categories, 'one icon per category, not per guide').toBe(28);
-    expect(r.icons, 'each category renders exactly one icon button').toBe(28);
-    expect(r.drawn, 'and every one actually draws a glyph').toBe(28);
-    expect(r.visible, 'all 28 are visible in category mode').toBe(28);
+    expect(r.categories, 'one icon per category, not per guide').toBe(29);
+    expect(r.icons, 'each category renders exactly one icon button').toBe(29);
+    expect(r.drawn, 'and every one actually draws a glyph').toBe(29);
+    expect(r.visible, 'all 29 are visible in category mode').toBe(29);
     expect(r.deadGroups, 'no group collapses to a dead void').toBe(0);
     expect(r.spill, 'nothing hangs outside the 56px rail').toBe(0);
   });
@@ -334,6 +334,7 @@ test('renders top categories in exact canonical order: foundations, modern engin
     'FRESHER ROADMAP',
     'MID-LEVEL ROADMAP',
   ]);
+  expect(categories[categories.length - 1]).toBe('ADVANCED ALGORITHMS');
 });
 
 test('reveals a label on hover and on keyboard focus', async ({ page }) => {
@@ -691,7 +692,7 @@ test.describe('keyboard navigation in the sidebar search', () => {
       const groups = [...document.querySelectorAll('#curriculumNav .nav-group')];
       return groups.map(g => g.querySelector('.nav-cat-btn')?.dataset.cat).filter(Boolean);
     });
-    const nonQuestions = new Set(['FOUNDATIONS', 'MAANG GUIDES', 'MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP']);
+    const nonQuestions = new Set(['FOUNDATIONS', 'MAANG GUIDES', 'MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'ADVANCED ALGORITHMS']);
     const firstNonQIndex = catOrder.findIndex(cat => nonQuestions.has(cat));
     const firstQIndex = catOrder.findIndex(cat => !nonQuestions.has(cat));
     expect(firstQIndex, 'at least one question category matched').toBeGreaterThanOrEqual(0);

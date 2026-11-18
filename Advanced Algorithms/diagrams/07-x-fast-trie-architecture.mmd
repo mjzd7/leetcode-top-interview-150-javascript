@@ -1,0 +1,42 @@
+flowchart TD
+    subgraph Trie["Binary Trie over w-bit Keys (w = 3, Universe u = 8)"]
+        Root["Level 0: Prefix '' (Root)"]
+        L1_0["Level 1: Prefix 0"]
+        L1_1["Level 1: Prefix 1"]
+        L2_00["Level 2: Prefix 00"]
+        L2_01["Level 2: Prefix 01"]
+        L2_11["Level 2: Prefix 11"]
+        
+        Leaf1["Leaf 1 (001)"]
+        Leaf3["Leaf 3 (011)"]
+        Leaf6["Leaf 6 (110)"]
+        Leaf7["Leaf 7 (111)"]
+        
+        Root --> L1_0
+        Root --> L1_1
+        L1_0 --> L2_00
+        L1_0 --> L2_01
+        L1_1 --> L2_11
+        
+        L2_00 --> Leaf1
+        L2_01 --> Leaf3
+        L2_11 --> Leaf6
+        L2_11 --> Leaf7
+    end
+
+    subgraph HashTables["Level Hash Tables: O(1) Prefix Lookups"]
+        H0["H[0]: { '' }"]
+        H1["H[1]: { '0', '1' }"]
+        H2["H[2]: { '00', '01', '11' }"]
+        H3["H[3]: { '001', '011', '110', '111' }"]
+    end
+
+    subgraph DLL["Doubly Linked List of Present Leaves (Sorted Order)"]
+        direction LR
+        Leaf1 <===> Leaf3 <===> Leaf6 <===> Leaf7
+    end
+
+    subgraph Threads["Descendant Pointers (Threads)"]
+        L2_00 -.->|right thread: successor| Leaf3
+        L1_1 -.->|left thread: predecessor| Leaf3
+    end

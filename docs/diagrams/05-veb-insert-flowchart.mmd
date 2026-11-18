@@ -1,0 +1,21 @@
+flowchart TD
+    Start(["insert(V, x)"]) --> CheckEmpty{"V.min == null ?<br/>(Node is completely empty)"}
+    CheckEmpty -- Yes --> SetBase["V.min = x<br/>V.max = x<br/>Return O(1)"]
+    CheckEmpty -- No --> CheckMinSwap{"x < V.min ?"}
+    CheckMinSwap -- Yes --> SwapMin["swap(x, V.min)<br/>(Guarantees old min is inserted, new min is buffered)"]
+    CheckMinSwap -- No --> KeepMin["Proceed with x"]
+    
+    SwapMin --> UpdateMax
+    KeepMin --> UpdateMax{"x > V.max ?"}
+    UpdateMax -- Yes --> SetMax["V.max = x"]
+    UpdateMax -- No --> Decomp
+    SetMax --> Decomp["Extract c = high(x), i = low(x)"]
+    
+    Decomp --> CheckClusterEmpty{"V.cluster[c].min == null ?<br/>(Target cluster currently empty)"}
+    CheckClusterEmpty -- Yes --> InsSummary["insert(V.summary, c)<br/>(Recursive insert into summary)"]
+    InsSummary --> BaseCluster["V.cluster[c].min = i<br/>V.cluster[c].max = i<br/>(Base case: NO second recursion! O(1))"]
+    
+    CheckClusterEmpty -- No --> InsCluster["insert(V.cluster[c], i)<br/>(1 recursive call into cluster)"]
+    
+    BaseCluster --> Done(["Finish O(log log u)"])
+    InsCluster --> Done

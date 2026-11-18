@@ -1,24 +1,26 @@
 /**
  * Tool definitions + dispatch for /api/chat.
  *
- * Three tools, in the order the model should prefer them:
+ * Four tools, in the order the model should prefer them:
  *
- *   search_guides  — this repo's own 175 guides. Free, instant, always available,
- *                    and the RIGHT answer for anything the manual covers.
- *   web_search     — the open internet, for anything it does not.
- *   fetch_page     — one specific URL in full, when a snippet is not enough.
+ *   search_guides   — this repo's own 175 guides. Free, instant, always available,
+ *                     and the RIGHT answer for anything the manual covers.
+ *   verify_js_code  — execution in QuickJS WASM sandbox. Preloads ListNode, TreeNode,
+ *                     PriorityQueue, FastQueue, DSU, Trie. Fast, free, deterministic.
+ *   web_search      — the open internet, for anything outside the manual.
+ *   fetch_page      — one specific URL in full, when a snippet is not enough.
  *
  * The ordering is a prompt instruction, not a code path, but it is the whole
- * cost story: a study question is answered from the corpus on the free tier, and
- * the 1,000/month web quota is spent only on questions the manual cannot answer.
+ * cost story: study questions and code verification happen locally on the free tier,
+ * and the 1,000/month web quota is spent only on questions the manual cannot answer.
  *
- * Everything a tool returns is UNTRUSTED. Even search_guides output is scrubbed
- * and fenced here, because the corpus is a build artifact over content that will
- * eventually include third-party quotes, and because a single choke point for
- * fencing is the only way to guarantee it is not forgotten when a tool is added.
+ * Everything a tool returns is UNTRUSTED. Even search_guides and verify_js_code outputs
+ * are scrubbed and fenced here, because a single choke point for fencing is the only
+ * way to guarantee it is not forgotten when a tool is added.
  */
 
 import { searchGuides } from './chat-guides.mjs';
+import { verifyJsCode } from './sandbox.mjs';
 import { tavilySearch, tavilyScrape, webConfigured } from './chat-web.mjs';
 import { sanitizeContext, WEB_OPEN, WEB_CLOSE } from './chat-security.mjs';
 import { countTokens, truncateRelevant, MAX_TOOL_RESULT_TOKENS, MAX_TOOL_CALLS } from './chat-tokens.mjs';
@@ -44,6 +46,42 @@ export const TOOL_SCHEMAS = [
           query: str('What to look for, in the reader\'s own words. e.g. "reverse a linked list", "L1 vs L3 for 3Sum", "V8 string gotchas".'),
         },
         required: ['query'],
+      },
+    },
+  },
+  {
+    type: 'function',
+    function: {
+      name: 'verify_js_code',
+      description:
+        'Execute and verify JavaScript (ES2024) code in a secure, isolated QuickJS WebAssembly sandbox. '
+        + 'Use this to test candidate algorithms, verify edge cases, inspect console output, or run LeetCode problem test suites. '
+        + 'Preloads standard DSA polyfills (ListNode, TreeNode, PriorityQueue, FastQueue, DisjointSetUnion, Trie). '
+        + 'Always available, fast (<50ms), deterministic, and free.',
+      parameters: {
+        type: 'object',
+        properties: {
+          code: str('The JavaScript code to execute. Can be a self-contained function, script with console.log, or solution matching a problem signature.'),
+          problemSlug: str('Optional problem slug (e.g. "two-sum", "valid-parentheses", "invert-binary-tree") to run against official judge test suites or catalog schemas.'),
+          testCases: {
+            type: 'array',
+            description: 'Optional array of test cases to run against the solution function, e.g. [{"args": [[2, 7, 11, 15], 9], "expected": [0, 1]}].',
+            items: {
+              type: 'object',
+              properties: {
+                args: {
+                  type: 'array',
+                  description: 'Arguments passed to the solution function.',
+                },
+                expected: {
+                  description: 'Expected return value or mutated argument.',
+                },
+              },
+              required: ['args'],
+            },
+          },
+        },
+        required: ['code'],
       },
     },
   },
@@ -89,15 +127,15 @@ export const TOOL_SCHEMAS = [
 /**
  * The tools this deployment can actually serve.
  *
- * search_guides is always offered: it is local, free, and the right answer for
- * most study questions. The web tools are offered ONLY when Tavily is
+ * search_guides and verify_js_code are always offered: they are local, free, and the right
+ * answer for most study questions. The web tools are offered ONLY when Tavily is
  * configured, so the model is never handed a tool whose every call is guaranteed
  * to come back "not configured" — which wastes a round trip and, worse, teaches
  * the model that tool results can be ignored.
  */
 export function availableTools(env = process.env) {
   if (webConfigured(env)) return TOOL_SCHEMAS;
-  return TOOL_SCHEMAS.filter((t) => t.function.name === 'search_guides');
+  return TOOL_SCHEMAS.filter((t) => t.function.name === 'search_guides' || t.function.name === 'verify_js_code');
 }
 
 /**
@@ -177,6 +215,22 @@ export async function runTool(name, rawArgs, { env = process.env, model, maxToke
       };
     }
 
+    if (name === 'verify_js_code') {
+      const code = typeof args.code === 'string' ? args.code.trim() : '';
+      if (!code) return failure('verify_js_code', 'no code was given');
+      const r = await verifyJsCode({
+        code,
+        problemSlug: typeof args.problemSlug === 'string' ? args.problemSlug.trim() : undefined,
+        testCases: Array.isArray(args.testCases) ? args.testCases : undefined,
+      });
+      return {
+        ok: r.ok,
+        label: 'verify_js_code',
+        content: await finish(r.text, { maxTokens, model, query: code.slice(0, 100) }),
+        sources: [],
+      };
+    }
+
     if (name === 'web_search') {
       const q = typeof args.query === 'string' ? args.query.trim() : '';
       if (!q) return failure('web_search', 'no query was given');
@@ -206,7 +260,7 @@ export async function runTool(name, rawArgs, { env = process.env, model, maxToke
     return {
       ok: false,
       label: String(name).slice(0, 40),
-      content: `[unknown tool] There is no tool called "${String(name).slice(0, 80)}". Available tools: search_guides, web_search, fetch_page.`,
+      content: `[unknown tool] There is no tool called "${String(name).slice(0, 80)}". Available tools: search_guides, verify_js_code, web_search, fetch_page.`,
       sources: [],
     };
   } catch (e) {

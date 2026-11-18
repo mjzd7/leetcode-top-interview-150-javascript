@@ -538,6 +538,8 @@ async function main() {
     'parses a comma-separated allowlist and drops blanks');
 
   // Bug 5 regression: default production origins allowed even with an empty allowlist
+  check(checkOrigin(mockReq({ headers: { origin: 'https://invariant.mohitdagar.in' } }), { allowlist: [] }).ok === true,
+    'checkOrigin allows https://invariant.mohitdagar.in even when { allowlist: [] } is passed');
   check(checkOrigin(mockReq({ headers: { origin: 'https://invariant-js.vercel.app' } }), { allowlist: [] }).ok === true,
     'checkOrigin allows https://invariant-js.vercel.app even when { allowlist: [] } is passed');
   check(checkOrigin(mockReq({ headers: { origin: 'https://invariant-manual.vercel.app' } }), { allowlist: [] }).ok === true,

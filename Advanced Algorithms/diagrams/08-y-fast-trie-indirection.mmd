@@ -1,0 +1,27 @@
+flowchart TD
+    subgraph Top["Top Structure: X-Fast Trie on Theta(n/w) Representatives"]
+        direction TB
+        XFT["X-Fast Trie<br/>Stores exactly 1 representative key per bucket<br/>Space: O((n/w) * w) = O(n) Linear Space!<br/>Query Time: O(log w) binary search on prefix"]
+    end
+
+    subgraph Bottom["Bottom Structures: Balanced BSTs of Size Theta(w)"]
+        direction LR
+        subgraph B1["Bucket 1 [w/2 .. 2w]"]
+            T1["Balanced BST 1<br/>Keys: {x_1, ..., x_w}<br/>Representative: rep_1 in XFT"]
+        end
+        subgraph B2["Bucket 2 [w/2 .. 2w]"]
+            T2["Balanced BST 2<br/>Keys: {x_{w+1}, ..., x_{2w}}<br/>Representative: rep_2 in XFT"]
+        end
+        subgraph B3["Bucket 3 [w/2 .. 2w]"]
+            T3["Balanced BST 3<br/>Keys: {x_{2w+1}, ..., x_{3w}}<br/>Representative: rep_3 in XFT"]
+        end
+    end
+
+    XFT -->|points to rep_1| B1
+    XFT -->|points to rep_2| B2
+    XFT -->|points to rep_3| B3
+
+    subgraph DynamicMaintenance["Split / Merge Invariant Maintenance"]
+        Split["If bucket size > 2w:<br/>Split into two buckets of size w<br/>Insert new rep into XFT (costs O(w), but once per Omega(w) ops => O(1) amortized!)"]
+        Merge["If bucket size < w/2:<br/>Borrow / Merge with neighbor<br/>Update XFT reps (costs O(w), once per Omega(w) ops => O(1) amortized!)"]
+    end

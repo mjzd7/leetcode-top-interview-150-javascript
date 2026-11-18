@@ -1,0 +1,16 @@
+flowchart TD
+    Start(["predecessor(V, x)"]) --> CheckMax{"x > V.max ?"}
+    CheckMax -- Yes --> RetMax["Return V.max<br/>(O(1) time)"]
+    CheckMax -- No --> Decomp["Extract c = high(x), i = low(x)"]
+    
+    Decomp --> CheckMinCluster{"V.cluster[c] exists AND<br/>V.cluster[c].min != null AND<br/>i > V.cluster[c].min ?"}
+    CheckMinCluster -- Yes --> RecCluster["offset = predecessor(V.cluster[c], i)<br/>(1 recursive call on cluster)"]
+    RecCluster --> RetCluster["Return index(c, offset)"]
+    
+    CheckMinCluster -- No --> RecSummary["c_pred = predecessor(V.summary, c)<br/>(1 recursive call on summary)"]
+    RecSummary --> CheckSummaryNull{"c_pred == null ?"}
+    CheckSummaryNull -- Yes --> CheckNodeMin{"V.min != null AND<br/>x > V.min ?"}
+    CheckNodeMin -- Yes --> RetNodeMin["Return V.min<br/>(O(1) time)"]
+    CheckNodeMin -- No --> RetNull["Return null (No predecessor exists)"]
+    
+    CheckSummaryNull -- No --> RetSummaryMax["Return index(c_pred, V.cluster[c_pred].max)<br/>(O(1) lookup since max is stored!)"]

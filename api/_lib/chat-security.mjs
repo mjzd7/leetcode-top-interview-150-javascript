@@ -151,6 +151,8 @@ function matchesAllowlist(origin, allowlist) {
  * Returns { ok, reason, origin }.
  */
 export const DEFAULT_PRODUCTION_ORIGINS = [
+  'https://invariant.mohitdagar.in',
+  'https://mohitdagar.in',
   'https://invariant-js.vercel.app',
   'https://invariant-manual.vercel.app',
   'https://leetcode-top-interview-150-javascript.vercel.app',
