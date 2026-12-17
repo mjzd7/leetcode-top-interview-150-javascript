@@ -1,0 +1,18 @@
+<svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg">
+<defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1420"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+</defs>
+<rect x="20" y="20" width="860" height="480" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="1"/>
+<text x="450" y="50" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Box storage: 350 TB, ~100 GB/title, ~3,500 titles/box</text>
+<text x="450" y="72" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13">Storage appliance holds up to ~350 TB; each title with versions ≈ 100 GB; hot titles on fast flash near the edge; long tail stays further back</text>
+<rect x="60" y="130" width="380" height="100" rx="10" fill="#161C26" stroke="#1E293B" stroke-width="1"/>
+<text x="100" y="156" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="14">350 TB storage capacity</text>
+<text x="60" y="178" fill="#7DD3FC" font-family="system-ui, -apple-system, sans-serif" font-size="14">≈ 3,500 titles per box</text>
+<text x="60" y="200" fill="#C8FA4B" font-family="system-ui, -apple-system, sans-serif" font-size="14">~100 GB per title</text>
+<rect x="440" y="130" width="380" height="100" rx="10" fill="#161C26" stroke="#1E293B" stroke-width="1"/>
+<text x="530" y="156" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="14">Hot titles on fast flash near the edge</text>
+<text x="440" y="178" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="14">Long tail of rarely watched titles stays further back in the network</text>
+</svg>

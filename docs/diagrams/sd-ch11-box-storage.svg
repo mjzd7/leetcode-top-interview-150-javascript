@@ -1,0 +1,35 @@
+<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg">
+<defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1420"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#C8FA4B"/>
+    </marker>
+  </defs>
+<rect x="20" y="20" width="960" height="480" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1"/>
+<rect x="20" y="20" width="960" height="480" rx="12" fill="none" pointer-events="none"/>
+<text x="500" y="52" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="0.5">Box Storage Capacity</text>
+<text x="500" y="74" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13" letter-spacing="0.4">350 TB per appliance, ~100 GB/title, ~3,500 titles</text>
+<rect x="40" y="110" width="440" height="280" rx="10" fill="#161C26" stroke="#1E293B" stroke-width="1"/>
+<text x="260" y="136" text-anchor="middle" fill="#C8FA4B" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">One Open Connect Appliance</text>
+<text x="60" y="160" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Raw storage: 350 TB</text>
+<text x="60" y="184" fill="#7DD3FC" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">Per title (all versions/speeds/langs): ~100 GB</text>
+<text x="60" y="206" fill="#C8FA4B" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">350 TB ÷ 100 GB = 3,500 titles/box</text>
+<text x="60" y="230" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400">Far from full catalog — doesn't need to be</text>
+<text x="60" y="251" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400">Viewing is very uneven (power law)</text>
+<rect x="520" y="110" width="440" height="280" rx="10" fill="#161C26" stroke="#1E293B" stroke-width="1"/>
+<text x="740" y="136" text-anchor="middle" fill="#F5A524" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Hot vs. Cold Placement</text>
+<text x="540" y="160" fill="#4ADE80" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Hottest titles → fast flash storage</text>
+<text x="540" y="182" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="400">(small fraction = most views)</text>
+<text x="540" y="202" fill="#7DD3FC" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">Long tail of rare titles → spinning disk</text>
+<text x="540" y="224" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="400">(stays further back in network)</text>
+<text x="540" y="244" fill="#F5A524" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Netflix software predicts per-location need</text>
+<text x="540" y="266" fill="#F5A524" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400">Fills boxes at night (quiet hours)</text>
+<rect x="40" y="420" width="920" height="70" rx="10" fill="#161C26" stroke="#1E293B" stroke-width="1"/>
+<text x="500" y="446" text-anchor="middle" fill="#4ADE80" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Predictive Fill (Nightly)</text>
+<text x="60" y="470" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">Knows entire catalog; forecasts tomorrow's demand (trends, new seasons, regional popularity)</text>
+<text x="60" y="492" fill="#7DD3FC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="400">Copies predicted titles onto appliances during local off-peak hours</text>
+<text x="60" y="513" fill="#4ADE80" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">By evening rush, films already sit a few miles from viewers</text>
+</svg>

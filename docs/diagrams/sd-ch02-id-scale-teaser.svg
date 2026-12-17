@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Teaser: the counter answered 39 numbers a second, but the next question needs thousands across hundreds of machines with time-encoded IDs">
+  <rect x="0" y="0" width="960" height="440" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">The question left hanging</text>
+  <text x="480" y="92" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#E9EDF4">not 39 numbers a second, but thousands — on hundreds of machines at once</text>
+
+  <g fill="#1E293B" stroke="#334155">
+    <rect x="180" y="132" width="80" height="30" rx="4"/><rect x="280" y="132" width="80" height="30" rx="4"/><rect x="380" y="132" width="80" height="30" rx="4"/><rect x="480" y="132" width="80" height="30" rx="4"/><rect x="580" y="132" width="80" height="30" rx="4"/><rect x="680" y="132" width="80" height="30" rx="4"/>
+    <rect x="180" y="174" width="80" height="30" rx="4"/><rect x="280" y="174" width="80" height="30" rx="4"/><rect x="380" y="174" width="80" height="30" rx="4"/><rect x="480" y="174" width="80" height="30" rx="4"/><rect x="580" y="174" width="80" height="30" rx="4"/><rect x="680" y="174" width="80" height="30" rx="4"/>
+    <rect x="180" y="216" width="80" height="30" rx="4"/><rect x="280" y="216" width="80" height="30" rx="4"/><rect x="380" y="216" width="80" height="30" rx="4"/><rect x="480" y="216" width="80" height="30" rx="4"/><rect x="580" y="216" width="80" height="30" rx="4"/><rect x="680" y="216" width="80" height="30" rx="4"/>
+  </g>
+
+  <path d="M 480 250 L 480 288" stroke="#A78BFA" stroke-width="2" fill="none"/>
+  <polygon points="480,294 474,284 486,284" fill="#A78BFA"/>
+  <rect x="180" y="300" width="600" height="70" rx="10" fill="#0D1017" stroke="#A78BFA" stroke-width="1.6"/>
+  <text x="480" y="332" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#A78BFA">and you'd like the numbers to tell you roughly when they were made</text>
+  <text x="480" y="358" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#E9EDF4">in 2010, Twitter needed exactly that</text>
+
+  <text x="480" y="410" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C8FA4B">the answer they built was named after something no one expected</text>
+</svg>

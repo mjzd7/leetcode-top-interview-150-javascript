@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="A few choices: base 62 keys six or seven characters long, a counter in blocks or a hash with collision check, a cache for popular links, and a redirect decision that is secretly about money">
+  <rect x="0" y="0" width="960" height="500" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="56" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">A few choices</text>
+  <text x="480" y="86" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">the whole of a URL shortener comes down to these</text>
+
+  <g font-family="'Helvetica Neue', Arial, sans-serif">
+    <rect x="90" y="112" width="370" height="150" rx="10" fill="#0D1017" stroke="#C8FA4B" stroke-width="1.8"/>
+    <text x="275" y="150" text-anchor="middle" font-size="19" fill="#C8FA4B">base 62 keys</text>
+    <text x="275" y="184" text-anchor="middle" font-size="16" fill="#E9EDF4">six or seven characters long</text>
+    <text x="275" y="222" text-anchor="middle" font-size="15" fill="#94A3B8">62 to the sixth covers 12 billion links</text>
+
+    <rect x="500" y="112" width="370" height="150" rx="10" fill="#0D1017" stroke="#7DD3FC" stroke-width="1.8"/>
+    <text x="685" y="150" text-anchor="middle" font-size="19" fill="#7DD3FC">counter or hash</text>
+    <text x="685" y="184" text-anchor="middle" font-size="16" fill="#E9EDF4">a counter handed out in blocks</text>
+    <text x="685" y="216" text-anchor="middle" font-size="16" fill="#E9EDF4">or a hash with a collision check</text>
+
+    <rect x="90" y="292" width="370" height="150" rx="10" fill="#0D1017" stroke="#4ADE80" stroke-width="1.8"/>
+    <text x="275" y="330" text-anchor="middle" font-size="19" fill="#4ADE80">a cache</text>
+    <text x="275" y="364" text-anchor="middle" font-size="16" fill="#E9EDF4">for the popular links</text>
+    <text x="275" y="402" text-anchor="middle" font-size="15" fill="#94A3B8">20 million links in 10 GB of memory</text>
+
+    <rect x="500" y="292" width="370" height="150" rx="10" fill="#0D1017" stroke="#F5A524" stroke-width="1.8"/>
+    <text x="685" y="330" text-anchor="middle" font-size="19" fill="#F5A524">a redirect decision</text>
+    <text x="685" y="364" text-anchor="middle" font-size="16" fill="#E9EDF4">permanent saves work</text>
+    <text x="685" y="398" text-anchor="middle" font-size="15" fill="#94A3B8">temporary counts clicks — secretly about money</text>
+  </g>
+  <text x="480" y="478" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">and, hardest of all, a promise to keep working forever</text>
+</svg>

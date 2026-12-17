@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600">
+  <defs>
+    <style>
+      .bg { fill: #0D1017; }
+      .card { fill: #0D1017; stroke: #1E293B; stroke-width: 2; rx: 12; }
+      .ink { fill: #E9EDF4; font-family: system-ui, -apple-system, sans-serif; font-size: 14px; }
+      .muted { fill: #94A3B8; font-family: system-ui, -apple-system, sans-serif; font-size: 12px; }
+      .accent { fill: #C8FA4B; font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; }
+      .chip { fill: #161C25; stroke: #1E293B; stroke-width: 1.5; rx: 6; }
+      .person { fill: #0D1017; stroke: #94A3B8; stroke-width: 1.5; rx: 4; }
+      .arrow { stroke: #E9EDF4; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#E9EDF4"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1000" height="600"/>
+
+  <rect x="40" y="40" width="920" height="520" class="card"/>
+
+  <text x="50" y="78" class="accent">The envelope for a group</text>
+  <text x="50" y="100" class="muted">One photo of a cake to 255 other members = 765 little messages</text>
+
+  <!-- Group grid (256 people) -->
+  <g transform="translate(60, 160)">
+    <text x="0" y="-10" class="ink" font-size="11">a family group of 256 people</text>
+    <g transform="translate(0, 10)">
+      <!-- 16x16 grid of dots -->
+      <script>/* placeholder */</script>
+    </g>
+  </g>
+
+  <!-- Dots grid drawn as circles -->
+  <g transform="translate(60, 170)">
+    <circle cx="5" cy="5" r="2" fill="#94A3B8"/>
+    <circle cx="15" cy="5" r="2" fill="#94A3B8"/>
+    <circle cx="25" cy="5" r="2" fill="#94A3B8"/>
+    <circle cx="35" cy="5" r="2" fill="#94A3B8"/>
+    <circle cx="45" cy="5" r="2" fill="#94A3B8"/>
+    <circle cx="5" cy="15" r="2" fill="#94A3B8"/>
+    <circle cx="15" cy="15" r="2" fill="#94A3B8"/>
+    <circle cx="25" cy="15" r="2" fill="#94A3B8"/>
+    <circle cx="35" cy="15" r="2" fill="#94A3B8"/>
+    <circle cx="45" cy="15" r="2" fill="#94A3B8"/>
+    <circle cx="5" cy="25" r="2" fill="#94A3B8"/>
+    <circle cx="15" cy="25" r="2" fill="#94A3B8"/>
+    <circle cx="25" cy="25" r="2" fill="#94A3B8"/>
+    <circle cx="35" cy="25" r="2" fill="#94A3B8"/>
+    <circle cx="45" cy="25" r="2" fill="#94A3B8"/>
+    <circle cx="5" cy="35" r="2" fill="#94A3B8"/>
+    <circle cx="15" cy="35" r="2" fill="#94A3B8"/>
+    <circle cx="25" cy="35" r="2" fill="#94A3B8"/>
+    <circle cx="35" cy="35" r="2" fill="#94A3B8"/>
+    <circle cx="45" cy="35" r="2" fill="#94A3B8"/>
+    <circle cx="5" cy="45" r="2" fill="#94A3B8"/>
+    <circle cx="15" cy="45" r="2" fill="#94A3B8"/>
+    <circle cx="25" cy="45" r="2" fill="#94A3B8"/>
+    <circle cx="35" cy="45" r="2" fill="#94A3B8"/>
+    <circle cx="45" cy="45" r="2" fill="#94A3B8"/>
+    <text x="0" y="70" class="muted" font-size="10">256 dots = 256 members</text>
+  </g>
+
+  <!-- Envelope -->
+  <rect x="430" y="170" width="260" height="160" rx="8" fill="#161C25" stroke="#1E293B" stroke-width="2"/>
+  <path d="M430 250 L560 210 L690 250" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <text x="500" y="310" class="accent" font-size="14">one photo of a cake</text>
+  <text x="500" y="330" class="muted" font-size="10">delivered to 255 others</text>
+
+  <!-- Receipts math -->
+  <rect x="740" y="170" width="200" height="160" rx="8" class="chip"/>
+  <text x="755" y="196" class="accent" font-size="12">255 deliveries</text>
+  <text x="755" y="220" class="ink" font-size="12">+ up to 255 delivery receipts</text>
+  <text x="755" y="244" class="ink" font-size="12">+ up to 255 read receipts</text>
+  <rect x="755" y="256" width="170" height="36" rx="6" fill="#0D1017" stroke="#C8FA4B" stroke-width="2"/>
+  <text x="763" y="280" class="accent" font-size="14">765</text>
+  <text x="795" y="282" class="muted" font-size="10">little messages from one cake</text>
+
+  <path d="M190 250 L420 250" class="arrowback"/>
+  <path d="M690 250 L730 250" class="arrowback"/>
+
+  <text x="50" y="555" class="muted" font-size="11">[01:10:02 - 01:11:21] · group size limits exist because every member adds cost to every message</text>
+</svg>

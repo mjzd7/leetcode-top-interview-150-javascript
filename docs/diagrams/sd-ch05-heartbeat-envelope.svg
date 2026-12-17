@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Heartbeat envelope — 2,280,000 phones">
+<defs><marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#7DD3FC"/></marker></defs>
+<rect x="0" y="0" width="960" height="540" fill="#0D1017" stroke="#1E293B" stroke-width="2" rx="12"/>
+<text x="480.0" y="42" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="25" fill="#F5A524" font-weight="normal">Heartbeat envelope — 2,280,000 phones</text>
+<text x="480" y="104" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="20" fill="#E9EDF4" font-weight="normal">Heartbeat envelope — 2,280,000 phones</text>
+<text x="480" y="132" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#E9EDF4" font-weight="normal">2,280,000 phones ÷ 300 s ≈ 7,600 heartbeats per second</text>
+<text x="480" y="158" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#94A3B8" font-weight="normal">each heartbeat: a few bytes, almost no work</text>
+<line x1="200" y1="330" x2="760" y2="330" stroke="#1E293B" stroke-width="1"/>
+<text x="200" y="312" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#94A3B8" font-weight="normal">0</text>
+<text x="480" y="312" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#F5A524" font-weight="normal">≈ 7,600 / s</text>
+<text x="760" y="312" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#94A3B8" font-weight="normal">sustained all day</text>
+<circle cx="220" cy="370" r="10" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.5"/>
+<text x="220" y="388" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="10" fill="#94A3B8" font-weight="normal">phone</text>
+<line x1="220" y1="356" x2="220" y2="342" stroke="#4ADE80" stroke-width="1" marker-end="url(#arrow)"/>
+<circle cx="308" cy="370" r="10" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.5"/>
+<text x="308" y="388" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="10" fill="#94A3B8" font-weight="normal">phone</text>
+<line x1="308" y1="356" x2="308" y2="342" stroke="#4ADE80" stroke-width="1" marker-end="url(#arrow)"/>
+<circle cx="396" cy="370" r="10" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.5"/>
+<text x="396" y="388" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="10" fill="#94A3B8" font-weight="normal">phone</text>
+<line x1="396" y1="356" x2="396" y2="342" stroke="#4ADE80" stroke-width="1" marker-end="url(#arrow)"/>
+<circle cx="484" cy="370" r="10" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.5"/>
+<text x="484" y="388" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="10" fill="#94A3B8" font-weight="normal">phone</text>
+<line x1="484" y1="356" x2="484" y2="342" stroke="#4ADE80" stroke-width="1" marker-end="url(#arrow)"/>
+<circle cx="572" cy="370" r="10" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.5"/>
+<text x="572" y="388" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="10" fill="#94A3B8" font-weight="normal">phone</text>
+<line x1="572" y1="356" x2="572" y2="342" stroke="#4ADE80" stroke-width="1" marker-end="url(#arrow)"/>
+<circle cx="660" cy="370" r="10" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.5"/>
+<text x="660" y="388" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="10" fill="#94A3B8" font-weight="normal">phone</text>
+<line x1="660" y1="356" x2="660" y2="342" stroke="#4ADE80" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="480" y="430" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#94A3B8" font-weight="normal">steady pattern like rain on a roof — minimal computation, persistent background load</text>
+</svg>

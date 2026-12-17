@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="The birthday surprise: with 3.5 trillion keys the first collision arrives after about 2.3 million links, less than a day's work">
+  <rect x="0" y="0" width="960" height="500" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">The birthday surprise</text>
+
+  <rect x="70" y="84" width="400" height="200" rx="10" fill="#0D1017" stroke="#A78BFA" stroke-width="1.6"/>
+  <text x="270" y="122" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#A78BFA">23 people, 365 days</text>
+  <text x="270" y="160" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#E9EDF4">more likely than not that two share a birthday</text>
+  <text x="270" y="196" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">collisions arrive far sooner than intuition expects</text>
+  <g fill="#A78BFA">
+    <circle cx="180" cy="238" r="7"/><circle cx="220" cy="238" r="7"/><circle cx="260" cy="238" r="7"/>
+    <circle cx="300" cy="238" r="7"/><circle cx="340" cy="238" r="7"/><circle cx="380" cy="238" r="7"/>
+  </g>
+
+  <rect x="490" y="84" width="400" height="200" rx="10" fill="#0D1017" stroke="#F4557A" stroke-width="1.6"/>
+  <text x="690" y="122" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#F4557A">3.5 trillion possible seven-character keys</text>
+  <rect x="520" y="146" width="340" height="22" rx="4" fill="#1E293B" stroke="#334155"/>
+  <rect x="520" y="146" width="6" height="22" rx="2" fill="#F4557A"/>
+  <text x="690" y="196" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F4557A">first collision: after only about 2 and a third million links</text>
+  <text x="690" y="228" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">less than a day's work for our busy service</text>
+  <text x="690" y="258" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">a check on every insert and a fallback are mandatory</text>
+
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="15">
+    <rect x="180" y="322" width="220" height="44" rx="8" fill="#1E293B" stroke="#334155"/><text x="290" y="350" text-anchor="middle" fill="#E9EDF4">address one</text>
+    <rect x="180" y="388" width="220" height="44" rx="8" fill="#1E293B" stroke="#334155"/><text x="290" y="416" text-anchor="middle" fill="#E9EDF4">address two</text>
+    <path d="M 400 344 L 560 385 M 400 410 L 560 390" stroke="#F4557A" stroke-width="2" fill="none"/>
+    <rect x="560" y="368" width="180" height="44" rx="8" fill="#0D1017" stroke="#F4557A" stroke-width="2"/><text x="650" y="396" text-anchor="middle" font-family="'Courier New', monospace" font-size="16" fill="#F4557A">H05BV0k</text>
+    <text x="800" y="396" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">same key</text>
+  </g>
+  <text x="480" y="472" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">two different long addresses, one short key</text>
+</svg>

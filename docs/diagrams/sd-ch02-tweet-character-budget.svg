@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="The 140-character limit: a long address uses 120 characters while a short link uses 13">
+  <rect x="0" y="0" width="960" height="420" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="58" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">A limit of 140 characters</text>
+
+  <text x="120" y="112" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">the long address</text>
+  <rect x="120" y="126" width="720" height="36" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="120" y="126" width="617" height="36" rx="6" fill="#F5A524" opacity="0.88"/>
+  <text x="856" y="152" text-anchor="end" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E9EDF4">120 of them</text>
+  <text x="120" y="196" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F5A524">almost no room left for the message</text>
+
+  <text x="120" y="262" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">a short link</text>
+  <rect x="120" y="276" width="720" height="36" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="120" y="276" width="67" height="36" rx="6" fill="#7DD3FC" opacity="0.92"/>
+  <text x="200" y="302" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E9EDF4">13 characters</text>
+  <text x="120" y="346" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7DD3FC">and 127 characters left for the words</text>
+
+  <text x="480" y="392" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">when Twitter capped tweets at 140, a short link became a necessity</text>
+</svg>

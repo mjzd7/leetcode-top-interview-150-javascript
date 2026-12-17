@@ -1,0 +1,22 @@
+<svg viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1420"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur"/>
+      <feOffset in="blur" dx="0" dy="8" result="offsetBlur"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.35"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="20" y="20" width="760" height="380" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1"/>
+  <rect x="20" y="20" width="760" height="380" rx="12" fill="none" pointer-events="none"/>
+  <g transform="translate(40, 60)">
+    <circle cx="0" cy="0" r="30" fill="#161C26"/>
+    <text x="0" y="0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">Hex cell</text>
+  </g>
+  <text x="400" y="56" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="0.5">Geohash Map</text>
+  <text x="400" y="76" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13" letter-spacing="0.4">Recursive halving of the map — Gustavo Niemeyer, 2008</text>
+</svg>

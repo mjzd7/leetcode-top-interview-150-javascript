@@ -25,10 +25,11 @@ const GUIDE_DIRS = [
   { dir: 'docs/modern-engineer-skills', category: 'MODERN ENGINEER SKILLS', pattern: 'Modern Engineer Skills' },
   { dir: 'docs/fresher-roadmap', category: 'FRESHER ROADMAP', pattern: 'Fresher Roadmap' },
   { dir: 'docs/mid-level-roadmap', category: 'MID-LEVEL ROADMAP', pattern: 'Mid-level Roadmap' },
+  { dir: 'docs/system-design', category: 'SYSTEM DESIGN', pattern: 'Pillow Academy · System Design Mastery' },
   { dir: 'Advanced Algorithms', category: 'ADVANCED ALGORITHMS', pattern: 'Harvard CS 224 · Advanced Algorithms' },
 ];
 // Portal-internal files inside the guide dirs (never curriculum items).
-const GUIDE_SKIP_FILES = new Set(['_TEMPLATE-subpage.md', '00-INDEX.md', '00-IA-PLAN.md']);
+const GUIDE_SKIP_FILES = new Set(['_TEMPLATE.md', '_TEMPLATE-subpage.md', '00-INDEX.md', '00-IA-PLAN.md']);
 const SUBDIR_SKIP = new Set(['node_modules', 'scripts', 'docs', 'diagrams', 'transcripts', 'video-assets']);
 
 function stripFrontmatter(rawContent) {
@@ -77,7 +78,11 @@ function scanDirectory(dir, categoryName) {
   }
 
   if (items.length > 0) {
-    items.sort((a, b) => a.filename.localeCompare(b.filename));
+    items.sort((a, b) => {
+      if (a.filename === 'index.md') return -1;
+      if (b.filename === 'index.md') return 1;
+      return a.filename.localeCompare(b.filename);
+    });
     curriculum.push({
       category: categoryName,
       items
@@ -115,18 +120,21 @@ const CATEGORY_ORDER = {
   'MAANG GUIDES': 2,
   'FRESHER ROADMAP': 3,
   'MID-LEVEL ROADMAP': 4,
-  'ADVANCED ALGORITHMS': 6,
+  'SYSTEM DESIGN': 6,
+  'ADVANCED ALGORITHMS': 7,
 };
 const orderKey = (name) => (name in CATEGORY_ORDER ? CATEGORY_ORDER[name] : 5);
 curriculum.sort((a, b) => orderKey(a.category) - orderKey(b.category));
 
-// Copy Advanced Algorithms visual assets (diagrams/ and video-assets/) into docs/ so
-// relative links inside lecture notes resolve cleanly in the static web portal.
-for (const assetSubdir of ['diagrams', 'video-assets']) {
-  const srcAssetDir = path.join(ROOT_DIR, 'Advanced Algorithms', assetSubdir);
-  const destAssetDir = path.join(DOCS_DIR, assetSubdir);
-  if (fs.existsSync(srcAssetDir)) {
-    fs.cpSync(srcAssetDir, destAssetDir, { recursive: true });
+// Copy visual assets (diagrams/ and video-assets/) into docs/ so
+// relative links inside lecture & system design notes resolve cleanly in the static web portal.
+for (const sourceRoot of [path.join(ROOT_DIR, 'Advanced Algorithms'), path.join(DOCS_DIR, 'system-design')]) {
+  for (const assetSubdir of ['diagrams', 'video-assets']) {
+    const srcAssetDir = path.join(sourceRoot, assetSubdir);
+    const destAssetDir = path.join(DOCS_DIR, assetSubdir);
+    if (fs.existsSync(srcAssetDir)) {
+      fs.cpSync(srcAssetDir, destAssetDir, { recursive: true });
+    }
   }
 }
 

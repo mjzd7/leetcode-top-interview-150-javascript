@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" role="img" aria-label="The envelope: 209M requests per day, 86,400 seconds, about 2,400 requests a second, about 270 per server">
+  <rect x="0" y="0" width="700" height="420" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="350" y="56" text-anchor="middle" fill="#F5A524" font-size="20" font-weight="700" font-family="system-ui, sans-serif" letter-spacing="0.5">The envelope</text>
+  <text x="350" y="82" text-anchor="middle" fill="#94A3B8" font-size="13" font-family="system-ui, sans-serif">Stack Overflow on the back of the envelope</text>
+  <rect x="90" y="120" width="520" height="120" rx="10" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+  <text x="350" y="150" text-anchor="middle" fill="#C8FA4B" font-size="22" font-weight="800" font-family="system-ui, sans-serif">209,000,000 requests in a day</text>
+  <text x="350" y="178" text-anchor="middle" fill="#E9EDF4" font-size="15" font-family="system-ui, sans-serif">&#247; 86,400 seconds</text>
+  <text x="350" y="208" text-anchor="middle" fill="#C8FA4B" font-size="22" font-weight="800" font-family="system-ui, sans-serif">&#8801; 2,400 requests a second, on average</text>
+  <line x1="350" y1="236" x2="350" y2="254" stroke="#F5A524" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="350" y="276" text-anchor="middle" fill="#E9EDF4" font-size="15" font-family="system-ui, sans-serif">Spread across nine web servers: &#8801;</text>
+  <text x="350" y="304" text-anchor="middle" fill="#C8FA4B" font-size="26" font-weight="800" font-family="system-ui, sans-serif">270 requests a second each</text>
+  <text x="350" y="360" text-anchor="middle" fill="#94A3B8" font-size="12" font-style="italic" font-family="system-ui, sans-serif">a comfortable pace for a well-written program on a strong machine</text>
+</svg>

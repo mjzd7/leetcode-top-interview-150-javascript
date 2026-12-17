@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="Read envelope: 10 billion clicks a month, about 3900 a second, 100 reads per write">
+  <rect x="0" y="0" width="960" height="470" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="56" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">The envelope: reads</text>
+
+  <rect x="90" y="86" width="780" height="300" rx="8" fill="#0D1017" stroke="#334155" stroke-width="1.5"/>
+  <polyline points="90,86 480,204 870,86" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="18">
+    <text x="140" y="236"><tspan fill="#F5A524">100,000,000 &#215; 100</tspan><tspan fill="#E9EDF4"> clicks over each link's life</tspan></text>
+    <text x="140" y="280"><tspan fill="#F5A524">= 10,000,000,000</tspan><tspan fill="#E9EDF4"> clicks a month</tspan></text>
+    <text x="140" y="324"><tspan fill="#7DD3FC">&#8776; 3,900</tspan><tspan fill="#E9EDF4"> clicks a second</tspan></text>
+    <text x="140" y="360"><tspan fill="#94A3B8">still not huge, but now 100 reads for every write</tspan></text>
+  </g>
+
+  <rect x="140" y="398" width="320" height="56" rx="10" fill="#0D1017" stroke="#C8FA4B" stroke-width="1.6"/>
+  <text x="300" y="436" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#C8FA4B">100 : 1</text>
+  <text x="500" y="434" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E9EDF4">reads for every write — this system is overwhelmingly about reading</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" width="960" height="450" role="img" aria-label="Search: each tweet written once into one in-memory index shard; each search asks every shard at once and gathers answers in about 0.1 seconds">
+  <rect x="0" y="0" width="960" height="450" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#F5A524">Search: the exact opposite</text>
+  <rect x="80" y="110" width="230" height="66" rx="8" fill="#1E293B" stroke="#F5A524" stroke-width="1.5"/>
+  <text x="195" y="138" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F5A524">each new tweet</text>
+  <text x="195" y="162" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">written once, into one part</text>
+  <circle cx="460" cy="143" r="7" fill="#F5A524"/>
+  <line x1="310" y1="143" x2="450" y2="143" stroke="#F5A524" stroke-width="2"/>
+  <text x="460" y="200" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">one in-memory index, split into parts</text>
+  <g fill="#111722" stroke="#1E293B" stroke-width="1.5">
+    <rect x="640" y="100" width="220" height="46" rx="8"/><rect x="640" y="160" width="220" height="46" rx="8"/><rect x="640" y="220" width="220" height="46" rx="8"/><rect x="640" y="280" width="220" height="46" rx="8"/>
+  </g>
+  <g fill="#4ADE80"><circle cx="838" cy="123" r="6"/><circle cx="838" cy="183" r="6"/><circle cx="838" cy="243" r="6"/><circle cx="838" cy="303" r="6"/></g>
+  <g stroke="#4ADE80" stroke-width="1.5" fill="none">
+    <path d="M 500 143 L 630 123"/><path d="M 500 143 L 630 183"/><path d="M 500 143 L 630 243"/><path d="M 500 143 L 630 303"/>
+  </g>
+  <text x="480" y="372" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#E9EDF4">Each search asks every part at the same time and gathers the answers ≈ 0.1 s.</text>
+  <text x="480" y="410" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#C8FA4B">Write once, read everywhere — write for the opposite reason.</text>
+  <text x="480" y="438" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">Searching is rare and every search is different: nothing worth preparing in advance.</text>
+</svg>

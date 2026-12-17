@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" role="img" aria-label="The final lesson: the envelope tells you when a system must be huge and just as often that it can stay small; 270 requests a second per server calls for good code good hardware and people paying attention">
+  <rect x="0" y="0" width="700" height="420" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="350" y="56" text-anchor="middle" fill="#F5A524" font-size="20" font-weight="700" font-family="system-ui, sans-serif" letter-spacing="0.5">The final lesson</text>
+  <rect x="90" y="130" width="520" height="140" rx="10" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+  <text x="350" y="166" text-anchor="middle" fill="#E9EDF4" font-size="14" font-family="system-ui, sans-serif">the envelope tells you when a system must be huge</text>
+  <text x="350" y="192" text-anchor="middle" fill="#7DD3FC" font-size="15" font-weight="800" font-family="system-ui, sans-serif">and, just as often, that it can stay small</text>
+  <text x="350" y="222" text-anchor="middle" fill="#C8FA4B" font-size="20" font-weight="800" font-family="system-ui, sans-serif">270 requests a second per server</text>
+  <text x="350" y="254" text-anchor="middle" fill="#94A3B8" font-size="12" font-family="system-ui, sans-serif">calls for good code, good hardware and people paying attention,</text>
+  <text x="350" y="270" text-anchor="middle" fill="#94A3B8" font-size="12" font-family="system-ui, sans-serif">far more than for a planet-wide architecture</text>
+</svg>

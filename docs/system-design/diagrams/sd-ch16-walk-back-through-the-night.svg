@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" role="img" aria-label="Walk back through the night recap: Fermi piano tuners, TinyURL, Snowflake, Twitter timelines, WhatsApp, YouTube 301, Uber H3, Dropbox parity, Netflix boxes, Discord ScyllaDB, Google prefix top 10">
+  <rect x="0" y="0" width="700" height="420" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="350" y="46" text-anchor="middle" fill="#F5A524" font-size="17" font-weight="700" font-family="system-ui, sans-serif" letter-spacing="0.5">walk back through the night</text>
+  <g transform="translate(30, 120)">
+    <!-- row 1 -->
+    <rect x="20" y="0" width="125" height="75" rx="7" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+    <text x="82" y="26" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">Fermi's scraps of paper</text>
+    <text x="82" y="44" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">and the piano tuners of Chicago</text>
+    <path d="M 155 37 L 185 37" stroke="#7DD3FC" stroke-width="2"/>
+    <path d="M 185 37 L 195 30 L 195 44 Z" fill="#7DD3FC"/>
+    <rect x="205" y="0" width="125" height="75" rx="7" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+    <text x="267" y="26" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">TinyURL, 2002</text>
+    <text x="267" y="44" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">62 chars, six or seven of them</text>
+    <path d="M 340 37 L 370 37" stroke="#7DD3FC" stroke-width="2"/>
+    <path d="M 370 37 L 380 30 L 380 44 Z" fill="#7DD3FC"/>
+    <rect x="390" y="0" width="125" height="75" rx="7" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+    <text x="452" y="26" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">Snowflake, 2010</text>
+    <text x="452" y="44" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">41 / 10 / 12 bits</text>
+    <path d="M 525 37 L 555 37" stroke="#7DD3FC" stroke-width="2"/>
+    <path d="M 555 37 L 565 30 L 565 44 Z" fill="#7DD3FC"/>
+    <rect x="575" y="0" width="125" height="75" rx="7" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+    <text x="637" y="26" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">Twitter timelines</text>
+    <text x="637" y="44" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">push or pull, 300K reads/s</text>
+    <!-- row 2 -->
+    <path d="M 700 75 L 670 75" stroke="#7DD3FC" stroke-width="2"/>
+    <path d="M 670 75 L 660 82 L 660 68 Z" fill="#7DD3FC"/>
+    <rect x="575" y="120" width="125" height="75" rx="7" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+    <text x="637" y="146" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">WhatsApp</text>
+    <text x="637" y="164" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">2M phones, one server</text>
+    <path d="M 555 157 L 525 157" stroke="#7DD3FC" stroke-width="2"/>
+    <path d="M 525 157 L 515 150 L 515 164 Z" fill="#7DD3FC"/>
+    <rect x="390" y="120" width="125" height="75" rx="7" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+    <text x="452" y="146" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">YouTube 301</text>
+    <text x="452" y="164" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">views paused at 301</text>
+    <path d="M 380 157 L 350 157" stroke="#7DD3FC" stroke-width="2"/>
+    <path d="M 350 157 L 340 150 L 340 164 Z" fill="#7DD3FC"/>
+    <rect x="205" y="120" width="125" height="75" rx="7" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+    <text x="267" y="146" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">Uber's H3</text>
+    <text x="267" y="164" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">122 cells at the top</text>
+    <path d="M 195 157 L 165 157" stroke="#7DD3FC" stroke-width="2"/>
+    <path d="M 165 157 L 155 150 L 155 164 Z" fill="#7DD3FC"/>
+    <rect x="20" y="120" width="125" height="75" rx="7" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+    <text x="82" y="146" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">Dropbox parity</text>
+    <text x="82" y="164" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="system-ui, sans-serif">sums, not endless copies</text>
+    <path d="M 20 195 L 250 195" stroke="#C8FA4B" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M 250 195 L 240 188 L 240 202 Z" fill="#C8FA4B"/>
+  </g>
+  <text x="135" y="225" text-anchor="middle" fill="#C8FA4B" font-size="11" font-style="italic" font-family="system-ui, sans-serif">plus Reddit 12 KB estimates, Discord folding 10,000 into one, Netflix boxes inside ISPs, Google top-10 prefixes</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="520" fill="#0D1017"/>
+  <rect x="20" y="20" width="960" height="480" fill="none" stroke="#1E293B" stroke-width="2" rx="12"/>
+
+  <rect x="40" y="60" width="920" height="400" fill="#131B26" rx="10"/>
+
+  <text x="500" y="100" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, sans-serif" font-size="20" font-weight="600">The swap</text>
+  <text x="500" y="124" text-anchor="middle" fill="#94A3B8" font-size="13">build behind the curtain, switch in an instant</text>
+
+  <!-- Old lists machine -->
+  <g transform="translate(130, 180)">
+    <rect x="0" y="0" width="340" height="220" fill="#0F172A" stroke="#1E293B" stroke-width="2" rx="8"/>
+    <rect x="12" y="12" width="316" height="34" fill="#1E293B" rx="4"/>
+    <text x="30" y="36" fill="#F4557A" font-size="13" font-weight="600">the old lists</text>
+    <text x="30" y="56" fill="#94A3B8" font-size="12">keep answering</text>
+    <!-- nodes -->
+    <circle cx="60" cy="100" r="10" fill="#4ADE80"/>
+    <circle cx="100" cy="85" r="10" fill="#4ADE80"/>
+    <circle cx="140" cy="100" r="10" fill="#4ADE80"/>
+    <circle cx="180" cy="85" r="10" fill="#4ADE80"/>
+    <circle cx="220" cy="100" r="10" fill="#4ADE80"/>
+    <rect x="260" y="85" width="60" height="30" fill="#111827" rx="4"/>
+    <text x="170" y="190" text-anchor="middle" fill="#94A3B8" font-size="12">old structure in memory</text>
+  </g>
+
+  <!-- Arrow down -->
+  <line x1="300" y1="400" x2="300" y2="440" stroke="#C8FA4B" stroke-width="3"/>
+  <polygon points="296 446, 304 446, 300 434" fill="#C8FA4B"/>
+  <text x="300" y="455" text-anchor="middle" fill="#C8FA4B" font-size="12" font-weight="600">swap</text>
+
+  <!-- New lists machine -->
+  <g transform="translate(530, 180)">
+    <rect x="0" y="0" width="340" height="220" fill="#0F172A" stroke="#1E293B" stroke-width="2" rx="8"/>
+    <rect x="12" y="12" width="316" height="34" fill="#1E293B" rx="4"/>
+    <text x="30" y="36" fill="#4ADE80" font-size="13" font-weight="600">the new lists</text>
+    <text x="30" y="56" fill="#94A3B8" font-size="12">loaded alongside, ready</text>
+    <circle cx="60" cy="100" r="10" fill="#7DD3FC"/>
+    <circle cx="100" cy="85" r="10" fill="#7DD3FC"/>
+    <circle cx="140" cy="100" r="10" fill="#7DD3FC"/>
+    <circle cx="180" cy="85" r="10" fill="#7DD3FC"/>
+    <circle cx="220" cy="100" r="10" fill="#7DD3FC"/>
+    <rect x="260" y="85" width="60" height="30" fill="#111827" rx="4"/>
+    <text x="170" y="190" text-anchor="middle" fill="#94A3B8" font-size="12">new structure in memory</text>
+  </g>
+
+  <text x="500" y="470" text-anchor="middle" fill="#94A3B8" font-size="13">nobody typing at that moment sees a gap</text>
+</svg>

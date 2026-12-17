@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-label="A cache of 20 million popular links at 500 bytes each is 10 gigabytes and fits in one server's memory, so most clicks never reach the database">
+  <rect x="0" y="0" width="960" height="460" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">The cache: keep the popular links in memory</text>
+
+  <g fill="#7DD3FC">
+    <circle cx="150" cy="180" r="6"/><circle cx="200" cy="180" r="6"/><circle cx="250" cy="180" r="6"/>
+    <circle cx="300" cy="180" r="6"/><circle cx="350" cy="180" r="6"/><circle cx="400" cy="180" r="6"/>
+  </g>
+  <text x="275" y="160" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">a stream of clicks</text>
+  <path d="M 420 180 L 480 180" stroke="#7DD3FC" stroke-width="2" fill="none"/>
+  <polygon points="486,180 476,174 476,186" fill="#7DD3FC"/>
+
+  <rect x="490" y="136" width="240" height="88" rx="10" fill="#0D1017" stroke="#C8FA4B" stroke-width="2"/>
+  <text x="610" y="172" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#C8FA4B">the cache</text>
+  <text x="610" y="200" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#E9EDF4">20 million popular links</text>
+
+  <text x="610" y="252" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C8FA4B">20,000,000 &#215; 500 bytes = 10 GB</text>
+  <text x="610" y="278" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">fits in the memory of one ordinary server</text>
+
+  <path d="M 610 288 L 610 322" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  <text x="790" y="330" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">rare forgotten links only</text>
+  <ellipse cx="800" cy="240" rx="46" ry="16" fill="#1E293B" stroke="#94A3B8"/>
+  <path d="M 754 240 L 754 272 A 46 16 0 0 0 846 272 L 846 240" fill="#1E293B" stroke="#94A3B8"/>
+  <path d="M 754 256 A 46 16 0 0 0 846 256" fill="none" stroke="#94A3B8"/>
+  <text x="800" y="316" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">the database</text>
+
+  <text x="480" y="392" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#C8FA4B">most clicks never touch the database at all</text>
+  <text x="480" y="422" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">the few that do are years-old links that can afford a few extra milliseconds</text>
+</svg>

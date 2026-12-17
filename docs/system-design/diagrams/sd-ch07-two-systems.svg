@@ -1,0 +1,65 @@
+<svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg">
+  <!-- sd-ch07-two-systems.svg — Two systems working together (summary funnel) -->
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1420"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur"/>
+      <feOffset in="blur" dx="0" dy="8" result="offsetBlur"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.35"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="12" y="12" width="776" height="436" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1"/>
+  <rect x="12" y="12" width="776" height="436" rx="12" fill="none" pointer-events="none"/>
+
+  <text x="400" y="46" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="0.5">Two systems working together</text>
+  <text x="400" y="66" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13" letter-spacing="0.4">A shared front desk and a thoughtful sender</text>
+
+  <!-- Pillar 1: shared front desk -->
+  <g transform="translate(90, 120)">
+    <rect x="0" y="0" width="260" height="170" rx="8" fill="#161C26" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="130" y="28" text-anchor="middle" fill="#7DD3FC" font-size="13" font-weight="700">1. Shared front desk</text>
+    <text x="130" y="56" text-anchor="middle" fill="#E9EDF4" font-size="11">The phone keeps one line open</text>
+    <text x="130" y="74" text-anchor="middle" fill="#E9EDF4" font-size="11">to Apple / Google's push service</text>
+    <rect x="40" y="92" width="180" height="50" rx="5" fill="#0F1420" stroke="#1E293B" stroke-width="1"/>
+    <text x="130" y="116" text-anchor="middle" fill="#C8FA4B" font-size="11" font-weight="700">one connection per phone</text>
+    <text x="130" y="132" text-anchor="middle" fill="#94A3B8" font-size="9">owned by the OS, shared by every app</text>
+    <rect x="40" y="148" width="180" height="14" rx="3" fill="#1E293B"/>
+  </g>
+
+  <!-- Arrow down -->
+  <path d="M 220 292 L 390 310" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Pillar 2: thoughtful sender -->
+  <g transform="translate(450, 120)">
+    <rect x="0" y="0" width="260" height="170" rx="8" fill="#161C26" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="130" y="28" text-anchor="middle" fill="#F5A524" font-size="13" font-weight="700">2. Thoughtful sender</text>
+    <text x="130" y="56" text-anchor="middle" fill="#E9EDF4" font-size="11">Decides whether you'd really</text>
+    <text x="130" y="74" text-anchor="middle" fill="#E9EDF4" font-size="11">want to be woken at all</text>
+    <rect x="40" y="92" width="180" height="50" rx="5" fill="#0F1420" stroke="#1E293B" stroke-width="1"/>
+    <text x="130" y="116" text-anchor="middle" fill="#F4557A" font-size="11" font-weight="700">quiet checks, caps, priorities</text>
+    <text x="130" y="132" text-anchor="middle" fill="#94A3B8" font-size="9">dead-token housekeeping</text>
+    <rect x="40" y="148" width="180" height="14" rx="3" fill="#1E293B"/>
+  </g>
+
+  <!-- Arrow down to buzz -->
+  <path d="M 220 292 L 390 310" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Result: buzz -->
+  <g transform="translate(290, 330)">
+    <rect x="0" y="0" width="220" height="80" rx="8" fill="#0F1420" stroke="#4ADE80" stroke-width="2.5"/>
+    <circle cx="110" cy="34" r="20" fill="#4ADE80"/>
+    <text x="110" y="70" text-anchor="middle" fill="#E9EDF4" font-size="14" font-weight="700">a small buzz</text>
+    <text x="110" y="88" text-anchor="middle" fill="#94A3B8" font-size="10">on your bedside table</text>
+  </g>
+
+  <!-- Takeaway box -->
+  <rect x="120" y="390" width="560" height="36" rx="6" fill="#0F1420" stroke="#1E293B" stroke-width="1"/>
+  <text x="400" y="412" text-anchor="middle" fill="#E9EDF4" font-size="12" font-weight="600">Two systems working together — front desk + sender</text>
+
+  <text x="400" y="438" text-anchor="middle" fill="#94A3B8" font-size="12" font-style="italic">And what the buzz announces is something to watch — a new video from someone you follow</text>
+</svg>

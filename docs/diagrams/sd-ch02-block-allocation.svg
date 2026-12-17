@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="Numbers in blocks: a coordinator gives each server a range of one million numbers to hand out from memory">
+  <rect x="0" y="0" width="960" height="500" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">Numbers in blocks</text>
+  <text x="480" y="86" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">a small coordinating service hands out ranges, one million at a time</text>
+
+  <rect x="360" y="108" width="240" height="54" rx="8" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.6"/>
+  <text x="480" y="142" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#7DD3FC">coordinator</text>
+  <path d="M 480 162 L 480 198 L 250 230 M 480 198 L 710 230" stroke="#334155" stroke-width="2" fill="none"/>
+
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="15">
+    <rect x="130" y="230" width="240" height="54" rx="8" fill="#1E293B" stroke="#F5A524"/><text x="250" y="264" text-anchor="middle" fill="#F5A524">server A</text>
+    <rect x="590" y="230" width="240" height="54" rx="8" fill="#1E293B" stroke="#F5A524"/><text x="710" y="264" text-anchor="middle" fill="#F5A524">server B</text>
+    <text x="250" y="316" text-anchor="middle" fill="#E9EDF4">1 &#8211; 1,000,000</text>
+    <text x="710" y="316" text-anchor="middle" fill="#E9EDF4">1,000,001 &#8211; 2,000,000</text>
+  </g>
+
+  <rect x="130" y="332" width="240" height="20" rx="4" fill="#1E293B"/><rect x="130" y="332" width="96" height="20" rx="4" fill="#F5A524" opacity="0.85"/>
+  <rect x="590" y="332" width="240" height="20" rx="4" fill="#1E293B"/><rect x="590" y="332" width="48" height="20" rx="4" fill="#F5A524" opacity="0.85"/>
+
+  <text x="480" y="392" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#C8FA4B">each counts through its own block in memory, asking no one</text>
+  <rect x="120" y="412" width="720" height="60" rx="10" fill="#0D1017" stroke="#F4557A" stroke-width="1.5"/>
+  <text x="480" y="438" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F4557A">a crash mid-block wastes a few hundred thousand numbers</text>
+  <text x="480" y="460" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">and nobody minds, because there are trillions to spare</text>
+</svg>

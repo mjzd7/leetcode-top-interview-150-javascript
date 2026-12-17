@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600">
+  <defs>
+    <style>
+      .bg { fill: #0D1017; }
+      .card { fill: #0D1017; stroke: #1E293B; stroke-width: 2; rx: 12; }
+      .ink { fill: #E9EDF4; font-family: system-ui, -apple-system, sans-serif; font-size: 14px; }
+      .muted { fill: #94A3B8; font-family: system-ui, -apple-system, sans-serif; font-size: 12px; }
+      .accent { fill: #C8FA4B; font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; }
+      .chip { fill: #161C25; stroke: #1E293B; stroke-width: 1.5; rx: 6; }
+      .dash { stroke: #94A3B8; stroke-width: 2; stroke-dasharray: 6 4; fill: none; }
+      .arrow { stroke: #E9EDF4; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#E9EDF4"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1000" height="600"/>
+
+  <rect x="40" y="40" width="920" height="520" class="card"/>
+
+  <text x="50" y="78" class="accent">Why a sequence number?</text>
+  <text x="50" y="100" class="muted">Phones can't agree on time — the server decides the order</text>
+
+  <!-- Phone A -->
+  <rect x="60" y="160" width="110" height="120" rx="12" class="chip"/>
+  <text x="85" y="184" class="ink" font-size="12">phone A</text>
+  <text x="85" y="206" class="accent" font-size="13">clock 2 minutes FAST</text>
+  <text x="85" y="230" class="muted" font-size="11">sends the question — reads 21:02</text>
+  <text x="85" y="254" class="ink" font-size="12">phone B</text>
+  <text x="85" y="276" class="accent" font-size="13">clock 1 minute SLOW</text>
+  <text x="85" y="300" class="muted" font-size="11">sends the reply — reads 21:00</text>
+
+  <rect x="240" y="160" width="460" height="120" rx="12" class="chip"/>
+  <text x="265" y="184" class="ink" font-size="13">reply appears ABOVE the question</text>
+  <text x="265" y="210" class="muted" font-size="11">if each phone's own clock decides the order</text>
+  <text x="265" y="236" class="accent" font-size="12">conversation breaks</text>
+
+  <rect x="380" y="300" width="240" height="80" rx="8" fill="#161C25" stroke="#F5A524" stroke-width="2"/>
+  <text x="400" y="328" class="ink" font-size="13">server assigns sequence numbers</text>
+  <text x="400" y="352" class="accent" font-size="13">everyone agrees to use them</text>
+
+  <path d="M170 220 L230 220" class="dash"/>
+  <path d="M700 220 L370 340" class="dash"/>
+
+  <text x="50" y="555" class="muted" font-size="11">[01:05:37 - 01:06:13] · sequence number is chosen by the server, not the phone</text>
+</svg>

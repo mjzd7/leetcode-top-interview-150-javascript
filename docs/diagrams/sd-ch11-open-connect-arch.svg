@@ -1,0 +1,34 @@
+<svg viewBox="0 0 1000 560" xmlns="http://www.w3.org/2000/svg">
+<defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1420"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#C8FA4B"/>
+    </marker>
+  </defs>
+<rect x="20" y="20" width="960" height="520" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1"/>
+<rect x="20" y="20" width="960" height="520" rx="12" fill="none" pointer-events="none"/>
+<text x="500" y="52" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="0.5">Open Connect: Two Planes</text>
+<text x="500" y="74" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13" letter-spacing="0.4">Control plane (deciding) → Data plane (delivering)</text>
+<rect x="40" y="110" width="420" height="300" rx="10" fill="#161C26" stroke="#1E293B" stroke-width="1"/>
+<text x="250" y="136" text-anchor="middle" fill="#7DD3FC" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Control Plane (AWS Cloud)</text>
+<text x="60" y="160" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">Browse menus, sign in</text>
+<text x="60" y="182" fill="#7DD3FC" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">Recommendations engine</text>
+<text x="60" y="204" fill="#C8FA4B" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">Choose which title version</text>
+<text x="60" y="226" fill="#4ADE80" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">Decide which appliance(s)</text>
+<text x="60" y="248" fill="#F5A524" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Send short appliance list to app</text>
+<rect x="540" y="110" width="420" height="300" rx="10" fill="#161C26" stroke="#1E293B" stroke-width="1"/>
+<text x="750" y="136" text-anchor="middle" fill="#4ADE80" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Data Plane (Open Connect Appliances)</text>
+<text x="560" y="160" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">Actual bytes of video</text>
+<text x="560" y="182" fill="#7DD3FC" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">Inside ISP networks</text>
+<text x="560" y="204" fill="#C8FA4B" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">At Internet Exchange Points</text>
+<text x="560" y="226" fill="#4ADE80" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">Restocked nightly (predictive fill)</text>
+<text x="560" y="248" fill="#F5A524" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Serve chunks directly to viewer</text>
+<line x1="480" y1="260" x2="520" y2="260" stroke="#C8FA4B" stroke-width="2" marker-end="url(#arrowhead)"/>
+<text x="500" y="250" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="11">appliance list</text>
+<rect x="250" y="440" width="500" height="80" rx="10" fill="#161C26" stroke="#1E293B" stroke-width="1"/>
+<text x="500" y="466" text-anchor="middle" fill="#F5A524" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Client App</text>
+<text x="270" y="490" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">Receives appliance list → fetches video chunks adaptively</text>
+</svg>

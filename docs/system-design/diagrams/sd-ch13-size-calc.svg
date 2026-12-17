@@ -1,0 +1,28 @@
+<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="520" fill="#0D1017"/>
+  <rect x="20" y="20" width="960" height="480" fill="none" stroke="#1E293B" stroke-width="2" rx="12"/>
+
+  <rect x="40" y="60" width="920" height="400" fill="#131B26" rx="10"/>
+
+  <text x="500" y="100" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, sans-serif" font-size="20" font-weight="600">The size of the lists</text>
+  <text x="500" y="124" text-anchor="middle" fill="#94A3B8" font-size="13">memory estimate for the prefix structure</text>
+
+  <g transform="translate(130, 180)">
+    <rect x="0" y="0" width="260" height="200" fill="#0F172A" stroke="#1E293B" stroke-width="2" rx="8"/>
+    <text x="130" y="40" text-anchor="middle" fill="#C8FA4B" font-size="16" font-weight="600">500,000,000 prefixes</text>
+    <text x="30" y="80" fill="#E9EDF4" font-size="14">× 10 suggestions each</text>
+    <text x="30" y="106" fill="#E9EDF4" font-size="14">× 8 bytes per ID</text>
+    <text x="30" y="132" fill="#E9EDF4" font-size="14">= 40,000,000,000 bytes</text>
+    <text x="130" y="166" text-anchor="middle" fill="#C8FA4B" font-size="18" font-weight="700">40 gigabytes</text>
+    <text x="30" y="192" fill="#94A3B8" font-size="12">+ text of queries + tree bookkeeping</text>
+  </g>
+
+  <g transform="translate(610, 180)">
+    <rect x="0" y="0" width="260" height="200" fill="#0F172A" stroke="#1E293B" stroke-width="2" rx="8"/>
+    <text x="130" y="40" text-anchor="middle" fill="#7DD3FC" font-size="16" font-weight="600">fits in memory</text>
+    <text x="30" y="80" fill="#E9EDF4" font-size="14">of a handful of machines</text>
+    <text x="30" y="106" fill="#E9EDF4" font-size="14">sharded by hash of prefix</text>
+    <text x="30" y="132" fill="#E9EDF4" font-size="14">copied to data centers worldwide</text>
+    <text x="130" y="170" text-anchor="middle" fill="#4ADE80" font-size="15" font-weight="600">read in 1–2 ms</text>
+  </g>
+</svg>

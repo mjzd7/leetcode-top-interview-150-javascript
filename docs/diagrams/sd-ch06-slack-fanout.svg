@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600">
+  <defs>
+    <style>
+      .bg { fill: #0D1017; }
+      .card { fill: #0D1017; stroke: #1E293B; stroke-width: 2; rx: 12; }
+      .ink { fill: #E9EDF4; font-family: system-ui, -apple-system, sans-serif; font-size: 14px; }
+      .muted { fill: #94A3B8; font-family: system-ui, -apple-system, sans-serif; font-size: 12px; }
+      .accent { fill: #C8FA4B; font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; }
+      .chip { fill: #161C25; stroke: #1E293B; stroke-width: 1.5; rx: 6; }
+      .gw { fill: #0D1017; stroke: #7DD3FC; stroke-width: 1.5; rx: 4; }
+      .arrow { stroke: #E9EDF4; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#E9EDF4"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1000" height="600"/>
+
+  <rect x="40" y="40" width="920" height="520" class="card"/>
+
+  <text x="50" y="78" class="accent">Fanning out in two stages</text>
+  <text x="50" y="100" class="muted">Slack: channel server → gateways → local members</text>
+
+  <!-- Your post -->
+  <rect x="60" y="160" width="130" height="50" rx="8" class="chip"/>
+  <text x="90" y="188" class="ink" font-size="12">your post</text>
+
+  <!-- Channel server -->
+  <rect x="250" y="160" width="260" height="60" rx="8" class="chip"/>
+  <text x="270" y="188" class="ink" font-size="12">the channel server that owns the channel</text>
+
+  <!-- Gateways -->
+  <text x="560" y="160" class="muted" font-size="11">20 gateway servers with members of this channel</text>
+  <g transform="translate(560, 180)">
+    <rect y="0" width="60" height="40" rx="4" class="gw"/><text x="8" y="26" class="ink" font-size="9">gw1</text>
+    <rect x="70" y="0" width="60" height="40" rx="4" class="gw"/><text x="78" y="26" class="ink" font-size="9">gw2</text>
+    <rect x="140" y="0" width="60" height="40" rx="4" class="gw"/><text x="148" y="26" class="ink" font-size="9">gw3</text>
+    <rect x="210" y="0" width="60" height="40" rx="4" class="gw"/><text x="218" y="26" class="ink" font-size="9">...</text>
+    <rect x="280" y="0" width="60" height="40" rx="4" class="gw"/><text x="288" y="26" class="ink" font-size="9">gw20</text>
+  </g>
+
+  <!-- Members -->
+  <g transform="translate(560, 260)">
+    <rect y="0" width="60" height="40" rx="4" class="gw"/><text x="8" y="26" class="ink" font-size="9">~500</text>
+    <rect x="70" y="0" width="60" height="40" rx="4" class="gw"/><text x="78" y="26" class="ink" font-size="9">~500</text>
+    <rect x="140" y="0" width="60" height="40" rx="4" class="gw"/><text x="148" y="26" class="ink" font-size="9">~500</text>
+    <rect x="210" y="0" width="60" height="40" rx="4" class="gw"/><text x="218" y="26" class="ink" font-size="9">...</text>
+    <rect x="280" y="0" width="60" height="40" rx="4" class="gw"/><text x="288" y="26" class="ink" font-size="9">~500</text>
+  </g>
+
+  <text x="560" y="330" class="muted" font-size="10">each gateway sends ~500 copies to its own members</text>
+
+  <path d="M190 185 L240 190" class="arrowback"/>
+  <path d="M510 190 L560 200" class="arrowback"/>
+  <path d="M560 220 L560 260" class="arrowback"/>
+  <path d="M630 220 L630 260" class="arrowback"/>
+  <path d="M700 220 L700 260" class="arrowback"/>
+  <path d="M770 220 L770 260" class="arrowback"/>
+  <path d="M840 220 L840 260" class="arrowback"/>
+
+  <rect x="60" y="400" width="880" height="120" rx="10" fill="#161C25" stroke="#1E293B" stroke-width="2"/>
+  <text x="85" y="428" class="ink" font-size="13">10,000 members through 20 gateways</text>
+  <text x="85" y="452" class="accent" font-size="13">channel server sends 20 copies — not 10,000</text>
+  <text x="85" y="476" class="muted" font-size="11">the long-distance part happens only 20 times · half a second around the world</text>
+
+  <text x="50" y="555" class="muted" font-size="11">[01:11:21 - 01:13:15]</text>
+</svg>

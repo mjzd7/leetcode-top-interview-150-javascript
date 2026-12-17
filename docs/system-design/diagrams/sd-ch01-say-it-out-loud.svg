@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Assumptions written on the envelope so anyone can challenge a number and redo the estimate">
+  <rect x="0" y="0" width="960" height="440" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="52" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#F5A524">Say it out loud</text>
+
+  <rect x="70" y="78" width="820" height="322" rx="8" fill="#0D1017" stroke="#334155" stroke-width="1.5"/>
+  <polyline points="70,80 480,190 890,80" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="16">
+    <text x="110" y="148"><tspan fill="#F5A524">10 million</tspan><tspan fill="#E9EDF4">  users</tspan></text>
+    <rect x="104" y="166" width="150" height="34" rx="4" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="5 4"/>
+    <text x="110" y="190" fill="#F5A524">2 uploads each</text>
+    <text x="110" y="234"><tspan fill="#F5A524">2 MB</tspan><tspan fill="#E9EDF4">  a photo</tspan></text>
+    <text x="520" y="190" fill="#94A3B8">anyone can challenge a number</text>
+  </g>
+  <line x1="110" y1="266" x2="850" y2="266" stroke="#334155" stroke-width="1.5"/>
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="16">
+    <text x="110" y="308"><tspan fill="#F5A524">20,000,000</tspan><tspan fill="#E9EDF4">  photos a day</tspan></text>
+    <text x="110" y="350"><tspan fill="#F5A524">40 TB</tspan><tspan fill="#E9EDF4">  a day</tspan></text>
+  </g>
+  <text x="480" y="390" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4ADE80">change one assumption, redo the whole estimate in a minute</text>
+</svg>

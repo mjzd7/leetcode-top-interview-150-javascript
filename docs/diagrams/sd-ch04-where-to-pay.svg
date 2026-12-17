@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="Where to pay: precompute makes reads fast and writes expensive; compute on demand makes writes cheap and reads slow; the ratio decides">
+  <rect x="0" y="0" width="960" height="430" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#F5A524">Where to pay</text>
+  <text x="480" y="86" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E9EDF4">Neither is right in general: the right answer depends on the ratio.</text>
+  <path d="M 230 132 L 730 164" fill="none" stroke="#94A3B8" stroke-width="2"/>
+  <circle cx="480" cy="148" r="5" fill="#E9EDF4"/>
+  <line x1="480" y1="148" x2="480" y2="296" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="430" y1="296" x2="530" y2="296" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M 230 132 L 206 182 L 254 182 Z" fill="none" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M 730 164 L 706 214 L 754 214 Z" fill="none" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="212" y="166" width="36" height="16" rx="3" fill="#F4557A" opacity="0.75"/>
+  <rect x="712" y="198" width="36" height="16" rx="3" fill="#4ADE80" opacity="0.75"/>
+  <text x="230" y="228" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#F4557A">precompute</text>
+  <text x="230" y="256" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">reads fast, writes expensive</text>
+  <text x="730" y="260" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#4ADE80">compute on demand</text>
+  <text x="730" y="288" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">writes cheap, reads slow</text>
+  <text x="480" y="360" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#C8FA4B">And the ratio comes from the envelope.</text>
+  <text x="480" y="400" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">Twitter's 50-to-1 read-heavy ratio made precomputation the right bet.</text>
+</svg>

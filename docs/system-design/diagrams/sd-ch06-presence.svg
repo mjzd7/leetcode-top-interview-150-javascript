@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600">
+  <defs>
+    <style>
+      .bg { fill: #0D1017; }
+      .card { fill: #0D1017; stroke: #1E293B; stroke-width: 2; rx: 12; }
+      .ink { fill: #E9EDF4; font-family: system-ui, -apple-system, sans-serif; font-size: 14px; }
+      .muted { fill: #94A3B8; font-family: system-ui, -apple-system, sans-serif; font-size: 12px; }
+      .accent { fill: #C8FA4B; font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; }
+      .chip { fill: #161C25; stroke: #1E293B; stroke-width: 1.5; rx: 6; }
+      .dot { fill: #4ADE80; }
+      .arrow { stroke: #E9EDF4; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#E9EDF4"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1000" height="600"/>
+
+  <rect x="40" y="40" width="920" height="520" class="card"/>
+
+  <text x="50" y="78" class="accent">Presence</text>
+  <text x="50" y="100" class="muted">The little green dot — chattier than messages</text>
+
+  <rect x="60" y="140" width="400" height="180" class="chip"/>
+  <text x="85" y="168" class="ink" font-size="12">10,000 people in a company</text>
+  <text x="85" y="192" class="accent" font-size="13">10,000 × 4 = 40,000</text>
+  <text x="85" y="212" class="muted" font-size="11">status changes an hour</text>
+  <text x="85" y="236" class="accent" font-size="13">40,000 × 10,000 = 400,000,000</text>
+  <text x="85" y="296" class="accent" font-size="13">over 100,000 updates a second</text>
+  <text x="85" y="316" class="muted" font-size="11">just for green dots — if every change reached everyone</text>
+
+  <rect x="520" y="140" width="400" height="180" class="chip"/>
+  <text x="545" y="168" class="accent" font-size="12">systems cheat kindly</text>
+  <text x="545" y="192" class="ink" font-size="12">presence updates only for people you can see on screen</text>
+  <text x="545" y="216" class="muted" font-size="11">perhaps a few dozen</text>
+  <text x="545" y="240" class="ink" font-size="12">dots for everyone else checked when you look</text>
+
+  <path d="M460 230 L510 230" class="arrowback"/>
+
+  <text x="50" y="555" class="muted" font-size="11">[01:13:15 - 01:14:12]</text>
+</svg>

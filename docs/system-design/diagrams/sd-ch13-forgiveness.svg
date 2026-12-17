@@ -1,0 +1,33 @@
+<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="520" fill="#0D1017"/>
+  <rect x="20" y="20" width="960" height="480" fill="none" stroke="#1E293B" stroke-width="2" rx="12"/>
+
+  <rect x="40" y="60" width="920" height="400" fill="#131B26" rx="10"/>
+
+  <text x="500" y="98" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, sans-serif" font-size="20" font-weight="600">The lists forgive</text>
+  <text x="500" y="122" text-anchor="middle" fill="#94A3B8" font-size="13">mistyped letters still lead to the right suggestion</text>
+
+  <!-- Search box -->
+  <g transform="translate(300, 180)">
+    <rect x="0" y="0" width="400" height="60" fill="#0F172A" stroke="#1E293B" stroke-width="2" rx="8"/>
+    <rect x="20" y="10" width="360" height="40" fill="#111827" rx="6"/>
+    <text x="40" y="40" fill="#F5A524" font-size="16" font-weight="600" letter-spacing="4">w e t h e r</text>
+    <text x="220" y="72" text-anchor="middle" fill="#F4557A" font-size="12">a missing letter — h</text>
+  </g>
+
+  <!-- Arrow down -->
+  <line x1="500" y1="250" x2="500" y2="290" stroke="#C8FA4B" stroke-width="3"/>
+  <polygon points="496 296, 504 296, 500 284" fill="#C8FA4B"/>
+
+  <!-- Correction -->
+  <g transform="translate(300, 320)">
+    <rect x="0" y="0" width="400" height="120" fill="#0F172A" stroke="#1E293B" stroke-width="2" rx="8"/>
+    <rect x="20" y="12" width="360" height="34" fill="#1E293B" rx="4"/>
+    <text x="40" y="36" fill="#4ADE80" font-size="14" font-weight="600">weather</text>
+    <text x="40" y="66" fill="#94A3B8" font-size="12">→ weather</text>
+    <text x="40" y="90" fill="#94A3B8" font-size="12">→ weather tomorrow</text>
+    <text x="40" y="114" fill="#94A3B8" font-size="12">→ weather radar</text>
+  </g>
+
+  <text x="500" y="470" text-anchor="middle" fill="#94A3B8" font-size="13">forgiveness costs extra lookups — main path must stay cheap</text>
+</svg>

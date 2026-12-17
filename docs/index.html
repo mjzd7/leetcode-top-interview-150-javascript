@@ -1766,7 +1766,8 @@ body[data-resizing] * { user-select: none !important; }
       'MAANG GUIDES': 2,
       'FRESHER ROADMAP': 3,
       'MID-LEVEL ROADMAP': 4,
-      'ADVANCED ALGORITHMS': 6,
+      'SYSTEM DESIGN': 6,
+      'ADVANCED ALGORITHMS': 7,
     };
     const catOrderKey = (cat) => (cat in CATEGORY_ORDER ? CATEGORY_ORDER[cat] : 5);
     DATA.sort((a, b) => catOrderKey(a.category) - catOrderKey(b.category));
@@ -1785,6 +1786,7 @@ body[data-resizing] * { user-select: none !important; }
       'MODERN ENGINEER SKILLS',
       'FRESHER ROADMAP',
       'MID-LEVEL ROADMAP',
+      'SYSTEM DESIGN',
       'ADVANCED ALGORITHMS'
     ]);
     function isQuestionCategory(cat) {
@@ -1845,6 +1847,7 @@ body[data-resizing] * { user-select: none !important; }
       'DIVIDE CONQUER': '<path d="M12 3v5M12 8L5.5 15M12 8l6.5 7"/><circle cx="5.5" cy="18" r="2"/><circle cx="18.5" cy="18" r="2"/><path d="M4 21.5h16"/>',
       'BIT MANIPULATION': '<path d="M6 4v16M11 4v16M16 4v16M21 4v16"/><path d="M3.5 8.5h5M8.5 15.5h5M13.5 8.5h5M18.5 15.5h5"/>',
       'KADANES ALGORITHM': '<path d="M3 17l4.5-6 4 3.5L21 6"/><path d="M15.5 6H21v5.5"/>',
+      'SYSTEM DESIGN': '<rect x="3" y="4" width="7" height="5.5" rx="1.2"/><rect x="14" y="4" width="7" height="5.5" rx="1.2"/><rect x="8.5" y="14.5" width="7" height="5.5" rx="1.2"/><path d="M6.5 9.5V12h11V9.5M12 12v2.5"/>',
       'ADVANCED ALGORITHMS': '<path d="M4 19L10 5l6 14M6.5 14h7M16 12h4M18 10v4"/>',
     };
     const catIcon = (cat) =>
@@ -1856,7 +1859,7 @@ body[data-resizing] * { user-select: none !important; }
        problems keep their own LeetCode number, which a reader already knows.
        The 25 non-problem rows would collide with problems 1..4 on a bare leading
        digit, so they get a letter that says which kind of guide they are. */
-    const PRIMER_CODE = { 'FOUNDATIONS': 'P', 'MAANG GUIDES': 'G', 'MODERN ENGINEER SKILLS': 'S', 'FRESHER ROADMAP': 'F', 'MID-LEVEL ROADMAP': 'M', 'ADVANCED ALGORITHMS': 'A' };
+    const PRIMER_CODE = { 'FOUNDATIONS': 'P', 'MAANG GUIDES': 'G', 'MODERN ENGINEER SKILLS': 'S', 'FRESHER ROADMAP': 'F', 'MID-LEVEL ROADMAP': 'M', 'SYSTEM DESIGN': 'SD', 'ADVANCED ALGORITHMS': 'A' };
     const guideCode = (entry, indexInCategory) => {
       const cat = entry.category;
       const letter = PRIMER_CODE[cat];
@@ -1991,7 +1994,7 @@ body[data-resizing] * { user-select: none !important; }
       if (box.top < navBox.top) nav.scrollTop -= navBox.top - box.top + 8;
       else if (box.bottom > navBox.bottom) nav.scrollTop += box.bottom - navBox.bottom + 8;
     }
-    const DEFAULT_COLLAPSED_CATS = ['MODERN ENGINEER SKILLS', 'MAANG GUIDES', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP'];
+    const DEFAULT_COLLAPSED_CATS = ['MODERN ENGINEER SKILLS', 'MAANG GUIDES', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN'];
     let collapsedCats = new Set(DEFAULT_COLLAPSED_CATS);
     try {
       const raw = localStorage.getItem('lt150-collapsed-cats');
@@ -2715,7 +2718,7 @@ body[data-resizing] * { user-select: none !important; }
       crumbRow.classList.add('hidden');
       crumbRow.classList.remove('flex');
       articleHead.innerHTML = '';
-      const ROADMAP_CATS = new Set(['MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'ADVANCED ALGORITHMS']);
+      const ROADMAP_CATS = new Set(['MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN', 'ADVANCED ALGORITHMS']);
       const problemTracks = DATA.filter(c => c.category !== 'FOUNDATIONS' && c.category !== 'MAANG GUIDES' && !ROADMAP_CATS.has(c.category));
       const trackCount = problemTracks.length;
       const problemCount = problemTracks.reduce((n, c) => n + c.items.length, 0);
@@ -2825,6 +2828,11 @@ body[data-resizing] * { user-select: none !important; }
         '<div class="grid sm:grid-cols-2 gap-2.5 my-4">' +
           guideCard('architecture-spec', 'System Architecture &amp; ADRs', '15 Technical Decisions &amp; Governance', 'QuickJS WASM sandbox, zero-dependency vanilla DOM, 240Hz Euler spring cursor, and delimiter-fenced Edge AI streaming.') +
           guideCard('edge-cases-matrix', 'Edge-Case Verification Matrix', '24-Chapter Exhaustive Test Coverage', '828 curriculum assertions, 395 chat security assertions, 64 sandbox judge assertions, and AST execution traces.') +
+        '</div>' +
+        '<h2 id="sec-system-design">System Design · Complete Video Masterclass</h2>' +
+        '<p>End-to-end distributed systems intuition, back-of-the-envelope capacity math, architecture schematics, graphs, and real-world trade-offs across 17 chapters:</p>' +
+        '<div class="grid sm:grid-cols-1 gap-2.5 my-4">' +
+          guideCard('docs_system-design_index', 'Masterclass · 17 Chapters', 'Literally Everything About System Design', 'From Fermi estimation, Base62 &amp; Snowflake IDs, and Push/Pull fan-out to 2M connections, CRDTs, Geo-sharding, LSM/B-Trees, Kafka, Autocomplete, Rate Limiting &amp; Ticketmaster queues.') +
         '</div>' +
         '<h2 id="sec-adv-alg">Advanced Algorithms · Harvard CS 224</h2>' +
         '<p>Beyond comparison-based limits: graduate-level lecture notes, blackboard frame captures, flowcharts, and formal proofs from Prof. Jelani Nelson’s Harvard CS 224 course:</p>' +

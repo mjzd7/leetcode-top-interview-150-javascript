@@ -1,0 +1,124 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- sd-ch08-sharding-stadium.svg - 100 shards / turnstiles analogy -->
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1420"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur"/>
+      <feOffset in="blur" dx="0" dy="8" result="offsetBlur"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.35"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="20" y="20" width="760" height="360" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1"/>
+  <rect x="20" y="20" width="760" height="360" rx="12" fill="none" pointer-events="none"/>
+
+  <!-- Title -->
+  <text x="400" y="56" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="0.5">Sharding the Counter — 100 Turnstiles</text>
+  <text x="400" y="76" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13" letter-spacing="0.4">Instead of one counter, 100 shards — each view picks one at random</text>
+
+  <!-- Stadium bowl (top) -->
+  <ellipse cx="400" cy="160" rx="320" ry="80" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Turnstiles as small boxes with counters -->
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="11">
+    <!-- Row of 12 turnstiles (representing 100) -->
+    <g id="turnstiles">
+      <!-- We'll show 12 visible, label says 100 total -->
+    </g>
+  </g>
+
+  <!-- Draw 12 turnstile boxes -->
+  <g transform="translate(80, 100)">
+    <g id="ts0">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 1</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+    <g transform="translate(60, 0)" id="ts1">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 2</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+    <g transform="translate(120, 0)" id="ts2">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 3</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+    <g transform="translate(180, 0)" id="ts3">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 4</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+    <g transform="translate(240, 0)" id="ts4">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 5</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+    <g transform="translate(300, 0)" id="ts5">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 6</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+    <g transform="translate(360, 0)" id="ts6">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 7</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+    <g transform="translate(420, 0)" id="ts7">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 8</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+    <g transform="translate(480, 0)" id="ts8">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 9</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+    <g transform="translate(540, 0)" id="ts9">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 10</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+    <g transform="translate(600, 0)" id="ts10">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 11</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+    <g transform="translate(660, 0)" id="ts11">
+      <rect x="0" y="0" width="50" height="60" rx="4" fill="#1E293B" stroke="#7DD3FC" stroke-width="1.5"/>
+      <text x="25" y="20" text-anchor="middle" font-size="12" fill="#7DD3FC">TS 12</text>
+      <text x="25" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#E9EDF4">0</text>
+    </g>
+  </g>
+
+  <!-- Note about 100 total -->
+  <text x="400" y="190" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#94A3B8">(12 shown of 100 total shards — each independently increments)</text>
+
+  <!-- Arrow down to total -->
+  <line x1="400" y1="200" x2="400" y2="220" stroke="#C8FA4B" stroke-width="2" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 0 6 L 6 3 Z" fill="#C8FA4B"/>
+    </marker>
+  </defs>
+
+  <!-- Total counter -->
+  <rect x="300" y="225" width="200" height="60" rx="8" fill="#1E293B" stroke="#C8FA4B" stroke-width="2"/>
+  <text x="400" y="254" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#C8FA4B">Total = Sum(shard[0..99])</text>
+  <text x="400" y="274" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#E9EDF4">2,000,041</text>
+
+  <!-- Read path note -->
+  <text x="400" y="310" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94A3B8">Read: sum 100 numbers (cached for seconds — nobody notices if 2M+41 is 2s old)</text>
+
+  <!-- Viral example math -->
+  <rect x="40" y="320" width="720" height="50" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E9EDF4">
+    <text x="60" y="342">10,000 views/sec ÷ 100 shards = 100 writes/sec per shard (easy for DB)</text>
+    <text x="60" y="362" fill="#94A3B8" font-size="12">Random distribution absorbs the hot spot — no single row lock contention</text>
+  </g>
+</svg>

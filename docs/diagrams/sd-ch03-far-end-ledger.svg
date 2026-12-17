@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-label="New IDs are larger so new rows land at the far end of an index like pages at the back of a ledger">
+  <rect x="0" y="0" width="960" height="480" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">Why time at the front pays off</text>
+  <text x="270" y="100" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94A3B8">a database index, like a ledger</text>
+  <rect x="120" y="130" width="300" height="22" rx="4" fill="#334155" opacity="0.85"/>
+  <text x="140" y="147" text-anchor="start" font-family="'Courier New', monospace" font-size="14" fill="#E9EDF4">id 1000</text>
+  <rect x="120" y="160" width="300" height="22" rx="4" fill="#334155" opacity="0.85"/>
+  <text x="140" y="177" text-anchor="start" font-family="'Courier New', monospace" font-size="14" fill="#E9EDF4">id 1001</text>
+  <rect x="120" y="190" width="300" height="22" rx="4" fill="#334155" opacity="0.85"/>
+  <text x="140" y="207" text-anchor="start" font-family="'Courier New', monospace" font-size="14" fill="#E9EDF4">id 1002</text>
+  <rect x="120" y="220" width="300" height="22" rx="4" fill="#334155" opacity="0.85"/>
+  <text x="140" y="237" text-anchor="start" font-family="'Courier New', monospace" font-size="14" fill="#E9EDF4">id 1003</text>
+  <rect x="120" y="250" width="300" height="22" rx="4" fill="#334155" opacity="0.85"/>
+  <text x="140" y="267" text-anchor="start" font-family="'Courier New', monospace" font-size="14" fill="#E9EDF4">id 1004</text>
+  <rect x="120" y="280" width="300" height="22" rx="4" fill="#334155" opacity="0.85"/>
+  <text x="140" y="297" text-anchor="start" font-family="'Courier New', monospace" font-size="14" fill="#E9EDF4">id 1005</text>
+  <rect x="120" y="310" width="300" height="22" rx="4" fill="#334155" opacity="0.85"/>
+  <text x="140" y="327" text-anchor="start" font-family="'Courier New', monospace" font-size="14" fill="#E9EDF4">id 1006</text>
+  <rect x="120" y="340" width="300" height="22" rx="4" fill="#F5A524" opacity="0.85"/>
+  <text x="140" y="357" text-anchor="start" font-family="'Courier New', monospace" font-size="14" fill="#0D1017" font-weight="bold">id 1007</text>
+  <rect x="120" y="370" width="300" height="22" rx="4" fill="#F5A524" opacity="0.85"/>
+  <text x="140" y="387" text-anchor="start" font-family="'Courier New', monospace" font-size="14" fill="#0D1017" font-weight="bold">id 1008</text>
+  <rect x="120" y="400" width="300" height="22" rx="4" fill="#F5A524" opacity="0.85"/>
+  <text x="140" y="417" text-anchor="start" font-family="'Courier New', monospace" font-size="14" fill="#0D1017" font-weight="bold">id 1009</text>
+  <text x="270" y="445" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F5A524">new rows append at the far end</text>
+  <rect x="520" y="150" width="390" height="150" rx="12" fill="#0D1017" stroke="#C8FA4B" stroke-width="1.6"/>
+  <text x="715" y="205" text-anchor="middle" font-family="'Courier New', monospace" font-size="22" fill="#C8FA4B">id > 362387865620487</text>
+  <text x="715" y="250" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E9EDF4">everything newer: one simple comparison</text>
+  <text x="715" y="340" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">the public API asked for tweets since a particular ID</text>
+  <text x="715" y="375" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">people who study Twitter data still read the exact</text>
+  <text x="715" y="400" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">posting time straight from the number</text>
+</svg>

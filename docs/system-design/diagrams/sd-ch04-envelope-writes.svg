@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-label="Envelope of Twitter write numbers: 150 million users, 400 million tweets a day, 4630 per second average, 7000 peaks, over 12000 at big events">
+  <rect x="0" y="0" width="960" height="480" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="52" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">The envelope — writes</text>
+  <rect x="110" y="88" width="740" height="330" rx="10" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <path d="M 112 90 L 480 190 L 848 90" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <text x="150" y="150" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#F5A524">150,000,000</text>
+  <text x="360" y="150" font-family="'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#94A3B8">active users</text>
+  <text x="150" y="200" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#F5A524">400,000,000</text>
+  <text x="360" y="200" font-family="'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#94A3B8">tweets a day</text>
+  <text x="150" y="252" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#E9EDF4">÷ 86,400 ≈ 4,630</text>
+  <text x="410" y="252" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#94A3B8">a second: a little under 5,000</text>
+  <text x="150" y="302" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#F5A524">≈ 7,000</text>
+  <text x="270" y="302" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#94A3B8">a second at the daily peaks</text>
+  <text x="150" y="352" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#F5A524">&gt; 12,000</text>
+  <text x="280" y="352" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#94A3B8">during big events</text>
+  <text x="150" y="396" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#4ADE80">reads outnumber writes by more than 50 to 1</text>
+</svg>

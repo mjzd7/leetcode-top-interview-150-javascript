@@ -1,0 +1,22 @@
+<svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg">
+<defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1420"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#C8FA4B"/>
+    </marker>
+</defs>
+<rect x="20" y="20" width="860" height="480" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="1"/>
+<text x="450" y="50" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Gallatin's optimization: fewer copies</text>
+<text x="450" y="72" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13">Disk→mem→encrypt→NIC copies removed; encryption moved as close to network as possible. Hundreds of Gbps possible from a single machine.</text>
+<rect x="60" y="130" width="380" height="100" rx="10" fill="#161C26" stroke="#1E293B" stroke-width="1"/>
+<text x="100" y="156" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="14">Ordinary server: chunk copied disk→mem, encrypted, then handed to network card</text>
+<text x="60" y="178" fill="#F4557A" font-family="system-ui, -apple-system, sans-serif" font-size="12">Three copies minimum</text>
+<rect x="440" y="130" width="380" height="100" rx="10" fill="#161C26" stroke="#1E293B" stroke-width="1"/>
+<text x="530" y="156" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="14">Gallatin's optimization: minimized path; encryption moved close to the network card</text>
+<text x="440" y="178" fill="#7DD3FC" font-family="system-ui, -apple-system, sans-serif" font-size="12">One copy, every trip through memory matters at hundreds of Gbps</text>
+<line x1="60" y1="250" x2="440" y2="250" stroke="#C8FA4B" stroke-width="2" marker-end="url(#arrowhead)"/>
+<text x="250" y="240" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Reducing copies unlocks 400+ Gbps from a single machine</text>
+</svg>

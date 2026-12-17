@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="A UUID is 128 random bits that scatter across an index; a 2024 standard puts a timestamp at the front">
+  <rect x="0" y="0" width="960" height="520" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="48" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">UUIDs: the random alternative</text>
+  <text x="480" y="100" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" fill="#94A3B8">0011001100111000100001011111101000101111111010101001100110101001</text>
+  <text x="480" y="124" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" fill="#94A3B8">1100011100100000111001110111101101111101101001111110001111101011</text>
+  <text x="480" y="162" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">a UUID: 128 bits, made almost entirely at random — a match is so unlikely you can forget it</text>
+  <rect x="120" y="210" width="720" height="90" rx="10" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <line x1="160" y1="220" x2="160" y2="290" stroke="#F4557A" stroke-width="3" opacity="0.8"/>
+  <line x1="230" y1="220" x2="230" y2="290" stroke="#F4557A" stroke-width="3" opacity="0.8"/>
+  <line x1="300" y1="220" x2="300" y2="290" stroke="#F4557A" stroke-width="3" opacity="0.8"/>
+  <line x1="370" y1="220" x2="370" y2="290" stroke="#F4557A" stroke-width="3" opacity="0.8"/>
+  <line x1="440" y1="220" x2="440" y2="290" stroke="#F4557A" stroke-width="3" opacity="0.8"/>
+  <line x1="510" y1="220" x2="510" y2="290" stroke="#F4557A" stroke-width="3" opacity="0.8"/>
+  <line x1="580" y1="220" x2="580" y2="290" stroke="#F4557A" stroke-width="3" opacity="0.8"/>
+  <line x1="650" y1="220" x2="650" y2="290" stroke="#F4557A" stroke-width="3" opacity="0.8"/>
+  <line x1="720" y1="220" x2="720" y2="290" stroke="#F4557A" stroke-width="3" opacity="0.8"/>
+  <line x1="790" y1="220" x2="790" y2="290" stroke="#F4557A" stroke-width="3" opacity="0.8"/>
+  <text x="480" y="335" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#F4557A">random IDs scatter all over the index: slower inserts, and they do not sort by time</text>
+  <rect x="120" y="370" width="720" height="110" rx="12" fill="#0D1017" stroke="#C8FA4B" stroke-width="1.6"/>
+  <text x="480" y="412" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#C8FA4B">2024: a new standard version puts a timestamp at the front</text>
+  <text x="480" y="450" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#E9EDF4">new IDs land at the end again — the deli counter's idea, full circle</text>
+</svg>

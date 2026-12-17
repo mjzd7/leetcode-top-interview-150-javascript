@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="Write envelope: 400 million tweets, 30 billion timeline deliveries, 75 per tweet, about 347,000 inserts a second into Redis">
+  <rect x="0" y="0" width="960" height="470" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="52" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">The writes</text>
+  <rect x="110" y="88" width="740" height="330" rx="10" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <path d="M 112 90 L 480 190 L 848 90" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <text x="150" y="160" font-family="'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#E9EDF4">400,000,000</text>
+  <text x="330" y="160" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94A3B8">tweets a day, each copied to every follower</text>
+  <text x="150" y="210" font-family="'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#E9EDF4">30,000,000,000</text>
+  <text x="380" y="210" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94A3B8">timeline deliveries a day</text>
+  <text x="150" y="260" font-family="'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#E9EDF4">÷ 400,000,000 = 75</text>
+  <text x="400" y="260" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94A3B8">timelines per tweet, on average</text>
+  <line x1="140" y1="282" x2="820" y2="282" stroke="#4ADE80" stroke-width="2"/>
+  <text x="150" y="316" font-family="'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#4ADE80">30,000,000,000 ÷ 86,400 ≈ 347,000</text>
+  <text x="540" y="316" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94A3B8">inserts a second</text>
+  <text x="150" y="356" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94A3B8">Each one tiny: add one number to the front, trim the list back to 800.</text>
+  <text x="150" y="394" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#C8FA4B">Spread across many machines — a lot, but each insert is a small operation.</text>
+</svg>

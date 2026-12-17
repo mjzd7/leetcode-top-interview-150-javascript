@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" role="img" aria-label="To go further: Learn Backend Engineering in Your Sleep, Learn Database Engineering in Your Sleep, The Architecture of the Entire Global Internet Explained Slowly for Deep Sleep">
+  <rect x="0" y="0" width="700" height="420" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="350" y="56" text-anchor="middle" fill="#F5A524" font-size="17" font-weight="700" font-family="system-ui, sans-serif" letter-spacing="0.5">to go further</text>
+  <rect x="90" y="130" width="520" height="70" rx="8" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+  <text x="350" y="158" text-anchor="middle" fill="#E9EDF4" font-size="12" font-weight="700" font-family="system-ui, sans-serif">Learn Backend Engineering in Your Sleep</text>
+  <text x="350" y="178" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="system-ui, sans-serif">the building blocks: caches, queues and logs</text>
+  <rect x="90" y="210" width="520" height="70" rx="8" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+  <text x="350" y="238" text-anchor="middle" fill="#E9EDF4" font-size="12" font-weight="700" font-family="system-ui, sans-serif">Learn Database Engineering in Your Sleep</text>
+  <text x="350" y="258" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="system-ui, sans-serif">the stories of the storage underneath</text>
+  <rect x="90" y="290" width="520" height="70" rx="8" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+  <text x="350" y="318" text-anchor="middle" fill="#E9EDF4" font-size="12" font-weight="700" font-family="system-ui, sans-serif">The Architecture of the Entire Global Internet Explained Slowly for Deep Sleep</text>
+  <text x="350" y="338" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="system-ui, sans-serif">follows the cables and routes every request travels along</text>
+</svg>

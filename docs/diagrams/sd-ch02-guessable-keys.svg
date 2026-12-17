@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="Sequential keys are guessable: from 4c92 a curious visitor can try 4c93 and 4c94, so services scramble the number first">
+  <rect x="0" y="0" width="960" height="420" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">The quiet problem: sequential keys are guessable</text>
+
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="15">
+    <text x="170" y="112" text-anchor="middle" fill="#94A3B8">your link</text>
+    <rect x="60" y="126" width="220" height="52" rx="8" fill="#1E293B" stroke="#7DD3FC"/><text x="170" y="159" text-anchor="middle" font-family="'Courier New', monospace" font-size="17" fill="#7DD3FC">sho.rt/4c92</text>
+
+    <rect x="60" y="208" width="220" height="44" rx="8" fill="#0D1017" stroke="#F4557A"/><text x="170" y="237" text-anchor="middle" font-family="'Courier New', monospace" font-size="16" fill="#F4557A">sho.rt/4c93</text>
+    <rect x="60" y="274" width="220" height="44" rx="8" fill="#0D1017" stroke="#F4557A"/><text x="170" y="303" text-anchor="middle" font-family="'Courier New', monospace" font-size="16" fill="#F4557A">sho.rt/4c94</text>
+    <text x="170" y="352" text-anchor="middle" fill="#94A3B8">a curious person tries the neighbours</text>
+  </g>
+
+  <path d="M 300 240 L 420 240" stroke="#F4557A" stroke-width="2" fill="none"/>
+  <polygon points="426,240 416,234 416,246" fill="#F4557A"/>
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="15">
+    <rect x="430" y="206" width="240" height="68" rx="10" fill="#0D1017" stroke="#A78BFA" stroke-width="1.6"/>
+    <text x="550" y="236" text-anchor="middle" fill="#A78BFA">reversible scramble</text>
+    <text x="550" y="260" text-anchor="middle" fill="#94A3B8">shuffle before converting</text>
+  </g>
+  <path d="M 670 240 L 740 240" stroke="#A78BFA" stroke-width="2" fill="none"/>
+  <polygon points="746,240 736,234 736,246" fill="#A78BFA"/>
+  <rect x="750" y="208" width="170" height="64" rx="10" fill="#0D1017" stroke="#C8FA4B" stroke-width="1.6"/>
+  <text x="835" y="248" text-anchor="middle" font-family="'Courier New', monospace" font-size="18" fill="#C8FA4B">Kp7fQa</text>
+  <text x="835" y="300" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">neighbours look unrelated</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="JavaScript is exact only up to 2 to the 53rd power; large Snowflake IDs get rounded, fixed by sending an id_str">
+  <rect x="0" y="0" width="960" height="500" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="48" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">The third danger: JavaScript</text>
+  <rect x="80" y="100" width="800" height="76" rx="12" fill="#0D1017" stroke="#F5A524" stroke-width="1.6"/>
+  <text x="105" y="145" text-anchor="start" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#F5A524">JavaScript holds whole numbers exactly only up to 2 to the 53rd power = 9,007,199,254,740,992 (about nine quadrillion)</text>
+  <rect x="80" y="190" width="800" height="76" rx="12" fill="#0D1017" stroke="#E9EDF4" stroke-width="1.6"/>
+  <text x="105" y="235" text-anchor="start" font-family="'Courier New', monospace" font-size="17" fill="#E9EDF4">a Snowflake ID: 264543141888020487 — well beyond that</text>
+  <rect x="80" y="280" width="800" height="76" rx="12" fill="#0D1017" stroke="#F4557A" stroke-width="1.6"/>
+  <text x="105" y="325" text-anchor="start" font-family="'Courier New', monospace" font-size="17" fill="#F4557A">what JavaScript holds: 264543141888020480 — last digits silently rounded, so the program asks for the wrong tweet</text>
+  <rect x="80" y="372" width="800" height="92" rx="12" fill="#0D1017" stroke="#C8FA4B" stroke-width="1.6"/>
+  <text x="105" y="408" text-anchor="start" font-family="'Courier New', monospace" font-size="17" fill="#E9EDF4">id:     264543141888020487</text>
+  <text x="105" y="436" text-anchor="start" font-family="'Courier New', monospace" font-size="17" fill="#C8FA4B">id_str: "264543141888020487"</text>
+  <text x="480" y="488" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">every ID sent twice: once as a number, once as text — developers use the text</text>
+</svg>

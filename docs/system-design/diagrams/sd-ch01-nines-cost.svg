@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Each extra nine costs disproportionately more: spare machines, spare buildings, and people on call">
+  <rect x="0" y="0" width="960" height="440" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">Each extra nine costs far more</text>
+
+  <line x1="110" y1="360" x2="540" y2="360" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="150" y="316" width="70" height="44" rx="4" fill="#F5A524"/>
+  <rect x="270" y="250" width="70" height="110" rx="4" fill="#F5A524"/>
+  <rect x="390" y="140" width="70" height="220" rx="4" fill="#F5A524"/>
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#E9EDF4" text-anchor="middle">
+    <text x="185" y="388">99.9</text><text x="305" y="388">99.99</text><text x="425" y="388">99.999</text>
+  </g>
+
+  <g stroke="#94A3B8" stroke-width="1.8" fill="#0D1017">
+    <rect x="600" y="150" width="52" height="14" rx="3"/><rect x="600" y="170" width="52" height="14" rx="3"/><rect x="600" y="190" width="52" height="14" rx="3"/>
+    <path d="M 730 200 L 760 174 L 790 200 L 790 244 L 730 244 Z"/>
+    <rect x="880" y="166" width="26" height="52" rx="6"/>
+  </g>
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#E9EDF4" text-anchor="middle">
+    <text x="626" y="240">spare</text><text x="626" y="260">machines</text>
+    <text x="760" y="278">spare buildings</text>
+    <text x="893" y="240">people on</text><text x="893" y="260">call at night</text>
+  </g>
+  <text x="480" y="420" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">availability is a budget you choose how to spend</text>
+</svg>

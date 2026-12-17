@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" role="img" aria-label="Strong machines: database servers with 384 GB memory in one cluster and 768 GB in the other">
+  <rect x="0" y="0" width="700" height="420" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="350" y="56" text-anchor="middle" fill="#F5A524" font-size="20" font-weight="700" font-family="system-ui, sans-serif" letter-spacing="0.5">Strong machines</text>
+  <text x="350" y="82" text-anchor="middle" fill="#94A3B8" font-size="13" font-family="system-ui, sans-serif">Database memory per server</text>
+  <g transform="translate(130, 140)">
+    <rect x="0" y="0" width="150" height="180" rx="8" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+    <text x="75" y="62" text-anchor="middle" fill="#C8FA4B" font-size="24" font-weight="800" font-family="system-ui, sans-serif">384 GB</text>
+    <text x="75" y="96" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="system-ui, sans-serif">each, one cluster</text>
+    <text x="75" y="138" text-anchor="middle" fill="#E9EDF4" font-size="12" font-family="system-ui, sans-serif">enough to keep most of what</text>
+    <text x="75" y="156" text-anchor="middle" fill="#E9EDF4" font-size="12" font-family="system-ui, sans-serif">people ask for close at hand</text>
+    <text x="75" y="172" text-anchor="middle" fill="#E9EDF4" font-size="12" font-family="system-ui, sans-serif">without reaching for the disk</text>
+  </g>
+  <g transform="translate(420, 140)">
+    <rect x="0" y="0" width="150" height="180" rx="8" fill="#101823" stroke="#1E293B" stroke-width="1"/>
+    <text x="75" y="62" text-anchor="middle" fill="#C8FA4B" font-size="24" font-weight="800" font-family="system-ui, sans-serif">768 GB</text>
+    <text x="75" y="96" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="system-ui, sans-serif">each, the other cluster</text>
+    <text x="75" y="138" text-anchor="middle" fill="#E9EDF4" font-size="12" font-family="system-ui, sans-serif">answered mostly from its own</text>
+    <text x="75" y="156" text-anchor="middle" fill="#E9EDF4" font-size="12" font-family="system-ui, sans-serif">large memory rather than disk</text>
+  </g>
+  <text x="350" y="350" text-anchor="middle" fill="#94A3B8" font-style="italic" font-family="system-ui, sans-serif">seven hundred and sixty-eight in the other</text>
+</svg>

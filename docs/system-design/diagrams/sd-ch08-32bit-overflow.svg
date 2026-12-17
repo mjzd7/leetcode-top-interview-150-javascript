@@ -1,0 +1,54 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- sd-ch08-32bit-overflow.svg - Gangnam Style 32-bit counter overflow -->
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1420"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="20" y="20" width="760" height="360" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1"/>
+  <rect x="20" y="20" width="760" height="360" rx="12" fill="none" pointer-events="none"/>
+
+  <!-- Title -->
+  <text x="400" y="56" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="0.5">The 32-Bit Counter Overflow</text>
+  <text x="400" y="76" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13" letter-spacing="0.4">YouTube's 2014 fix: widen from 16 to 32 bits — but 2.1 billion views broke it</text>
+
+  <!-- Old 16-bit box (pre-2014) -->
+  <g transform="translate(40, 110)">
+    <rect x="0" y="0" width="300" height="80" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+    <text x="150" y="38" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E9EDF4">Old 16-bit counter</text>
+    <text x="150" y="62" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">max = 65,535 views per video</text>
+  </g>
+
+  <!-- New 32-bit box (post-2014) -->
+  <g transform="translate(460, 110)">
+    <rect x="0" y="0" width="300" height="80" rx="8" fill="#1E293B" stroke="#C8FA4B" stroke-width="1.5"/>
+    <text x="150" y="38" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#C8FA4B">New 32-bit counter</text>
+    <text x="150" y="62" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">max = 4,294,967,295</text>
+  </g>
+
+  <!-- The Gangnam Style crossing point -->
+  <circle cx="300" cy="180" r="24" fill="#F4557A"/>
+  <text x="300" y="184" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#0D1017">2,147,483,647</text>
+
+  <!-- Arrows showing overflow -->
+  <line x1="340" y1="140" x2="420" y2="140" stroke="#7DD3FC" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="340" y1="300" x2="420" y2="300" stroke="#F4557A" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Math -->
+  <rect x="40" y="280" width="720" height="60" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E9EDF4">
+    <text x="60" y="305">16-bit max: 65,535 → fits ~1M views</text>
+    <text x="60" y="325">32-bit max: 4,294,967,295 → fits 2.1B views (Gangnam Style!)</text>
+    <text x="60" y="345" fill="#C8FA4B">Overflow: wraps to 0 or errors; YouTube had to widen its counter</text>
+  </g>
+
+  <!-- Uber hexagon teaser note -->
+  <rect x="40" y="320" width="720" height="50" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E9EDF4">
+    <text x="60" y="342">Uber map: hexagons covering the world</text>
+    <text x="60" y="362" fill="#94A3B8">Hex grid — each cell holds one ride request; nearest-neighbor search via hex coordinates</text>
+  </g>
+</svg>

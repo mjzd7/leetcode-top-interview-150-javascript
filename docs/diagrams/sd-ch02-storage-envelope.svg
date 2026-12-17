@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-label="Storage envelope: 12 billion links at 500 bytes each is 6 terabytes, fitting on one hard drive">
+  <rect x="0" y="0" width="960" height="460" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="56" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">Storage: ten years of links</text>
+
+  <rect x="90" y="86" width="780" height="300" rx="8" fill="#0D1017" stroke="#334155" stroke-width="1.5"/>
+  <polyline points="90,86 480,204 870,86" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="18">
+    <text x="140" y="234"><tspan fill="#F5A524">100,000,000 &#215; 120 months = 12,000,000,000</tspan><tspan fill="#E9EDF4"> links</tspan></text>
+    <text x="140" y="280"><tspan fill="#94A3B8">long address + short key + creation date + a little bookkeeping</tspan></text>
+    <text x="140" y="324"><tspan fill="#F5A524">12,000,000,000 &#215; 500 bytes &#8776; 6 trillion bytes = 6 TB</tspan></text>
+    <text x="140" y="364"><tspan fill="#E9EDF4">a decade of a very busy link service</tspan></text>
+  </g>
+
+  <rect x="140" y="400" width="680" height="40" rx="8" fill="#0D1017" stroke="#7DD3FC" stroke-width="1.6"/>
+  <text x="480" y="427" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#7DD3FC">you could carry all of it on one hard drive in your coat pocket</text>
+</svg>

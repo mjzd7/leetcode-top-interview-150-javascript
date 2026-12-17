@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 570" width="960" height="570" role="img" aria-label="Building a Snowflake ID by hand: one day after the epoch, machine five, eighth ID">
+  <rect x="0" y="0" width="960" height="570" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">Building one by hand</text>
+  <text x="70" y="100" text-anchor="start" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">Say it is exactly one day after the Twitter epoch.</text>
+  <text x="70" y="136" text-anchor="start" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#E9EDF4">1 day = 86,400 seconds = 86,400,000 ms</text>
+  <text x="70" y="172" text-anchor="start" font-family="'Courier New', monospace" font-size="17" fill="#F5A524">time, shifted left 22 places = × 2 to the 22nd = × 4,194,304</text>
+  <text x="70" y="208" text-anchor="start" font-family="'Courier New', monospace" font-size="17" fill="#F5A524">86,400,000 × 4,194,304 = 362,387,865,600,000</text>
+  <text x="70" y="244" text-anchor="start" font-family="'Courier New', monospace" font-size="17" fill="#7DD3FC">machine 5, shifted left 12 places = × 4,096 → 5 × 4,096 = 20,480</text>
+  <text x="70" y="280" text-anchor="start" font-family="'Courier New', monospace" font-size="17" fill="#A78BFA">sequence: the eighth ID → 7, since counting starts at zero</text>
+  <text x="70" y="316" text-anchor="start" font-family="'Courier New', monospace" font-size="17" fill="#7DD3FC">20,480 + 7 = 20,487</text>
+  <text x="70" y="352" text-anchor="start" font-family="'Courier New', monospace" font-size="19" fill="#C8FA4B" font-weight="bold">362,387,865,600,000 + 20,487 = 362,387,865,620,487</text>
+  <text x="480" y="390" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">the finished 64-bit ID:</text>
+  <text x="230.4" y="415" text-anchor="start" font-family="'Courier New', monospace" font-size="13" fill="#F5A524">000000000000000101001001100101110000000000</text>
+  <text x="558.0" y="415" text-anchor="start" font-family="'Courier New', monospace" font-size="13" fill="#7DD3FC">0000000101</text>
+  <text x="636.0" y="415" text-anchor="start" font-family="'Courier New', monospace" font-size="13" fill="#A78BFA">000000000111</text>
+  <path d="M 230.4 432 L 230.4 439 L 558.0 439 L 558.0 432" fill="none" stroke="#F5A524" stroke-width="1.6"/>
+  <text x="394.2" y="462" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#F5A524">41 bits: time</text>
+  <path d="M 558.0 432 L 558.0 439 L 636.0 439 L 636.0 432" fill="none" stroke="#7DD3FC" stroke-width="1.6"/>
+  <text x="597.0" y="462" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#7DD3FC">10: machine 5</text>
+  <path d="M 636.0 432 L 636.0 439 L 729.6 439 L 729.6 432" fill="none" stroke="#A78BFA" stroke-width="1.6"/>
+  <text x="682.8" y="462" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#A78BFA">12: seq 7</text>
+  <text x="480" y="512" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">it ends in 620,487 — machine 5, eighth ID in that millisecond</text>
+  <text x="480" y="545" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" fill="#94A3B8">64 bits of full string: 0000000000000001 ... 000000000111</text>
+</svg>

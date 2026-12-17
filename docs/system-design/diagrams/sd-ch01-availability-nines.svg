@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Downtime allowed per year at three, four and five nines of availability">
+  <rect x="0" y="0" width="960" height="440" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">Downtime, in a year</text>
+  <text x="480" y="82" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">8760 hours in a year &#183; each extra nine divides the allowance by ten</text>
+
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="16">
+    <rect x="120" y="110" width="720" height="68" rx="10" fill="#0D1017" stroke="#334155" stroke-width="1.5"/>
+    <text x="146" y="152" fill="#C8FA4B">99.9%</text>
+    <rect x="300" y="138" width="420" height="22" rx="5" fill="#F4557A"/>
+    <text x="742" y="152" fill="#E9EDF4">&#8776; 8.76 hours</text>
+
+    <rect x="120" y="200" width="720" height="68" rx="10" fill="#0D1017" stroke="#334155" stroke-width="1.5"/>
+    <text x="146" y="242" fill="#C8FA4B">99.99%</text>
+    <text x="146" y="260" font-size="12" fill="#94A3B8">another nine</text>
+    <rect x="300" y="228" width="42" height="22" rx="5" fill="#F4557A"/>
+    <text x="742" y="242" fill="#E9EDF4">&#8776; 53 minutes</text>
+
+    <rect x="120" y="290" width="720" height="68" rx="10" fill="#0D1017" stroke="#334155" stroke-width="1.5"/>
+    <text x="146" y="332" fill="#C8FA4B">99.999%</text>
+    <rect x="300" y="318" width="7" height="22" rx="3" fill="#F4557A"/>
+    <text x="742" y="332" fill="#E9EDF4">&#8776; 5 minutes</text>
+  </g>
+  <text x="480" y="400" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">the first honest question: how many nines does this thing really need?</text>
+</svg>

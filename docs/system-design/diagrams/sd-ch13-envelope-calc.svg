@@ -1,0 +1,23 @@
+<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="520" fill="#0D1017"/>
+  <rect x="20" y="20" width="960" height="480" fill="none" stroke="#1E293B" stroke-width="2" rx="12"/>
+
+  <rect x="40" y="60" width="920" height="400" fill="#131B26" rx="10"/>
+
+  <text x="500" y="100" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, sans-serif" font-size="19" font-weight="600">Suggestions on the envelope</text>
+
+  <g transform="translate(130, 150)">
+    <rect x="0" y="0" width="740" height="240" fill="#0F172A" stroke="#1E293B" stroke-width="2" rx="8"/>
+    <text x="370" y="40" text-anchor="middle" fill="#C8FA4B" font-size="17" font-weight="600">5,000,000,000 searches a day</text>
+    <text x="370" y="72" text-anchor="middle" fill="#94A3B8" font-size="13">no exact numbers published</text>
+    <text x="370" y="90" text-anchor="middle" fill="#94A3B8" font-size="13">estimates vary</text>
+
+    <text x="40" y="130" fill="#E9EDF4" font-size="15">× 8 keystrokes that ask for suggestions</text>
+    <text x="40" y="158" fill="#E9EDF4" font-size="15">= 40,000,000,000 requests a day</text>
+    <text x="40" y="186" fill="#E9EDF4" font-size="15">÷ 86,400 seconds in a day</text>
+    <text x="40" y="214" fill="#C8FA4B" font-size="17" font-weight="600">≈ 463,000 requests a second</text>
+    <text x="200" y="234" fill="#94A3B8" font-size="13">~1 million at busy moments</text>
+  </g>
+
+  <text x="500" y="430" text-anchor="middle" fill="#94A3B8" font-size="13" font-style="italic">suggestions on the back of an envelope</text>
+</svg>

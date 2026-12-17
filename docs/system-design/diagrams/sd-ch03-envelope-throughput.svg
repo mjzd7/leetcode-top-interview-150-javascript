@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="Snowflake throughput envelope: 4096 per millisecond, over 4 billion per second, against tens of thousands needed">
+  <rect x="0" y="0" width="960" height="500" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">The envelope</text>
+  <rect x="110" y="95" width="740" height="250" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <path d="M 110 95 L 480 205 L 850 95" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="245" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#F5A524">4,096 IDs per millisecond — from one machine</text>
+  <text x="480" y="285" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#F5A524">× 1,000 = 4,096,000 IDs a second — from one machine</text>
+  <text x="480" y="325" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#C8FA4B" font-weight="bold">× 1,024 machines = over 4 billion IDs a second</text>
+  <text x="480" y="395" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#E9EDF4">Twitter needed tens of thousands.</text>
+  <text x="480" y="435" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">The headroom is vast — exactly what you want from something</text>
+  <text x="480" y="460" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">you never want to think about again.</text>
+</svg>

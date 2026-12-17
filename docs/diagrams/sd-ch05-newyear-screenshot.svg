@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="New Year post — one server, January 2012">
+<defs><marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#7DD3FC"/></marker></defs>
+<rect x="0" y="0" width="960" height="540" fill="#0D1017" stroke="#1E293B" stroke-width="2" rx="12"/>
+<text x="480.0" y="42" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="25" fill="#F5A524" font-weight="normal">New Year post — one server, January 2012</text>
+<rect x="280" y="90" width="400" height="300" fill="#0D1017" stroke="#1E293B" stroke-width="2" rx="10"/>
+<circle cx="296" cy="116" r="7" fill="#F4557A" stroke="#1E293B" stroke-width="1.5"/>
+<circle cx="314" cy="116" r="7" fill="#F5A524" stroke="#1E293B" stroke-width="1.5"/>
+<circle cx="332" cy="116" r="7" fill="#4ADE80" stroke="#1E293B" stroke-width="1.5"/>
+<line x1="286" y1="130" x2="674" y2="130" stroke="#1E293B" stroke-width="1"/>
+<text x="296" y="152" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#E9EDF4" font-weight="bold">WhatsApp Engineering Blog</text>
+<text x="296" y="172" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#94A3B8" font-weight="normal">New Year 2012</text>
+<text x="296" y="196" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" fill="#E9EDF4" font-weight="normal">one server:</text>
+<text x="296" y="240" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="36" fill="#F5A524" font-weight="bold">2,277,845</text>
+<text x="296" y="284" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#94A3B8" font-weight="normal">open network connections</text>
+<text x="480" y="430" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" fill="#E9EDF4" font-weight="normal">2,277,845 open network connections on one server</text>
+</svg>

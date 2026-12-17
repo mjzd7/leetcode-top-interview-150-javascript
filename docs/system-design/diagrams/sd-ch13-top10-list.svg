@@ -1,0 +1,46 @@
+<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="520" fill="#0D1017"/>
+  <rect x="20" y="20" width="960" height="480" fill="none" stroke="#1E293B" stroke-width="2" rx="12"/>
+
+  <rect x="40" y="60" width="920" height="400" fill="#131B26" rx="10"/>
+
+  <text x="500" y="98" text-anchor="middle" fill="#E9EDF4" font-family="system-ui, sans-serif" font-size="20" font-weight="600">Answers kept in the tree</text>
+  <text x="500" y="122" text-anchor="middle" fill="#94A3B8" font-size="13">the 10 most popular completions, already sorted</text>
+
+  <!-- Trie path w→e→a -->
+  <g transform="translate(180, 200)">
+    <circle cx="0" cy="0" r="18" fill="#7DD3FC"/>
+    <text x="0" y="4" text-anchor="middle" fill="#0D1017" font-size="14" font-weight="700">w</text>
+    <line x1="0" y1="20" x2="0" y2="40" stroke="#1E293B" stroke-width="2"/>
+  </g>
+  <g transform="translate(180, 260)">
+    <circle cx="0" cy="0" r="18" fill="#A78BFA"/>
+    <text x="0" y="4" text-anchor="middle" fill="#0D1017" font-size="14" font-weight="700">e</text>
+    <line x1="0" y1="20" x2="0" y2="40" stroke="#1E293B" stroke-width="2"/>
+  </g>
+  <g transform="translate(180, 320)">
+    <circle cx="0" cy="0" r="20" fill="#F5A524"/>
+    <text x="0" y="4" text-anchor="middle" fill="#0D1017" font-size="14" font-weight="700">a</text>
+  </g>
+
+  <!-- Dotted line to list -->
+  <line x1="200" y1="340" x2="320" y2="340" stroke="#94A3B8" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="290" y="360" fill="#94A3B8" font-size="13" font-style="italic">3 steps</text>
+
+  <!-- Top-10 list card -->
+  <g transform="translate(360, 240)">
+    <rect x="0" y="0" width="320" height="220" fill="#0F172A" stroke="#1E293B" stroke-width="2" rx="8"/>
+    <rect x="12" y="12" width="296" height="30" fill="#1E293B" rx="4"/>
+    <text x="24" y="32" fill="#C8FA4B" font-size="13" font-weight="600">Top 10 completions for "wea"</text>
+
+    <text x="24" y="66" fill="#E9EDF4" font-size="13">1. weather</text>
+    <text x="24" y="88" fill="#E9EDF4" font-size="13">2. weather tomorrow</text>
+    <text x="24" y="110" fill="#E9EDF4" font-size="13">3. weather radar</text>
+    <text x="24" y="132" fill="#E9EDF4" font-size="13">4. wearable tech</text>
+    <text x="24" y="154" fill="#E9EDF4" font-size="13">5. weasels</text>
+    <text x="24" y="176" fill="#94A3B8" font-size="12">6. ...</text>
+    <text x="24" y="194" fill="#94A3B8" font-size="12">10. ...</text>
+  </g>
+
+  <text x="500" y="480" text-anchor="middle" fill="#94A3B8" font-size="13">walk three steps, read the list — done</text>
+</svg>

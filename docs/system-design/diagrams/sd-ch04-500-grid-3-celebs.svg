@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="A reader follows 500 accounts, three of which are celebrities, so four lookups replace five hundred">
+  <rect x="0" y="0" width="960" height="470" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#F5A524">One read</text>
+  <rect x="100" y="170" width="110" height="190" rx="20" fill="#0D1017" stroke="#E9EDF4" stroke-width="2"/>
+  <rect x="112" y="184" width="86" height="162" rx="10" fill="#111722" stroke="#1E293B" stroke-width="1"/>
+  <text x="155" y="390" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#94A3B8">open the app</text>
+  <defs>
+    <pattern id="sdch04cells" width="13" height="13" patternUnits="userSpaceOnUse">
+      <rect x="2" y="2" width="9" height="9" rx="1" fill="#F5A524" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect x="320" y="110" width="325" height="260" fill="url(#sdch04cells)"/>
+  <rect x="335" y="123" width="9" height="9" rx="1" fill="#C8FA4B"/>
+  <rect x="548" y="236" width="9" height="9" rx="1" fill="#4ADE80"/>
+  <rect x="401" y="310" width="9" height="9" rx="1" fill="#7DD3FC"/>
+  <text x="482" y="402" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">you follow 500 accounts; 3 are celebrities</text>
+  <line x1="215" y1="250" x2="312" y2="250" stroke="#94A3B8" stroke-width="2"/>
+  <text x="700" y="180" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#E9EDF4">1 lookup</text>
+  <text x="700" y="210" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">fetch the ready-made list</text>
+  <text x="700" y="256" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#A78BFA">+ 3 lookups</text>
+  <text x="700" y="286" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">the three celebrities' latest tweets</text>
+  <text x="700" y="342" font-family="'Helvetica Neue', Arial, sans-serif" font-size="28" fill="#C8FA4B">= 4, not 500</text>
+  <text x="480" y="448" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">A 125-fold reduction in read-time lookups, with no loss of freshness.</text>
+</svg>

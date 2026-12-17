@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="Timelines kept only for recently active users; an inactive user's list is discarded and rebuilt once on return">
+  <rect x="0" y="0" width="960" height="420" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#F5A524">A small, sensible economy</text>
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#94A3B8" text-anchor="middle">
+    <text x="130" y="120">&#9698;</text><text x="300" y="120">&#9698;</text><text x="470" y="120">&#9698;</text><text x="640" y="120" fill="#4ADE80">&#9698;</text><text x="810" y="120">&#9698;</text>
+  </g>
+  <g fill="#111722" stroke="#1E293B" stroke-width="1.5">
+    <rect x="90" y="140" width="80" height="160" rx="6"/><rect x="260" y="140" width="80" height="160" rx="6"/><rect x="430" y="140" width="80" height="160" rx="6"/><rect x="600" y="140" width="80" height="160" rx="6" stroke="#4ADE80" stroke-width="2"/><rect x="770" y="140" width="80" height="160" rx="6"/>
+  </g>
+  <g fill="#F5A524">
+    <rect x="100" y="150" width="60" height="24" rx="3"/><rect x="100" y="184" width="60" height="24" rx="3"/><rect x="100" y="218" width="60" height="24" rx="3"/><rect x="100" y="252" width="60" height="24" rx="3"/>
+    <rect x="270" y="150" width="60" height="24" rx="3"/><rect x="270" y="184" width="60" height="24" rx="3"/><rect x="270" y="218" width="60" height="24" rx="3"/><rect x="270" y="252" width="60" height="24" rx="3"/>
+    <rect x="440" y="150" width="60" height="24" rx="3"/><rect x="440" y="184" width="60" height="24" rx="3"/><rect x="440" y="218" width="60" height="24" rx="3"/><rect x="440" y="252" width="60" height="24" rx="3"/>
+    <rect x="780" y="150" width="60" height="24" rx="3"/><rect x="780" y="184" width="60" height="24" rx="3"/><rect x="780" y="218" width="60" height="24" rx="3"/><rect x="780" y="252" width="60" height="24" rx="3"/>
+  </g>
+  <g stroke="#1E293B" stroke-width="1.5" stroke-dasharray="5 5" fill="none"><rect x="610" y="150" width="60" height="24" rx="3"/><rect x="610" y="184" width="60" height="24" rx="3"/><rect x="610" y="218" width="60" height="24" rx="3"/><rect x="610" y="252" width="60" height="24" rx="3"/></g>
+  <rect x="650" y="90" width="46" height="28" rx="5" fill="#0D1017" stroke="#4ADE80" stroke-width="1.5"/>
+  <text x="673" y="109" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#4ADE80">back</text>
+  <text x="480" y="340" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#E9EDF4">Lists kept only for people active recently.</text>
+  <text x="480" y="372" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94A3B8">Away for weeks: nothing pushed, no list kept. Come back: rebuild once, the slow way.</text>
+</svg>

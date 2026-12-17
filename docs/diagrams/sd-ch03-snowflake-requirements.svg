@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="Three requirements for Snowflake: throughput, 64 bit size and rough time ordering">
+  <rect x="0" y="0" width="960" height="420" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="2"/>
+  <text x="480" y="52" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#F5A524">June 2010: Snowflake</text>
+  <text x="480" y="80" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">after the belief that no two snowflakes are ever alike</text>
+  <rect x="60" y="110" width="270" height="190" rx="12" fill="#0D1017" stroke="#C8FA4B" stroke-width="1.6"/>
+  <circle cx="90" cy="150" r="8" fill="#C8FA4B"/>
+  <text x="112" y="156" text-anchor="start" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#C8FA4B" font-weight="bold">1</text>
+  <text x="85" y="205" text-anchor="start" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#E9EDF4">tens of thousands of IDs a second, and always available</text>
+  <rect x="350" y="110" width="270" height="190" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="1.6"/>
+  <circle cx="380" cy="150" r="8" fill="#F5A524"/>
+  <text x="402" y="156" text-anchor="start" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#F5A524" font-weight="bold">2</text>
+  <text x="375" y="205" text-anchor="start" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#E9EDF4">each ID fits into 64 bits</text>
+  <rect x="640" y="110" width="270" height="190" rx="12" fill="#0D1017" stroke="#1E293B" stroke-width="1.6"/>
+  <circle cx="670" cy="150" r="8" fill="#7DD3FC"/>
+  <text x="692" y="156" text-anchor="start" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#7DD3FC" font-weight="bold">3</text>
+  <text x="665" y="205" text-anchor="start" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#E9EDF4">posted at about the same time: roughly nearby numbers</text>
+  <text x="480" y="350" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8">modest and precise — three sentences that shape the entire design</text>
+</svg>

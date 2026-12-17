@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Connection growth on one server — 2.8M peak, 3M fails">
+<defs><marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#7DD3FC"/></marker></defs>
+<rect x="0" y="0" width="960" height="540" fill="#0D1017" stroke="#1E293B" stroke-width="2" rx="12"/>
+<text x="480.0" y="42" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="25" fill="#F5A524" font-weight="normal">Connection growth on one server — 2.8M peak, 3M fails</text>
+<text x="480" y="96" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="20" fill="#E9EDF4" font-weight="normal">Connection growth on one server</text>
+<rect x="100" y="200" width="115" height="40" fill="#4ADE80" rx="5"/>
+<text x="110" y="228" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#0D1017" font-weight="bold">early</text>
+<text x="235" y="228" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#E9EDF4" font-weight="normal">200,000 connections</text>
+<rect x="100" y="270" width="258" height="40" fill="#7DD3FC" rx="5"/>
+<text x="110" y="298" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#0D1017" font-weight="bold">then</text>
+<text x="378" y="298" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#E9EDF4" font-weight="normal">1,000,000 connections</text>
+<rect x="100" y="340" width="437" height="40" fill="#F5A524" rx="5"/>
+<text x="110" y="368" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#0D1017" font-weight="bold">then</text>
+<text x="557" y="368" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#E9EDF4" font-weight="normal">2,000,000 connections</text>
+<rect x="100" y="410" width="580" height="40" fill="#C8FA4B" rx="5"/>
+<text x="110" y="438" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#0D1017" font-weight="bold">peak</text>
+<text x="700" y="438" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#E9EDF4" font-weight="normal">2,800,000 connections</text>
+<rect x="100" y="480" width="615" height="40" fill="#F4557A" rx="5"/>
+<text x="110" y="508" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#0D1017" font-weight="bold">attempt</text>
+<text x="735" y="508" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#E9EDF4" font-weight="normal">3,000,000 — does not hold</text>
+<text x="480" y="510" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#E9EDF4" font-weight="normal"></text>
+</svg>
