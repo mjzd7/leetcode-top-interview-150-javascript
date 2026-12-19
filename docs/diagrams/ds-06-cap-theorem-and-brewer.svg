@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="CAP theorem: under a network partition, a distributed store must choose Consistency or Availability; Brewer 2012 clarifies &#x27;pick 2 of 3&#x27; is misleading">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">CAP theorem <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">when the network splits, choose C or A</tspan></text>
+<rect x="48" y="92" width="420" height="480" rx="10" fill="#181C22" stroke="#323844" stroke-width="1.5"/>
+<text x="62" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">CAP triangle</text>
+<polygon points="258,165 130,375 386,375" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="144.0" y="140.0" width="228.0" height="42.0" rx="7" fill="#1F242D" stroke="#F5B731" stroke-width="1.5"/>
+<text x="258.0" y="161.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F5B731" dominant-baseline="central">P · Partition Tolerance</text>
+<rect x="74.0" y="355.0" width="160.0" height="42.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="154.0" y="376.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">C · Consistency</text>
+<rect x="282.0" y="355.0" width="160.0" height="42.0" rx="7" fill="#192128" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="362.0" y="376.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#38BDF8" dominant-baseline="central">A · Availability</text>
+<text x="258" y="444" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F5B731"><tspan x="258" dy="0">Partitions happen in real networks.</tspan><tspan x="258" dy="16.64">You NEVER &quot;opt out&quot; of P!</tspan></text>
+<text x="258" y="504" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9">During a split: choose C (refuse) or A (answer stale).</text>
+<rect x="496" y="92" width="656" height="220" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="520" y="128" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#0F172A">Eric Brewer (2000) · Proved by Seth Gilbert &amp; Nancy Lynch (MIT, 2002)</text>
+<text x="520" y="168" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#334155">Theorem 1: In an asynchronous network with lost messages, it is impossible</text>
+<text x="520" y="192" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#334155">to guarantee both:</text>
+<rect x="520.0" y="212.0" width="160.0" height="30.0" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.5"/>
+<text x="600.0" y="227.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#1E40AF" dominant-baseline="central">Availability</text>
+<rect x="700.0" y="212.0" width="210.0" height="30.0" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+<text x="805.0" y="227.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#92400E" dominant-baseline="central">Atomic Consistency</text>
+<text x="520" y="272" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#475569">in all fair executions (including those in which messages are lost).</text>
+<rect x="496" y="336" width="656" height="236" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="520" y="372" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#0F172A">CAP Twelve Years Later: How the &quot;Rules&quot; Have Changed</text>
+<text x="520" y="400" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#64748B">Eric Brewer · May 30, 2012</text>
+<text x="520" y="444" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">The &quot;pick two of three&quot; formulation was always misleading:</text>
+<text x="520" y="474" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#334155">• A partition is NOT a choice — networks split.</text>
+<text x="520" y="504" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#92400E">• Choose per feature: CP (correctness) vs AP (liveness) when partitioned.</text>
+</svg>

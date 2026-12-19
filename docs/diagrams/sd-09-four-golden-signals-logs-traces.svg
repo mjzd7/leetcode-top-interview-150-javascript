@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Monitoring with Google SRE Four Golden Signals (latency, traffic, errors, saturation), structured logs, and distributed traces">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Monitoring · Logs &amp; Traces <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">the four golden signals, what happened, and where</tspan></text>
+<rect x="48" y="82" width="650" height="160" rx="10" fill="#181C22" stroke="#323844" stroke-width="1.5"/>
+<text x="62" y="102" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">metrics dashboard · Google SRE Four Golden Signals</text>
+<rect x="62" y="118" width="146" height="110" rx="10" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="76" y="138" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">latency</text>
+<path d="M70,214 L110,214 L130,152 L195,152" fill="none" stroke="#FB7185" stroke-width="2.2"/>
+<rect x="220" y="118" width="146" height="110" rx="10" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="234" y="138" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">traffic (500/s)</text>
+<path d="M225,186 L245,176 L265,190 L285,176 L305,192 L325,176 L345,216" fill="none" stroke="#38BDF8" stroke-width="2.2"/>
+<rect x="378" y="118" width="146" height="110" rx="10" fill="#141619" stroke="#FB7185" stroke-width="1.5"/>
+<text x="392" y="138" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">errors</text>
+<path d="M380,216 L395,216 L410,192 L425,216 L445,178 L465,216 L490,196" fill="none" stroke="#FB7185" stroke-width="2.2"/>
+<rect x="536" y="118" width="146" height="110" rx="10" fill="#141619" stroke="#FB923C" stroke-width="1.5"/>
+<text x="550" y="138" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">saturation</text>
+<rect x="550" y="156" width="116" height="9" rx="4" fill="#282D38"/>
+<rect x="550" y="156" width="104" height="9" rx="4" fill="#FB7185"/>
+<rect x="550" y="176" width="116" height="9" rx="4" fill="#282D38"/>
+<rect x="550" y="176" width="104" height="9" rx="4" fill="#FB7185"/>
+<rect x="550" y="196" width="116" height="9" rx="4" fill="#282D38"/>
+<rect x="550" y="196" width="104" height="9" rx="4" fill="#FB7185"/>
+<polygon points="797.3,165.0 797.3,185.0 780.0,195.0 762.7,185.0 762.7,165.0 780.0,155.0" fill="#191C24" stroke="#F1F5F9" stroke-width="1.8"/>
+<path d="M768,175 h14 M778,175 q4,-9 13,-9 M778,175 q4,9 13,9" fill="none" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="794,166 789,163 789,169" fill="#A78BFA"/>
+<polygon points="794,175 789,172 789,178" fill="#A78BFA"/>
+<polygon points="794,184 789,181 789,187" fill="#A78BFA"/>
+<rect x="840" y="140" width="54" height="64" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="885" cy="149" r="2.5" fill="#4ADE80"/>
+<rect x="846" y="156.0" width="42" height="10.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="854" cy="161.0" r="1.6" fill="#4ADE80"/>
+<circle cx="861" cy="161.0" r="1.6" fill="#475569"/>
+<circle cx="868" cy="161.0" r="1.6" fill="#4ADE80"/>
+<circle cx="875" cy="161.0" r="1.6" fill="#475569"/>
+<line x1="875" y1="160.0" x2="875" y2="162.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="879" y1="160.0" x2="879" y2="162.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="883" y1="160.0" x2="883" y2="162.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="846" y="170.0" width="42" height="10.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="854" cy="175.0" r="1.6" fill="#475569"/>
+<circle cx="861" cy="175.0" r="1.6" fill="#4ADE80"/>
+<circle cx="868" cy="175.0" r="1.6" fill="#475569"/>
+<circle cx="875" cy="175.0" r="1.6" fill="#4ADE80"/>
+<line x1="875" y1="174.0" x2="875" y2="176.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="879" y1="174.0" x2="879" y2="176.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="883" y1="174.0" x2="883" y2="176.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="846" y="184.0" width="42" height="10.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="854" cy="189.0" r="1.6" fill="#4ADE80"/>
+<circle cx="861" cy="189.0" r="1.6" fill="#475569"/>
+<circle cx="868" cy="189.0" r="1.6" fill="#4ADE80"/>
+<circle cx="875" cy="189.0" r="1.6" fill="#475569"/>
+<line x1="875" y1="188.0" x2="875" y2="190.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="879" y1="188.0" x2="879" y2="190.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="883" y1="188.0" x2="883" y2="190.0" stroke="#475569" stroke-width="1.2"/>
+<path d="M945,119 v26 a24.0,11 0 0 0 48,0 v-26" fill="#181C23" stroke="#F5B731" stroke-width="1.8"/>
+<ellipse cx="969.0" cy="119" rx="24.0" ry="11" fill="#222731" stroke="#F5B731" stroke-width="1.8"/>
+<path d="M945,128.16 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M945,141.6 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<polygon points="971.0,120.88 961.0,136.88 969.0,136.88 966.0,149.88 978.0,132.88 970.0,132.88" fill="#F5B731"/>
+<path d="M945,191 v30 a24.0,11 0 0 0 48,0 v-30" fill="#181C23" stroke="#2DD4BF" stroke-width="1.8"/>
+<ellipse cx="969.0" cy="191" rx="24.0" ry="11" fill="#222731" stroke="#2DD4BF" stroke-width="1.8"/>
+<path d="M945,201.84 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M945,216.4 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="961" y1="206" x2="987" y2="206" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="961" y1="226" x2="997" y2="226" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="961" y1="246" x2="983" y2="246" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1028" y="100" width="122" height="62" rx="10" fill="#191C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="1089" y="134" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#FB7185"><tspan x="1089" dy="0">restaurant</tspan><tspan x="1089" dy="14.08">service (30s)</tspan></text>
+<line x1="800" y1="175" x2="840" y2="172" stroke="#38BDF8" stroke-width="1.8"/>
+<line x1="894" y1="152" x2="1028" y2="130" stroke="#F5B731" stroke-width="1.8"/>
+<circle cx="938.7" cy="144.7" r="3.2" fill="#F5B731"/>
+<circle cx="983.3" cy="137.3" r="3.2" fill="#F5B731"/>
+<line x1="894" y1="178" x2="945" y2="206" stroke="#2DD4BF" stroke-width="1.8"/>
+<rect x="48" y="272" width="520" height="324" rx="10" fill="#181C22" stroke="#323844" stroke-width="1.5"/>
+<text x="62" y="292" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">● ● ●   logs · what happened</text>
+<text x="84" y="342" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#64748B">12:00</text>
+<text x="176" y="342" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#4ADE80">vote saved</text>
+<text x="84" y="398" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#64748B">12:00</text>
+<text x="176" y="398" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#4ADE80">page 200 ms</text>
+<rect x="64" y="426" width="488" height="44" rx="6" fill="rgba(245,183,49,0.14)" stroke="#F5B731" stroke-width="1.5"/>
+<text x="84" y="454" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#64748B">12:00</text>
+<text x="176" y="454" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#F5B731">menus 30 s</text>
+<text x="84" y="510" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="18" font-weight="500" fill="#64748B">12:00</text>
+<text x="176" y="510" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#FB7185">page 30 s</text>
+<rect x="596" y="272" width="554" height="324" rx="10" fill="#181C22" stroke="#323844" stroke-width="1.5"/>
+<text x="610" y="292" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">● ● ●   trace · one slow page</text>
+<text x="618" y="352" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9">load balancer</text>
+<rect x="760" y="336" width="26" height="22" rx="4" fill="#60A5FA" opacity="0.25" stroke="#60A5FA" stroke-width="1.5"/>
+<text x="796" y="352" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#60A5FA">1 ms</text>
+<text x="618" y="400" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9">server</text>
+<rect x="784" y="384" width="34" height="22" rx="4" fill="#60A5FA" opacity="0.25" stroke="#60A5FA" stroke-width="1.5"/>
+<text x="828" y="400" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#60A5FA">2 ms</text>
+<text x="618" y="448" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9">cache</text>
+<rect x="808" y="432" width="20" height="22" rx="4" fill="#F5B731" opacity="0.25" stroke="#F5B731" stroke-width="1.5"/>
+<text x="838" y="448" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F5B731">1 ms</text>
+<text x="618" y="496" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9">database</text>
+<rect x="826" y="480" width="28" height="22" rx="4" fill="#2DD4BF" opacity="0.25" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="864" y="496" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#2DD4BF">4 ms</text>
+<text x="618" y="544" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9">restaurant service</text>
+<rect x="852" y="528" width="240" height="22" rx="4" fill="#FB7185" opacity="0.25" stroke="#FB7185" stroke-width="1.5"/>
+<text x="1102" y="544" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#FB7185">30 s</text>
+</svg>

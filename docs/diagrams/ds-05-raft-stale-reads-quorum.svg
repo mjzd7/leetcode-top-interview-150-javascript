@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Preventing stale reads: before answering a read, the Raft leader confirms with a majority that it is still in charge">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Stale read protection <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">a read checks with a majority first</tspan></text>
+<rect x="48" y="86" width="365" height="230" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h345 a10,10 0 0 1 10,10 v24 h-365 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="115.10000000000001" y="91" width="230.79999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="119.10000000000001" y1="92" x2="341.9" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="230.5" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">Raft · linearizable read</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#38BDF8">readBalance(Amy):</tspan></text>
+<rect x="50" y="149.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="149.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">  first </tspan><tspan fill="#F5B731">check 3 of 5: &quot;still leader?&quot;</tspan></text>
+<rect x="50" y="172.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="172.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">  if </tspan><tspan fill="#FB7185">any replies newer term:</tspan></text>
+<rect x="50" y="195.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="195.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">    step down &amp; refuse!</tspan></text>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">  answer </tspan><tspan fill="#4ADE80">from own copy ($0)</tspan></text>
+<circle cx="475" cy="197" r="11" fill="#FDE68A" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="465" y="209" width="20" height="22" rx="6" fill="#A78BFA"/>
+<line x1="470" y1="231" x2="470" y2="247" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<line x1="480" y1="231" x2="480" y2="247" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<text x="475" y="263" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Amy checks balance</text>
+<path d="M636.0,140 L634.0,129 L643.0,135 L648.0,127 L653.0,135 L662.0,129 L660.0,140 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M610,156 v58 a38.0,11 0 0 0 76,0 v-58" fill="#181C23" stroke="#FB7185" stroke-width="1.8"/>
+<ellipse cx="648.0" cy="156" rx="38.0" ry="11" fill="#222731" stroke="#FB7185" stroke-width="1.8"/>
+<path d="M610,178.6 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M610,201.0 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="626" y1="171" x2="652" y2="171" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="626" y1="191" x2="662" y2="191" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="626" y1="211" x2="648" y2="211" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="648.0" y="241" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">old leader (term 4)</text>
+<line x1="510" y1="200" x2="610" y2="185" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<line x1="686" y1="178" x2="760" y2="122" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="4 3"/>
+<path d="M820,161 v48 a33.0,11 0 0 0 66,0 v-48" fill="#181C23" stroke="#4ADE80" stroke-width="1.8"/>
+<ellipse cx="853.0" cy="161" rx="33.0" ry="11" fill="#222731" stroke="#4ADE80" stroke-width="1.8"/>
+<path d="M820,179.4 a33.0,8.25 0 0 0 66,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M820,199.0 a33.0,8.25 0 0 0 66,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="836" y1="176" x2="862" y2="176" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="836" y1="196" x2="872" y2="196" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="836" y1="216" x2="858" y2="216" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="853.0" y="236" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">term 5</text>
+<line x1="760" y1="122" x2="853" y2="150" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="4 3"/>
+<path d="M930,161 v48 a33.0,11 0 0 0 66,0 v-48" fill="#181C23" stroke="#4ADE80" stroke-width="1.8"/>
+<ellipse cx="963.0" cy="161" rx="33.0" ry="11" fill="#222731" stroke="#4ADE80" stroke-width="1.8"/>
+<path d="M930,179.4 a33.0,8.25 0 0 0 66,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M930,199.0 a33.0,8.25 0 0 0 66,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="946" y1="176" x2="972" y2="176" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="946" y1="196" x2="982" y2="196" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="946" y1="216" x2="968" y2="216" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="963.0" y="236" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">term 5</text>
+<line x1="760" y1="122" x2="963" y2="150" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="4 3"/>
+<path d="M1040,161 v48 a33.0,11 0 0 0 66,0 v-48" fill="#181C23" stroke="#4ADE80" stroke-width="1.8"/>
+<ellipse cx="1073.0" cy="161" rx="33.0" ry="11" fill="#222731" stroke="#4ADE80" stroke-width="1.8"/>
+<path d="M1040,179.4 a33.0,8.25 0 0 0 66,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M1040,199.0 a33.0,8.25 0 0 0 66,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="1056" y1="176" x2="1082" y2="176" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1056" y1="196" x2="1092" y2="196" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1056" y1="216" x2="1078" y2="216" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1073.0" y="236" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">term 5</text>
+<line x1="760" y1="122" x2="1073" y2="150" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="4 3"/>
+<rect x="629.4" y="290.0" width="241.2" height="34.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="750.0" y="307.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">refused (term 5) → steps down!</text>
+<rect x="448" y="368" width="704" height="140" rx="10" fill="#181C22" stroke="#323844" stroke-width="1.5"/>
+<text x="462" y="388" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">without read quorum vs with read quorum</text>
+<text x="468" y="418" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#FB7185" dominant-baseline="central">✗ Without check: stale term-4 leader answers from local copy → $100 (WRONG!)</text>
+<text x="468" y="458" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#4ADE80" dominant-baseline="central">✓ With majority check: stale leader learns term 5, steps down → routes to real leader ($0)</text>
+</svg>

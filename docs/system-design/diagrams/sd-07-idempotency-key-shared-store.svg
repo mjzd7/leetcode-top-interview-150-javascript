@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Idempotency keys (k7f2 for votes, Stripe payment keys) store the first result in the shared store so retries never repeat work or double-charge">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Idempotency key <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">a repeat gets the first answer (votes &amp; Stripe)</tspan></text>
+<rect x="48" y="86" width="388" height="340" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h368 a10,10 0 0 1 10,10 v24 h-388 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="147.10000000000002" y="91" width="189.79999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="151.10000000000002" y1="92" x2="332.9" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="242.0" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">server · pseudocode</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F1F5F9">POST /votes (ticket, </tspan><tspan fill="#F5B731">key</tspan><tspan fill="#F1F5F9">):</tspan></text>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  user = </tspan><tspan fill="#38BDF8">sessions[ticket]</tspan></text>
+<rect x="50" y="172.5" width="384" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="172.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">  if </tspan><tspan fill="#F5B731">key in keys:</tspan></text>
+<rect x="50" y="195.5" width="384" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="195.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">    reply </tspan><tspan fill="#4ADE80">keys[key]</tspan></text>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">  if </tspan><tspan fill="#64748B">round is closed: reply &quot;closed&quot;</tspan></text>
+<text x="72" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="253" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  shard = </tspan><tspan fill="#60A5FA">shards[group % 4]</tspan></text>
+<text x="72" y="276" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="276" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  save </tspan><tspan fill="#2DD4BF">vote (insert or update)</tspan></text>
+<text x="72" y="299" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">8</text>
+<text x="82" y="299" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">  delete </tspan><tspan fill="#F5B731">cached count</tspan></text>
+<rect x="50" y="310.5" width="384" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="310.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="322" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">9</text>
+<text x="82" y="322" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#38BDF8">  keys[key] = </tspan><tspan fill="#4ADE80">&quot;vote counted&quot;</tspan></text>
+<text x="72" y="345" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">10</text>
+<text x="82" y="345" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">  reply </tspan><tspan fill="#4ADE80">&quot;vote counted&quot;</tspan></text>
+<g transform="translate(472.83,168.00) scale(0.9528)"><rect x="0" y="0" width="120" height="212" rx="18" fill="#111317" stroke="#4ADE80" stroke-width="2.2"/><rect x="7" y="12" width="106" height="188" rx="12" fill="#191C22" stroke="#2D333F" stroke-width="1"/><rect x="44" y="17" width="32" height="3.5" rx="2" fill="#3F4756"/><circle cx="20" cy="36" r="6.5" fill="none" stroke="#FB923C" stroke-width="1.5"/><path d="M20,29.5 L20,42.5 M14.5,33 L25.5,39 M25.5,33 L14.5,39" stroke="#FB923C" stroke-width="1"/><text x="30" y="36" dominant-baseline="central" font-family="'Georgia', 'Times New Roman', serif" font-size="8.6" font-weight="600" fill="#F1F5F9">Lunch Roulette</text><rect x="14" y="52" width="92" height="58" rx="8" fill="#21252E" stroke="#303642" stroke-width="1"/><polygon points="24,72 41,72 32,91" fill="#F5B731" stroke="#FB923C" stroke-width="1.2"/><text x="50" y="74" dominant-baseline="central" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="700" fill="#F1F5F9">Pizza</text><text x="50" y="90" dominant-baseline="central" font-family="'Georgia', 'Times New Roman', serif" font-size="10" fill="#94A3B8">Palace</text><rect x="14" y="118" width="92" height="28" rx="6" fill="#432312" stroke="#FB923C" stroke-width="1.4"/><text x="60" y="132" dominant-baseline="central" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="600" fill="#F1F5F9">Vote</text><rect x="14" y="156" width="92" height="24" rx="6" fill="#122B1E" stroke="#4ADE80" stroke-width="1.3"/><text x="60" y="168" dominant-baseline="central" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.2" font-weight="700" fill="#4ADE80">vote counted</text></g>
+<text x="530.0" y="387.0" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Ben&#x27;s phone</text>
+<rect x="512.0" y="126.0" width="80.0" height="28.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="552.0" y="140.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731" dominant-baseline="central">🔑 k7f2</text>
+<polygon points="672.8,256.0 672.8,280.0 652.0,292.0 631.2,280.0 631.2,256.0 652.0,244.0" fill="#191C24" stroke="#F1F5F9" stroke-width="1.8"/>
+<path d="M640,268 h14 M650,268 q4,-9 13,-9 M650,268 q4,9 13,9" fill="none" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="666,259 661,256 661,262" fill="#A78BFA"/>
+<polygon points="666,268 661,265 661,271" fill="#A78BFA"/>
+<polygon points="666,277 661,274 661,280" fill="#A78BFA"/>
+<text x="652" y="308" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">LB</text>
+<rect x="724" y="120" width="64" height="74" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="779" cy="129" r="2.5" fill="#4ADE80"/>
+<rect x="730" y="136.0" width="52" height="13.333333333333332" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="738" cy="142.66666666666666" r="1.6" fill="#4ADE80"/>
+<circle cx="745" cy="142.66666666666666" r="1.6" fill="#475569"/>
+<circle cx="752" cy="142.66666666666666" r="1.6" fill="#4ADE80"/>
+<circle cx="759" cy="142.66666666666666" r="1.6" fill="#475569"/>
+<line x1="769" y1="140.0" x2="769" y2="145.33333333333334" stroke="#475569" stroke-width="1.2"/>
+<line x1="773" y1="140.0" x2="773" y2="145.33333333333334" stroke="#475569" stroke-width="1.2"/>
+<line x1="777" y1="140.0" x2="777" y2="145.33333333333334" stroke="#475569" stroke-width="1.2"/>
+<rect x="730" y="153.33333333333334" width="52" height="13.333333333333332" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="738" cy="160.0" r="1.6" fill="#475569"/>
+<circle cx="745" cy="160.0" r="1.6" fill="#4ADE80"/>
+<circle cx="752" cy="160.0" r="1.6" fill="#475569"/>
+<circle cx="759" cy="160.0" r="1.6" fill="#4ADE80"/>
+<line x1="769" y1="157.33333333333334" x2="769" y2="162.66666666666669" stroke="#475569" stroke-width="1.2"/>
+<line x1="773" y1="157.33333333333334" x2="773" y2="162.66666666666669" stroke="#475569" stroke-width="1.2"/>
+<line x1="777" y1="157.33333333333334" x2="777" y2="162.66666666666669" stroke="#475569" stroke-width="1.2"/>
+<rect x="730" y="170.66666666666666" width="52" height="13.333333333333332" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="738" cy="177.33333333333331" r="1.6" fill="#4ADE80"/>
+<circle cx="745" cy="177.33333333333331" r="1.6" fill="#475569"/>
+<circle cx="752" cy="177.33333333333331" r="1.6" fill="#4ADE80"/>
+<circle cx="759" cy="177.33333333333331" r="1.6" fill="#475569"/>
+<line x1="769" y1="174.66666666666666" x2="769" y2="180.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="773" y1="174.66666666666666" x2="773" y2="180.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="777" y1="174.66666666666666" x2="777" y2="180.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="676" y1="268" x2="724" y2="157" stroke="#F5B731" stroke-width="1.8"/>
+<line x1="788" y1="157" x2="940" y2="268" stroke="#2DD4BF" stroke-width="1.8"/>
+<rect x="724" y="224" width="64" height="74" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="779" cy="233" r="2.5" fill="#4ADE80"/>
+<rect x="730" y="240.0" width="52" height="13.333333333333332" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="738" cy="246.66666666666666" r="1.6" fill="#4ADE80"/>
+<circle cx="745" cy="246.66666666666666" r="1.6" fill="#475569"/>
+<circle cx="752" cy="246.66666666666666" r="1.6" fill="#4ADE80"/>
+<circle cx="759" cy="246.66666666666666" r="1.6" fill="#475569"/>
+<line x1="769" y1="244.0" x2="769" y2="249.33333333333331" stroke="#475569" stroke-width="1.2"/>
+<line x1="773" y1="244.0" x2="773" y2="249.33333333333331" stroke="#475569" stroke-width="1.2"/>
+<line x1="777" y1="244.0" x2="777" y2="249.33333333333331" stroke="#475569" stroke-width="1.2"/>
+<rect x="730" y="257.3333333333333" width="52" height="13.333333333333332" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="738" cy="264.0" r="1.6" fill="#475569"/>
+<circle cx="745" cy="264.0" r="1.6" fill="#4ADE80"/>
+<circle cx="752" cy="264.0" r="1.6" fill="#475569"/>
+<circle cx="759" cy="264.0" r="1.6" fill="#4ADE80"/>
+<line x1="769" y1="261.3333333333333" x2="769" y2="266.66666666666663" stroke="#475569" stroke-width="1.2"/>
+<line x1="773" y1="261.3333333333333" x2="773" y2="266.66666666666663" stroke="#475569" stroke-width="1.2"/>
+<line x1="777" y1="261.3333333333333" x2="777" y2="266.66666666666663" stroke="#475569" stroke-width="1.2"/>
+<rect x="730" y="274.6666666666667" width="52" height="13.333333333333332" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="738" cy="281.33333333333337" r="1.6" fill="#4ADE80"/>
+<circle cx="745" cy="281.33333333333337" r="1.6" fill="#475569"/>
+<circle cx="752" cy="281.33333333333337" r="1.6" fill="#4ADE80"/>
+<circle cx="759" cy="281.33333333333337" r="1.6" fill="#475569"/>
+<line x1="769" y1="278.6666666666667" x2="769" y2="284.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="773" y1="278.6666666666667" x2="773" y2="284.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="777" y1="278.6666666666667" x2="777" y2="284.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="676" y1="268" x2="724" y2="261" stroke="#F5B731" stroke-width="1.8"/>
+<line x1="788" y1="261" x2="940" y2="268" stroke="#2DD4BF" stroke-width="1.8"/>
+<rect x="724" y="328" width="64" height="74" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="779" cy="337" r="2.5" fill="#4ADE80"/>
+<rect x="730" y="344.0" width="52" height="13.333333333333332" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="738" cy="350.6666666666667" r="1.6" fill="#4ADE80"/>
+<circle cx="745" cy="350.6666666666667" r="1.6" fill="#475569"/>
+<circle cx="752" cy="350.6666666666667" r="1.6" fill="#4ADE80"/>
+<circle cx="759" cy="350.6666666666667" r="1.6" fill="#475569"/>
+<line x1="769" y1="348.0" x2="769" y2="353.3333333333333" stroke="#475569" stroke-width="1.2"/>
+<line x1="773" y1="348.0" x2="773" y2="353.3333333333333" stroke="#475569" stroke-width="1.2"/>
+<line x1="777" y1="348.0" x2="777" y2="353.3333333333333" stroke="#475569" stroke-width="1.2"/>
+<rect x="730" y="361.3333333333333" width="52" height="13.333333333333332" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="738" cy="368.0" r="1.6" fill="#475569"/>
+<circle cx="745" cy="368.0" r="1.6" fill="#4ADE80"/>
+<circle cx="752" cy="368.0" r="1.6" fill="#475569"/>
+<circle cx="759" cy="368.0" r="1.6" fill="#4ADE80"/>
+<line x1="769" y1="365.3333333333333" x2="769" y2="370.66666666666663" stroke="#475569" stroke-width="1.2"/>
+<line x1="773" y1="365.3333333333333" x2="773" y2="370.66666666666663" stroke="#475569" stroke-width="1.2"/>
+<line x1="777" y1="365.3333333333333" x2="777" y2="370.66666666666663" stroke="#475569" stroke-width="1.2"/>
+<rect x="730" y="378.6666666666667" width="52" height="13.333333333333332" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="738" cy="385.33333333333337" r="1.6" fill="#4ADE80"/>
+<circle cx="745" cy="385.33333333333337" r="1.6" fill="#475569"/>
+<circle cx="752" cy="385.33333333333337" r="1.6" fill="#4ADE80"/>
+<circle cx="759" cy="385.33333333333337" r="1.6" fill="#475569"/>
+<line x1="769" y1="382.6666666666667" x2="769" y2="388.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="773" y1="382.6666666666667" x2="773" y2="388.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="777" y1="382.6666666666667" x2="777" y2="388.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="676" y1="268" x2="724" y2="365" stroke="#F5B731" stroke-width="1.8"/>
+<line x1="788" y1="365" x2="940" y2="268" stroke="#2DD4BF" stroke-width="1.8"/>
+<path d="M940,233 v68 a43.0,11 0 0 0 86,0 v-68" fill="#181C23" stroke="#F1F5F9" stroke-width="1.8"/>
+<ellipse cx="983.0" cy="233" rx="43.0" ry="11" fill="#222731" stroke="#F1F5F9" stroke-width="1.8"/>
+<path d="M940,259.8 a43.0,8.25 0 0 0 86,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M940,285.0 a43.0,8.25 0 0 0 86,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="956" y1="248" x2="982" y2="248" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="956" y1="268" x2="992" y2="268" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="956" y1="288" x2="978" y2="288" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="983.0" y="328" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">database</text>
+<rect x="472" y="435" width="380" height="120" rx="10" fill="#181C22" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="486" y="455" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2DD4BF" dominant-baseline="central">shared store</text>
+<rect x="490.0" y="472.0" width="344.0" height="30.0" rx="7" fill="#1F242D" stroke="#323844" stroke-width="1.5"/>
+<text x="662.0" y="487.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central">sessions:  ticket → ben</text>
+<rect x="490.0" y="510.0" width="344.0" height="32.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="662.0" y="526.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5B731" dominant-baseline="central">keys:      k7f2 → &quot;vote counted&quot;</text>
+<line x1="756" y1="402" x2="756" y2="435" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<rect x="880" y="410" width="272" height="145" rx="10" fill="#191C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="894" y="430" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">Stripe payments example</text>
+<text x="898" y="464" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#FB7185">no key + retry → $24 (2× charge!)</text>
+<text x="898" y="492" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80">with key k9x1  → $12 (1× charge)</text>
+<text x="898" y="526" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">Stripe caches status &amp; body per key</text>
+</svg>

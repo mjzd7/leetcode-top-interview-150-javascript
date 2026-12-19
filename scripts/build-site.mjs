@@ -25,7 +25,10 @@ const GUIDE_DIRS = [
   { dir: 'docs/modern-engineer-skills', category: 'MODERN ENGINEER SKILLS', pattern: 'Modern Engineer Skills' },
   { dir: 'docs/fresher-roadmap', category: 'FRESHER ROADMAP', pattern: 'Fresher Roadmap' },
   { dir: 'docs/mid-level-roadmap', category: 'MID-LEVEL ROADMAP', pattern: 'Mid-level Roadmap' },
-  { dir: 'docs/system-design', category: 'SYSTEM DESIGN', pattern: 'Pillow Academy · System Design Mastery' },
+  { dir: 'docs/system-design', category: 'SYSTEM DESIGN', pattern: 'First-Principles System Design' },
+  { dir: 'docs/distributed-systems', category: 'DISTRIBUTED SYSTEMS', pattern: 'First-Principles Distributed Systems' },
+  { dir: 'docs/ci-cd', category: 'CI/CD', pattern: 'Continuous Integration & Deployment' },
+  { dir: 'docs/git', category: 'GIT', pattern: 'Git & GitHub Internals' },
   { dir: 'Advanced Algorithms', category: 'ADVANCED ALGORITHMS', pattern: 'Harvard CS 224 · Advanced Algorithms' },
 ];
 // Portal-internal files inside the guide dirs (never curriculum items).
@@ -121,14 +124,23 @@ const CATEGORY_ORDER = {
   'FRESHER ROADMAP': 3,
   'MID-LEVEL ROADMAP': 4,
   'SYSTEM DESIGN': 6,
-  'ADVANCED ALGORITHMS': 7,
+  'DISTRIBUTED SYSTEMS': 7,
+  'CI/CD': 8,
+  'GIT': 9,
+  'ADVANCED ALGORITHMS': 10,
 };
 const orderKey = (name) => (name in CATEGORY_ORDER ? CATEGORY_ORDER[name] : 5);
 curriculum.sort((a, b) => orderKey(a.category) - orderKey(b.category));
 
 // Copy visual assets (diagrams/ and video-assets/) into docs/ so
 // relative links inside lecture & system design notes resolve cleanly in the static web portal.
-for (const sourceRoot of [path.join(ROOT_DIR, 'Advanced Algorithms'), path.join(DOCS_DIR, 'system-design')]) {
+for (const sourceRoot of [
+  path.join(ROOT_DIR, 'Advanced Algorithms'),
+  path.join(DOCS_DIR, 'system-design'),
+  path.join(DOCS_DIR, 'distributed-systems'),
+  path.join(DOCS_DIR, 'ci-cd'),
+  path.join(DOCS_DIR, 'git'),
+]) {
   for (const assetSubdir of ['diagrams', 'video-assets']) {
     const srcAssetDir = path.join(sourceRoot, assetSubdir);
     const destAssetDir = path.join(DOCS_DIR, assetSubdir);

@@ -568,6 +568,10 @@ body[data-resizing="nw"] *, body[data-resizing="se"] * { cursor: nwse-resize !im
     .ltc-panel[data-mode="floating"] .ltc-stop {
       width: 34px; height: 34px; border-radius: 9px;
     }
+    .ltc-panel[data-mode="floating"] #ltcInput {
+      min-height: 34px;
+      padding: 0.36rem 0.35rem 0.36rem 0;
+    }
     .ltc-panel[data-mode="floating"] .ltc-chip {
       min-height: 32px; padding: 0.35rem 0.75rem;
     }
@@ -994,25 +998,175 @@ body[data-resizing="nw"] *, body[data-resizing="se"] * { cursor: nwse-resize !im
     /* One pill, not a bare textarea over two rectangles: the field and its
        controls share a border, so the composer reads as a single control. */
     .ltc-composer {
-      display: flex; align-items: flex-end; gap: 0.4rem;
-      border: 1px solid rgba(148, 163, 184, 0.18); border-radius: 18px;
-      background: var(--surface); padding: 0.35rem 0.35rem 0.35rem 0.8rem;
-      transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-rows: auto;
+      align-items: center;
+      column-gap: 0.4rem;
+      border: 1px solid var(--border-soft, rgba(148, 163, 184, 0.18));
+      border-radius: 18px;
+      background: var(--canvas-sub, var(--surface));
+      padding: 0.35rem 0.35rem 0.35rem 0.9rem;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-radius 0.18s ease;
     }
     .ltc-composer:focus-within {
-      border-color: rgba(200, 250, 75, 0.45);
-      background: #0F131C;
-      box-shadow: 0 0 0 3px rgba(200, 250, 75, 0.07);
+      border-color: var(--accent, rgba(200, 250, 75, 0.55));
+      background: var(--canvas-sub, #0F131C);
+      box-shadow: 0 0 0 3px var(--accent-soft, rgba(200, 250, 75, 0.08));
+    }
+    .ltc-composer[data-multiline="true"],
+    .ltc-composer[data-expanded="true"] {
+      grid-template-rows: auto auto;
+      row-gap: 0.35rem;
+      align-items: center;
+      padding: 0.55rem 0.4rem 0.4rem 0.85rem;
+      border-radius: 16px;
     }
     #ltcInput {
-      flex: 1 1 auto; min-width: 0; resize: none; border: 0; background: transparent;
-      padding: 0.4rem 0; font-size: 13.5px; line-height: 1.55; color: #E9EDF4;
-      font-family: var(--font-body); min-height: 30px; max-height: 168px;
+      box-sizing: border-box;
+      display: block;
+      width: 100%;
+      min-width: 0;
+      margin: 0;
+      resize: none;
+      border: 0;
+      background: transparent;
+      padding: 0.48rem 0.35rem 0.48rem 0;
+      font-size: 13.5px;
+      line-height: 1.55;
+      letter-spacing: 0;
+      color: var(--fg, #E9EDF4);
+      font-family: var(--font-body);
+      min-height: 38px;
+      max-height: 260px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      word-break: normal;
+      overflow-x: hidden;
+      overflow-y: hidden;
+      tab-size: 2;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(148, 163, 184, 0.28) transparent;
+    }
+    @supports (field-sizing: content) {
+      #ltcInput {
+        field-sizing: content;
+      }
+    }
+    @media (max-width: 1023px) {
+      #ltcInput {
+        font-size: 16px;
+        line-height: 1.45;
+      }
+    }
+    #ltcInput::-webkit-scrollbar { width: 6px; height: 0; }
+    #ltcInput::-webkit-scrollbar-track { background: transparent; }
+    #ltcInput::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.28);
+      border-radius: 999px;
+    }
+    #ltcInput::-webkit-scrollbar-thumb:hover {
+      background: rgba(148, 163, 184, 0.45);
+    }
+    html[data-theme="light"] #ltcInput::-webkit-scrollbar-thumb {
+      background: rgba(16, 24, 40, 0.22);
+    }
+    html[data-theme="light"] #ltcInput::-webkit-scrollbar-thumb:hover {
+      background: rgba(16, 24, 40, 0.38);
+    }
+    .ltc-composer[data-multiline="true"] #ltcInput,
+    .ltc-composer[data-expanded="true"] #ltcInput {
+      grid-column: 1 / -1;
+      grid-row: 1;
+      padding: 0.2rem 0.45rem 0.3rem 0;
+    }
+    .ltc-composer[data-expanded="true"] #ltcInput {
+      min-height: 150px;
+      max-height: 540px;
+    }
+    @media (max-width: 1023px) {
+      .ltc-composer[data-expanded="true"] #ltcInput {
+        min-height: 112px;
+      }
     }
     #ltcInput:focus { outline: none; }
-    #ltcInput::placeholder { color: #5A6377; }
+    #ltcInput::placeholder { color: var(--fg-muted, #5A6377); opacity: 0.85; }
     #ltcInput:disabled { opacity: 0.55; }
-    .ltc-actions { display: flex; gap: 0.35rem; align-items: center; flex-shrink: 0; }
+    .ltc-composer-tools {
+      display: none;
+      align-items: center;
+      gap: 0.45rem;
+      min-width: 0;
+    }
+    .ltc-composer[data-multiline="true"] .ltc-composer-tools,
+    .ltc-composer[data-expanded="true"] .ltc-composer-tools {
+      display: flex;
+      grid-column: 1;
+      grid-row: 2;
+    }
+    .ltc-format-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.15rem;
+    }
+    .ltc-tool-btn, .ltc-expand {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      padding: 0;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--fg-muted, #8B94A7);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .ltc-tool-btn svg, .ltc-expand svg { width: 14px; height: 14px; }
+    .ltc-tool-btn:hover, .ltc-expand:hover {
+      color: var(--fg, #E9EDF4);
+      background: var(--canvas-ins, rgba(148, 163, 184, 0.1));
+      border-color: var(--border-soft, rgba(148, 163, 184, 0.16));
+    }
+    .ltc-tool-btn:focus-visible, .ltc-expand:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .ltc-expand[aria-expanded="true"] {
+      color: var(--accent);
+      background: var(--accent-soft, rgba(200, 250, 75, 0.1));
+      border-color: var(--accent-rim, rgba(200, 250, 75, 0.35));
+    }
+    .ltc-expand .ltc-icon-collapse { display: none; }
+    .ltc-expand[aria-expanded="true"] .ltc-icon-expand { display: none; }
+    .ltc-expand[aria-expanded="true"] .ltc-icon-collapse { display: block; }
+    .ltc-input-meta {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      line-height: 1;
+      color: var(--fg-subtle, #768390);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .ltc-actions {
+      display: flex;
+      gap: 0.35rem;
+      align-items: center;
+      flex-shrink: 0;
+      align-self: center;
+    }
+    .ltc-composer[data-multiline="true"] .ltc-actions,
+    .ltc-composer[data-expanded="true"] .ltc-actions {
+      grid-column: 2;
+      grid-row: 2;
+      align-self: center;
+    }
     .ltc-send, .ltc-stop {
       display: inline-flex; align-items: center; justify-content: center;
       /* 44px: WCAG 2.5.8 AA only asks 24, and 34 cleared it. This is the one

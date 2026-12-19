@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="After a timeout, retrying risks paying Amy twice ($24 charged) while never retrying risks losing Ben&#x27;s $12 payment">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Timed out <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">neither choice is safe without idempotency</tspan></text>
+<circle cx="600" cy="118" r="36" fill="#171A20" stroke="#2D333F" stroke-width="2"/>
+<circle cx="600" cy="118" r="30" fill="none" stroke="#282D38" stroke-width="5"/>
+<circle cx="600" cy="118" r="30" fill="none" stroke="#FB7185" stroke-width="5" stroke-dasharray="173.4 188.5" stroke-linecap="round" transform="rotate(135 600 118)"/>
+<text x="600" y="118" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#F1F5F9" dominant-baseline="central">2 s</text>
+<text x="600" y="169" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F5B731" dominant-baseline="central">timed out</text>
+<circle cx="600" cy="242" r="11" fill="#FDE68A" stroke="#1E293B" stroke-width="1.4"/>
+<path d="M589,239 a11,9 0 0 1 22,0 z" fill="#FB923C"/>
+<rect x="590" y="254" width="20" height="22" rx="6" fill="#4ADE80"/>
+<line x1="595" y1="276" x2="595" y2="292" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<line x1="605" y1="276" x2="605" y2="292" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<text x="622" y="240" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="20" font-weight="700" fill="#FB7185" dominant-baseline="central">?</text>
+<text x="600" y="308" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Ben</text>
+<rect x="64" y="150" width="440" height="410" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="78" y="170" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">option A · retry blindly</text>
+<rect x="110.0" y="206.0" width="170.0" height="26.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="195.0" y="219.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central">case ③ answer lost</text>
+<rect x="110.0" y="256.0" width="348.0" height="38.0" rx="7" fill="#1F242D" stroke="#323844" stroke-width="1.5"/>
+<text x="284.0" y="275.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central">1st try: Amy $100 → $112</text>
+<rect x="110.0" y="308.0" width="348.0" height="38.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="284.0" y="327.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#FB7185" dominant-baseline="central">retry:   Amy $112 → $124</text>
+<text x="284" y="388" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="15" font-weight="700" fill="#FB7185" dominant-baseline="central">Ben charged $24 for one lunch!</text>
+<text x="284" y="424" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#94A3B8" dominant-baseline="central">Ben: $40 → $16  ✕</text>
+<rect x="696" y="150" width="440" height="410" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="710" y="170" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">option B · never retry</text>
+<rect x="742.0" y="206.0" width="170.0" height="26.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="827.0" y="219.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central">case ① payment lost</text>
+<rect x="742.0" y="256.0" width="348.0" height="38.0" rx="7" fill="#1F242D" stroke="#323844" stroke-width="1.5"/>
+<text x="916.0" y="275.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central">1st try: dropped in network</text>
+<rect x="742.0" y="308.0" width="348.0" height="38.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="916.0" y="327.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#FB7185" dominant-baseline="central">no retry: Amy stays at $100</text>
+<text x="916" y="388" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="15" font-weight="700" fill="#FB7185" dominant-baseline="central">Amy never receives her $12!</text>
+<text x="916" y="424" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#94A3B8" dominant-baseline="central">Ben: $40 · payment lost ✕</text>
+<line x1="552" y1="240" x2="504" y2="240" stroke="#FB7185" stroke-width="1.8" marker-end="url(#arr-red)"/>
+<line x1="648" y1="240" x2="696" y2="240" stroke="#FB7185" stroke-width="1.8" marker-end="url(#arr-red)"/>
+<text x="600" y="608" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#F5B731" dominant-baseline="central">Solution: retry + idempotency key (like pressing an elevator button twice: 2× = 1×)</text>
+</svg>

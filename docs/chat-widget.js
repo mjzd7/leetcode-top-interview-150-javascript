@@ -103,6 +103,7 @@
     lastFocus: null,
     reveal: null,
     animated: Object.create(null),
+    composerExpanded: false,
   };
 
   var el = {};
@@ -625,6 +626,7 @@
     delete store[state.articleId];
     writeStore(store);
     renderLog();
+    autoGrow();
     el.input.focus();
   }
 
@@ -643,6 +645,7 @@
     state.messages = [];
     state.animated = Object.create(null);
     renderLog();
+    autoGrow();
     el.input.focus();
   }
 
@@ -1736,6 +1739,8 @@
     saveStore(turn);
     var userIndex = turn.messages.length - 1;
     el.input.value = '';
+    state.composerExpanded = false;
+    el.send.disabled = true;
     autoGrow();
     setStreaming(true);
     state.reveal = newReveal();
@@ -1980,6 +1985,7 @@
       }
     }
     renderLog();
+    autoGrow();
     el.input.focus();
   }
 
@@ -2050,11 +2056,14 @@
   /** Tab cycling stays inside the sheet while it is a modal surface. */
   function trapFocus(e) {
     if (e.key !== 'Tab' || !isSheet() || !state.open) return;
-    var focusables = el.panel.querySelectorAll(
+    var raw = el.panel.querySelectorAll(
       'a[href]:not([hidden]), button:not([disabled]):not([hidden]), '
       + 'textarea:not([disabled]):not([hidden]), input:not([disabled]):not([hidden]), '
       + '[tabindex]:not([tabindex="-1"]):not([hidden])',
     );
+    var focusables = Array.prototype.filter.call(raw, function (node) {
+      return !node.closest('[hidden]') && node.getClientRects().length > 0;
+    });
     if (!focusables.length) return;
     var first = focusables[0];
     var last = focusables[focusables.length - 1];
@@ -2071,12 +2080,264 @@
    * Composer
    * ------------------------------------------------------------------ */
 
+  /** Compute a comfortable max height for the composer in the active panel mode. */
+  function composerMaxHeight() {
+    var panelH = el.panel ? el.panel.clientHeight : 0;
+    var vh = window.innerHeight || 800;
+    var mode = state.mode || 'docked';
+    if (state.composerExpanded) {
+      if (panelH > 0) return Math.max(140, Math.min(540, Math.round(panelH * 0.62)));
+      return Math.min(540, Math.round(vh * 0.58));
+    }
+    if (mode === 'fullscreen') {
+      return Math.min(360, Math.round((panelH || vh) * 0.42));
+    }
+    if (mode === 'snap-bottom' || isSheet()) {
+      var sheetCap = panelH > 0 ? Math.round(panelH * 0.42) : Math.round(vh * 0.3);
+      return Math.max(88, Math.min(200, sheetCap));
+    }
+    if (panelH > 0 && panelH < 360) {
+      return Math.max(64, Math.round(panelH * 0.35));
+    }
+    return Math.min(260, Math.max(COMPOSER_MAX_H, Math.round((panelH || vh) * 0.34)));
+  }
+
+  /** Sync multi-line card state, toolbar visibility, and live line/char meta. */
+  function updateComposerMeta() {
+    if (!el.input) return;
+    var val = el.input.value || '';
+    var len = val.length;
+    var lines = len ? val.split('\n').length : 0;
+    var isMultiline = !!(state.composerExpanded || (len > 0 && (lines > 1 || len >= 60)));
+
+    if (el.composer) {
+      el.composer.setAttribute('data-multiline', isMultiline ? 'true' : 'false');
+      el.composer.setAttribute('data-expanded', state.composerExpanded ? 'true' : 'false');
+    }
+    if (el.composerTools) {
+      el.composerTools.hidden = !isMultiline;
+      var toolBtns = el.composerTools.querySelectorAll('button');
+      for (var t = 0; t < toolBtns.length; t++) {
+        toolBtns[t].disabled = !isMultiline;
+      }
+    }
+    if (el.expand) {
+      el.expand.hidden = !isMultiline;
+      el.expand.setAttribute('aria-expanded', state.composerExpanded ? 'true' : 'false');
+      el.expand.setAttribute('aria-label', state.composerExpanded ? 'Collapse composer editor' : 'Expand composer editor');
+      el.expand.title = state.composerExpanded ? 'Collapse editor (⌘⇧X)' : 'Expand editor (⌘⇧X)';
+    }
+    if (el.inputMeta) {
+      el.inputMeta.textContent = len
+        ? lines + (lines === 1 ? ' line' : ' lines') + ' · ' + len + ' chars'
+        : '';
+    }
+  }
+
   /** Grow the textarea with the question, up to a cap, then scroll. */
   function autoGrow() {
     var box = el.input;
+    if (!box) return;
+    updateComposerMeta();
+    // Never lock height to 0px while the panel is collapsed/hidden; let CSS
+    // defaults hold until the panel becomes measurable on open() or mode switch.
+    if (box.clientWidth === 0) {
+      box.style.height = '';
+      box.style.overflowY = 'hidden';
+      return;
+    }
+    var maxH = composerMaxHeight();
+    var minH = state.composerExpanded ? Math.min(isSheet() ? 112 : 150, maxH) : 0;
+    box.style.maxHeight = maxH + 'px';
     box.style.height = 'auto';
-    box.style.height = Math.min(box.scrollHeight, COMPOSER_MAX_H) + 'px';
-    box.style.overflowY = box.scrollHeight > COMPOSER_MAX_H ? 'auto' : 'hidden';
+    var naturalH = box.scrollHeight;
+    var targetH = Math.max(minH, Math.min(naturalH, maxH));
+    box.style.height = targetH + 'px';
+    box.style.overflowY = naturalH > maxH ? 'auto' : 'hidden';
+  }
+
+  function toggleComposerExpand(force) {
+    state.composerExpanded = typeof force === 'boolean' ? force : !state.composerExpanded;
+    autoGrow();
+    if (el.input) el.input.focus();
+  }
+
+  function replaceRange(box, start, end, replacement, newSelStart, newSelEnd) {
+    box.focus();
+    box.setSelectionRange(start, end);
+    var inserted = false;
+    try {
+      inserted = !!(document.execCommand && document.execCommand('insertText', false, replacement));
+    } catch (err) {
+      inserted = false;
+    }
+    if (!inserted) {
+      if (typeof box.setRangeText === 'function') {
+        box.setRangeText(replacement, start, end, 'end');
+      } else {
+        box.value = box.value.slice(0, start) + replacement + box.value.slice(end);
+      }
+    }
+    if (typeof newSelStart === 'number') {
+      box.setSelectionRange(newSelStart, typeof newSelEnd === 'number' ? newSelEnd : newSelStart);
+    }
+    box.dispatchEvent(new Event('input', { bubbles: true }));
+  }
+
+  function isInsideCodeFence(text, pos) {
+    var before = text.slice(0, pos);
+    var matches = before.match(/^```/gm);
+    return !!(matches && matches.length % 2 === 1);
+  }
+
+  function indentLines(box, outdent) {
+    var val = box.value;
+    var start = box.selectionStart;
+    var end = box.selectionEnd;
+    var lineStart = val.lastIndexOf('\n', Math.max(0, start - 1)) + 1;
+    var lineEnd = val.indexOf('\n', end);
+    if (lineEnd === -1) lineEnd = val.length;
+    var block = val.slice(lineStart, lineEnd);
+    var lines = block.split('\n');
+    var firstDelta = 0;
+    var totalDelta = 0;
+    var nextLines = lines.map(function (line, idx) {
+      if (!outdent) {
+        if (idx === 0) firstDelta = 2;
+        totalDelta += 2;
+        return '  ' + line;
+      }
+      var m = line.match(/^(  | |\t)/);
+      var removed = m ? m[1].length : 0;
+      if (idx === 0) firstDelta = -removed;
+      totalDelta -= removed;
+      return line.slice(removed);
+    });
+    var nextBlock = nextLines.join('\n');
+    if (nextBlock === block) return;
+    var nextStart = Math.max(lineStart, start + firstDelta);
+    var nextEnd = Math.max(nextStart, end + totalDelta);
+    replaceRange(box, lineStart, lineEnd, nextBlock, nextStart, nextEnd);
+  }
+
+  function applyComposerFormat(kind) {
+    var box = el.input;
+    if (!box || box.disabled) return;
+    var val = box.value;
+    var start = box.selectionStart;
+    var end = box.selectionEnd;
+    var selected = val.slice(start, end);
+
+    if (kind === 'code' && selected.indexOf('\n') !== -1) {
+      kind = 'fence';
+    }
+
+    if (kind === 'code') {
+      if (start > 0 && end < val.length && val[start - 1] === '`' && val[end] === '`') {
+        replaceRange(box, start - 1, end + 1, selected, start - 1, end - 1);
+      } else if (selected.length >= 2 && selected[0] === '`' && selected[selected.length - 1] === '`') {
+        var inner = selected.slice(1, -1);
+        replaceRange(box, start, end, inner, start, start + inner.length);
+      } else if (selected.length > 0) {
+        replaceRange(box, start, end, '`' + selected + '`', start + 1, end + 1);
+      } else {
+        replaceRange(box, start, end, '``', start + 1, start + 1);
+      }
+      return;
+    }
+
+    if (kind === 'fence') {
+      var prefix = (start > 0 && val[start - 1] !== '\n') ? '\n' : '';
+      var suffix = (end < val.length && val[end] !== '\n') ? '\n' : '';
+      var body = selected || '';
+      var openFence = prefix + '```js\n';
+      var closeFence = '\n```' + suffix;
+      var replacement = openFence + body + closeFence;
+      var caretStart = start + openFence.length;
+      var caretEnd = caretStart + body.length;
+      replaceRange(box, start, end, replacement, caretStart, caretEnd);
+      return;
+    }
+
+    if (kind === 'list') {
+      var lineStart = val.lastIndexOf('\n', Math.max(0, start - 1)) + 1;
+      var lineEnd = val.indexOf('\n', end);
+      if (lineEnd === -1) lineEnd = val.length;
+      var block = val.slice(lineStart, lineEnd);
+      var lines = block.split('\n');
+      var allBullets = lines.every(function (l) { return !l.trim() || /^\s*[-*+]\s/.test(l); });
+      var firstDelta = 0;
+      var totalDelta = 0;
+      var nextLines = lines.map(function (l, idx) {
+        if (allBullets) {
+          var m = l.match(/^(\s*)[-*+]\s/);
+          if (!m) return l;
+          var removed = l.slice(m[1].length).length - l.slice(m[0].length).length;
+          if (idx === 0) firstDelta = -removed;
+          totalDelta -= removed;
+          return m[1] + l.slice(m[0].length);
+        }
+        var lead = l.match(/^(\s*)/)[1];
+        if (idx === 0) firstDelta = 2;
+        totalDelta += 2;
+        return lead + '- ' + l.slice(lead.length);
+      });
+      var nextBlock = nextLines.join('\n');
+      var nextStart = Math.max(lineStart, start + firstDelta);
+      var nextEnd = Math.max(nextStart, end + totalDelta);
+      replaceRange(box, lineStart, lineEnd, nextBlock, nextStart, nextEnd);
+    }
+  }
+
+  function handleSmartShiftEnter(box, e) {
+    if (e.isComposing || e.keyCode === 229) return false;
+    var start = box.selectionStart;
+    var end = box.selectionEnd;
+    if (start !== end) return false;
+    var val = box.value;
+    var lineStart = val.lastIndexOf('\n', Math.max(0, start - 1)) + 1;
+    var beforeCaret = val.slice(lineStart, start);
+
+    // Exit an empty bullet/numbered item on Shift+Enter.
+    var emptyItem = beforeCaret.match(/^(\s*)([-*+]|\d+\.)\s*$/);
+    if (emptyItem) {
+      e.preventDefault();
+      replaceRange(box, lineStart, start, '', lineStart, lineStart);
+      return true;
+    }
+    // Continue non-empty bullet or numbered list item.
+    var listItem = beforeCaret.match(/^(\s*)([-*+]|(\d+)\.)\s+\S/);
+    if (listItem) {
+      e.preventDefault();
+      var nextMarker = listItem[3] ? (Number(listItem[3]) + 1) + '. ' : listItem[2] + ' ';
+      var ins = '\n' + listItem[1] + nextMarker;
+      replaceRange(box, start, end, ins, start + ins.length, start + ins.length);
+      return true;
+    }
+    // Preserve leading whitespace indentation for code blocks.
+    var indentMatch = beforeCaret.match(/^([ \t]+)\S/);
+    if (indentMatch) {
+      e.preventDefault();
+      var indentIns = '\n' + indentMatch[1];
+      replaceRange(box, start, end, indentIns, start + indentIns.length, start + indentIns.length);
+      return true;
+    }
+    return false;
+  }
+
+  var PAIR_CLOSERS = { '`': '`', '*': '*', '_': '_', '(': ')', '[': ']', '{': '}', '"': '"', "'": "'" };
+
+  function handleSelectionPairWrap(box, e) {
+    if (e.metaKey || e.ctrlKey || e.altKey || e.isComposing) return false;
+    var closeChar = PAIR_CLOSERS[e.key];
+    if (!closeChar) return false;
+    var start = box.selectionStart;
+    var end = box.selectionEnd;
+    if (start === end) return false;
+    e.preventDefault();
+    var selected = box.value.slice(start, end);
+    replaceRange(box, start, end, e.key + selected + closeChar, start + 1, end + 1);
+    return true;
   }
 
   function updateScrollDown() {
@@ -2332,6 +2593,7 @@ function setMode(newMode, persist) {
       localStorage.setItem(RECT_KEY, JSON.stringify(state.floatRect));
     } catch (e) {}
   }
+  autoGrow();
 }
 
 function getCurrentMode() {
@@ -2641,6 +2903,10 @@ function init() {
     el.backdrop = $('ltcBackdrop');
     el.log = $('ltcLog');
     el.form = $('ltcForm');
+    el.composer = el.form ? el.form.querySelector('.ltc-composer') : null;
+    el.composerTools = el.form ? el.form.querySelector('.ltc-composer-tools') : null;
+    el.inputMeta = $('ltcInputMeta');
+    el.expand = $('ltcExpand');
     el.input = $('ltcInput');
     el.send = $('ltcSend');
     el.stop = $('ltcStop');
@@ -2714,9 +2980,37 @@ function init() {
     });
 
     el.input.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' && !e.shiftKey) {
+      if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && e.keyCode !== 229) {
         e.preventDefault();
         send();
+      } else if (e.key === 'Enter' && e.shiftKey) {
+        handleSmartShiftEnter(el.input, e);
+      } else if (e.key === 'Tab') {
+        var val = el.input.value;
+        var s = el.input.selectionStart;
+        var end = el.input.selectionEnd;
+        var lineStart = val.lastIndexOf('\n', Math.max(0, s - 1)) + 1;
+        var line = val.slice(lineStart, val.indexOf('\n', s) === -1 ? val.length : val.indexOf('\n', s));
+        var shouldIndent = s !== end || isInsideCodeFence(val, s) || /^\s*([-*+]|\d+\.)\s/.test(line) || (e.shiftKey && /^[ \t]+/.test(line));
+        if (shouldIndent) {
+          e.preventDefault();
+          indentLines(el.input, e.shiftKey);
+        }
+      } else if ((e.metaKey || e.ctrlKey) && !e.altKey) {
+        var lower = e.key.toLowerCase();
+        if (e.key === ']') {
+          e.preventDefault();
+          indentLines(el.input, false);
+        } else if (e.key === '[') {
+          e.preventDefault();
+          indentLines(el.input, true);
+        } else if (lower === 'e' && !e.shiftKey) {
+          e.preventDefault();
+          applyComposerFormat('code');
+        } else if (lower === 'x' && e.shiftKey) {
+          e.preventDefault();
+          toggleComposerExpand();
+        }
       } else if (e.key === 'PageUp') {
         e.preventDefault();
         el.log.scrollBy({ top: -200, behavior: 'smooth' });
@@ -2731,8 +3025,41 @@ function init() {
         if (el.input.selectionStart === el.input.value.length && el.input.selectionEnd === el.input.value.length && !el.input.value.includes('\n')) {
           el.log.scrollBy({ top: 60, behavior: 'smooth' });
         }
+      } else {
+        handleSelectionPairWrap(el.input, e);
       }
     });
+
+    el.input.addEventListener('paste', function (e) {
+      var text = e.clipboardData && e.clipboardData.getData('text/plain');
+      if (text && /\r/.test(text)) {
+        e.preventDefault();
+        var normalized = text.replace(/\r\n?/g, '\n');
+        var s = el.input.selectionStart;
+        var end = el.input.selectionEnd;
+        replaceRange(el.input, s, end, normalized, s + normalized.length, s + normalized.length);
+        return;
+      }
+      if (typeof requestAnimationFrame === 'function') {
+        requestAnimationFrame(autoGrow);
+      } else {
+        setTimeout(autoGrow, 0);
+      }
+    });
+
+    if (el.composerTools) {
+      el.composerTools.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-fmt]');
+        if (!btn) return;
+        applyComposerFormat(btn.getAttribute('data-fmt'));
+      });
+    }
+
+    if (el.expand) {
+      el.expand.addEventListener('click', function () {
+        toggleComposerExpand();
+      });
+    }
 
     el.input.addEventListener('input', function () {
       el.send.disabled = state.streaming || !el.input.value.trim();
@@ -2891,7 +3218,22 @@ function init() {
       // A pinned height is a px count, so a shorter window (or the rail losing
       // the TOC) can leave it past the ceiling. Re-clamp rather than overflow.
       if (el.panel.hasAttribute('data-resized')) applyPanelH(panelHeight(), true);
+      autoGrow();
     });
+
+    if (typeof ResizeObserver !== 'undefined' && el.panel) {
+      var lastPanelW = 0;
+      var lastPanelH = 0;
+      new ResizeObserver(function () {
+        var pw = el.panel.clientWidth;
+        var ph = el.panel.clientHeight;
+        if (pw !== lastPanelW || ph !== lastPanelH) {
+          lastPanelW = pw;
+          lastPanelH = ph;
+          if (pw > 0 && ph > 0) autoGrow();
+        }
+      }).observe(el.panel);
+    }
 
     if (window.visualViewport) {
       window.visualViewport.addEventListener('resize', function () {

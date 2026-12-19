@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Partial failure: payments server crashes while app server keeps running, plus Leslie Lamport&#x27;s 1987 definition">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">The root fact <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">partial failure across an unreliable network</tspan></text>
+<rect x="48" y="86" width="365" height="250" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h345 a10,10 0 0 1 10,10 v24 h-365 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="102.80000000000001" y="91" width="255.39999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="106.80000000000001" y1="92" x2="354.2" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="230.5" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">app &amp; payments · pseudocode</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F5B731">Ben taps Pay:</tspan></text>
+<rect x="50" y="149.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="149.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">  send </tspan><tspan fill="#F1F5F9">it to payments server</tspan></text>
+<rect x="50" y="172.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="172.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">  wait </tspan><tspan fill="#FB7185">for an answer</tspan></text>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#64748B">  show &quot;done&quot; on phone</tspan></text>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<text x="72" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="253" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#38BDF8">payment(Ben → Amy, $12):</tspan></text>
+<text x="72" y="276" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="276" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  Ben -$12, Amy +$12</tspan></text>
+<text x="72" y="299" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">8</text>
+<text x="82" y="299" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#2DD4BF">  save balances → reply &quot;done&quot;</tspan></text>
+<rect x="445" y="130" width="114" height="196" rx="16" fill="#111317" stroke="#F1F5F9" stroke-width="2"/>
+<rect x="452" y="141" width="100" height="174" rx="11" fill="#191C22" stroke="#2D333F" stroke-width="1"/>
+<text x="502.0" y="158" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="700" fill="#F5B731" dominant-baseline="central">Evens</text>
+<rect x="458.9" y="174.0" width="86.2" height="28.0" rx="7" fill="#21252E" stroke="#323844" stroke-width="1.5"/>
+<text x="502.0" y="188.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">Amy   $100</text>
+<rect x="459.0" y="208.0" width="86.0" height="28.0" rx="7" fill="#21252E" stroke="#323844" stroke-width="1.5"/>
+<text x="502.0" y="222.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">Ben   $40</text>
+<rect x="455" y="244" width="94" height="36" rx="10" fill="#16191F" stroke="#60A5FA" stroke-width="1.5"/>
+<text x="502.0" y="262" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#38BDF8" dominant-baseline="central">waiting...</text>
+<rect x="463.0" y="288.0" width="78.0" height="22.0" rx="7" fill="#3B2313" stroke="#FB923C" stroke-width="1.5"/>
+<text x="502.0" y="299.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">Pay</text>
+<text x="502.0" y="342" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Ben waits</text>
+<rect x="650" y="175" width="76" height="88" rx="7" fill="#181B21" stroke="#4ADE80" stroke-width="1.8"/>
+<circle cx="717" cy="184" r="2.5" fill="#4ADE80"/>
+<rect x="656" y="191.0" width="64" height="18.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="664" cy="200.0" r="1.6" fill="#4ADE80"/>
+<circle cx="671" cy="200.0" r="1.6" fill="#475569"/>
+<circle cx="678" cy="200.0" r="1.6" fill="#4ADE80"/>
+<circle cx="685" cy="200.0" r="1.6" fill="#475569"/>
+<line x1="707" y1="195.0" x2="707" y2="205.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="711" y1="195.0" x2="711" y2="205.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="715" y1="195.0" x2="715" y2="205.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="656" y="213.0" width="64" height="18.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="664" cy="222.0" r="1.6" fill="#475569"/>
+<circle cx="671" cy="222.0" r="1.6" fill="#4ADE80"/>
+<circle cx="678" cy="222.0" r="1.6" fill="#475569"/>
+<circle cx="685" cy="222.0" r="1.6" fill="#4ADE80"/>
+<line x1="707" y1="217.0" x2="707" y2="227.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="711" y1="217.0" x2="711" y2="227.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="715" y1="217.0" x2="715" y2="227.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="656" y="235.0" width="64" height="18.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="664" cy="244.0" r="1.6" fill="#4ADE80"/>
+<circle cx="671" cy="244.0" r="1.6" fill="#475569"/>
+<circle cx="678" cy="244.0" r="1.6" fill="#4ADE80"/>
+<circle cx="685" cy="244.0" r="1.6" fill="#475569"/>
+<line x1="707" y1="239.0" x2="707" y2="249.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="711" y1="239.0" x2="711" y2="249.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="715" y1="239.0" x2="715" y2="249.0" stroke="#475569" stroke-width="1.2"/>
+<text x="688.0" y="279" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">app server (alive)</text>
+<rect x="930" y="175" width="76" height="88" rx="7" fill="#181B21" stroke="#FB7185" stroke-width="1.8"/>
+<circle cx="997" cy="184" r="2.5" fill="#FB7185"/>
+<rect x="936" y="191.0" width="64" height="18.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="944" cy="200.0" r="1.6" fill="#FB7185"/>
+<circle cx="951" cy="200.0" r="1.6" fill="#FB7185"/>
+<circle cx="958" cy="200.0" r="1.6" fill="#FB7185"/>
+<circle cx="965" cy="200.0" r="1.6" fill="#FB7185"/>
+<line x1="987" y1="195.0" x2="987" y2="205.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="991" y1="195.0" x2="991" y2="205.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="995" y1="195.0" x2="995" y2="205.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="936" y="213.0" width="64" height="18.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="944" cy="222.0" r="1.6" fill="#FB7185"/>
+<circle cx="951" cy="222.0" r="1.6" fill="#FB7185"/>
+<circle cx="958" cy="222.0" r="1.6" fill="#FB7185"/>
+<circle cx="965" cy="222.0" r="1.6" fill="#FB7185"/>
+<line x1="987" y1="217.0" x2="987" y2="227.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="991" y1="217.0" x2="991" y2="227.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="995" y1="217.0" x2="995" y2="227.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="936" y="235.0" width="64" height="18.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="944" cy="244.0" r="1.6" fill="#FB7185"/>
+<circle cx="951" cy="244.0" r="1.6" fill="#FB7185"/>
+<circle cx="958" cy="244.0" r="1.6" fill="#FB7185"/>
+<circle cx="965" cy="244.0" r="1.6" fill="#FB7185"/>
+<line x1="987" y1="239.0" x2="987" y2="249.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="991" y1="239.0" x2="991" y2="249.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="995" y1="239.0" x2="995" y2="249.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="946" y1="195" x2="990" y2="247" stroke="#FB7185" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="990" y1="195" x2="946" y2="247" stroke="#FB7185" stroke-width="3.5" stroke-linecap="round"/>
+<text x="968.0" y="279" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">payments server (dead)</text>
+<line x1="559" y1="220" x2="650" y2="220" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<line x1="726" y1="220" x2="930" y2="220" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="5 4"/>
+<rect x="772.0" y="198.0" width="110.0" height="26.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="827.0" y="211.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB7185" dominant-baseline="central">pay $12 ?</text>
+<rect x="720.0" y="326.0" width="220.0" height="36.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="830.0" y="344.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#FB7185" dominant-baseline="central">partial failure</text>
+<text x="830" y="386" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#94A3B8" dominant-baseline="central">one machine dies while the other keeps running</text>
+<rect x="48" y="435" width="1104" height="155" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="76" y="480" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#0F172A">&quot;A distributed system is one in which the failure of a computer you didn&#x27;t even</text>
+<text x="76" y="510" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#B45309"> know existed can render your own computer unusable.&quot;</text>
+<text x="76" y="554" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#475569">— Leslie Lamport (email, 28 May 1987)</text>
+</svg>

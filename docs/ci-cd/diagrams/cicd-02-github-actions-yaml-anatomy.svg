@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Anatomy of .github/workflows/ci.yml mapping on: push, jobs:, runs-on: ubuntu-latest, steps:, actions/checkout@v6, actions/setup-node@v7, and node --test to a fresh throwaway runner">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">GitHub Actions · anatomy of ci.yml <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">event → job → runner → steps</tspan></text>
+<rect x="48" y="86" width="520" height="480" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h500 a10,10 0 0 1 10,10 v24 h-520 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="192.60000000000002" y="91" width="230.79999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="196.60000000000002" y1="92" x2="419.4" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="308.0" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">.github/workflows/ci.yml</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">name: </tspan><tspan fill="#F1F5F9">CI</tspan></text>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<rect x="50" y="172.5" width="516" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="172.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#38BDF8">on:</tspan><tspan fill="#64748B">                     # Event trigger</tspan></text>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#38BDF8">  push:</tspan></text>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">    branches: [main]</tspan></text>
+<text x="72" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="253" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<rect x="50" y="264.5" width="516" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="264.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="276" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="276" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">jobs:</tspan><tspan fill="#64748B">                   # Work groups</tspan></text>
+<text x="72" y="299" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">8</text>
+<text x="82" y="299" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">  test:</tspan></text>
+<rect x="50" y="310.5" width="516" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="310.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="322" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">9</text>
+<text x="82" y="322" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#2DD4BF">    runs-on: </tspan><tspan fill="#F1F5F9">ubuntu-latest</tspan><tspan fill="#64748B">  # Fresh VM</tspan></text>
+<text x="72" y="345" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">10</text>
+<text x="82" y="345" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">    steps:</tspan></text>
+<text x="72" y="368" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">11</text>
+<text x="82" y="368" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">      - name: </tspan><tspan fill="#F1F5F9">Get the code</tspan></text>
+<rect x="50" y="379.5" width="516" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="379.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="391" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">12</text>
+<text x="82" y="391" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">        uses: </tspan><tspan fill="#F1F5F9">actions/checkout@v6</tspan></text>
+<text x="72" y="414" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">13</text>
+<text x="82" y="414" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">      - name: </tspan><tspan fill="#F1F5F9">Set up Node.js</tspan></text>
+<rect x="50" y="425.5" width="516" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="425.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="437" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">14</text>
+<text x="82" y="437" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">        uses: </tspan><tspan fill="#F1F5F9">actions/setup-node@v7</tspan></text>
+<text x="72" y="460" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">15</text>
+<text x="82" y="460" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">        with:</tspan></text>
+<text x="72" y="483" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">16</text>
+<text x="82" y="483" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">          node-version: </tspan><tspan fill="#FB923C">22</tspan></text>
+<text x="72" y="506" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">17</text>
+<text x="82" y="506" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">      - name: </tspan><tspan fill="#F1F5F9">Run the tests</tspan></text>
+<rect x="50" y="517.5" width="516" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="517.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="529" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">18</text>
+<text x="82" y="529" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">        run: </tspan><tspan fill="#4ADE80">node --test</tspan></text>
+<rect x="604" y="86" width="548" height="480" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="618" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">what GitHub creates on every push to main</text>
+<rect x="636.0" y="138.0" width="220.0" height="34.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="746.0" y="155.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8" dominant-baseline="central">Event: push → main</text>
+<line x1="856" y1="155" x2="920" y2="155" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+<rect x="920.0" y="138.0" width="196.0" height="34.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="1018.0" y="155.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731" dominant-baseline="central">Job: test starts</text>
+<rect x="636" y="200" width="480" height="290" rx="10" fill="#141619" stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="650" y="220" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2DD4BF" dominant-baseline="central">Fresh Runner · ubuntu-latest (clean Linux VM)</text>
+<rect x="686" y="314" width="28" height="20" rx="4" fill="#334155" stroke="#94A3B8" stroke-width="1.5"/>
+<circle cx="695" cy="324" r="2.5" fill="#38BDF8"/><circle cx="705" cy="324" r="2.5" fill="#38BDF8"/>
+<line x1="700" y1="314" x2="700" y2="305" stroke="#94A3B8" stroke-width="1.5"/><circle cx="700" cy="303" r="2.5" fill="#FB7185"/>
+<rect x="688" y="337" width="24" height="22" rx="4" fill="#475569" stroke="#94A3B8" stroke-width="1.4"/>
+<line x1="694" y1="359" x2="694" y2="371" stroke="#94A3B8" stroke-width="3"/><line x1="706" y1="359" x2="706" y2="371" stroke="#94A3B8" stroke-width="3"/>
+<text x="700" y="386" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#FB7185" dominant-baseline="central">runner</text>
+<rect x="780" y="246" width="316" height="58" rx="10" fill="#181C22" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="796" y="266" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA" dominant-baseline="central">1. uses: actions/checkout@v6</text>
+<text x="796" y="288" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8" dominant-baseline="central">clones repo onto empty disk</text>
+<rect x="780" y="320" width="316" height="58" rx="10" fill="#181C22" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="796" y="340" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA" dominant-baseline="central">2. uses: actions/setup-node@v7</text>
+<text x="796" y="362" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8" dominant-baseline="central">installs Node v22 runtime</text>
+<rect x="780" y="394" width="316" height="58" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="796" y="414" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">3. run: node --test</text>
+<text x="796" y="436" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8" dominant-baseline="central">runs all *.test.js checks</text>
+<rect x="636.0" y="512.0" width="480.0" height="34.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="876.0" y="529.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5B731" dominant-baseline="central">VM thrown away after run → zero leftover state between runs</text>
+</svg>

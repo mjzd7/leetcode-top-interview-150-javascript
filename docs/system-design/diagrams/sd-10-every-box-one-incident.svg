@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Every box in the final architecture maps to one real incident: 12s Tokyo, 10k/s bot, server crash, 5000/s count, 3AM disk, hot shard, 30s service, 4x tunnel retry, 200k bells">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Every box <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">one incident each</tspan></text>
+<rect x="48" y="92" width="354" height="162" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<rect x="64.0" y="108.0" width="28.0" height="28.0" rx="14" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="78.0" y="122.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8" dominant-baseline="central">1</text>
+<text x="102" y="127" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">CDN + Object Storage</text>
+<rect x="64.0" y="150.0" width="322.0" height="32.0" rx="7" fill="#1F181C" stroke="#323844" stroke-width="1.5"/>
+<text x="225.0" y="166.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" dominant-baseline="central">Incident: Tokyo 12 s load + 5 MB blobs</text>
+<text x="64" y="210" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8">Fix: serve static files from nearby edge &amp; S3</text>
+<text x="64" y="236" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#64748B">Start simple — add each box only when needed.</text>
+<rect x="422" y="92" width="354" height="162" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<rect x="438.0" y="108.0" width="28.0" height="28.0" rx="14" fill="#141619" stroke="#FB7185" stroke-width="1.5"/>
+<text x="452.0" y="122.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">2</text>
+<text x="476" y="127" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Rate Limiter (Token Bucket)</text>
+<rect x="438.0" y="150.0" width="322.0" height="32.0" rx="7" fill="#1F181C" stroke="#323844" stroke-width="1.5"/>
+<text x="599.0" y="166.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB7185" dominant-baseline="central">Incident: pizza bot · 10,000 req / s</text>
+<text x="438" y="210" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8">Fix: 10 burst, +1/s refill, 429 excess</text>
+<text x="438" y="236" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#64748B">Start simple — add each box only when needed.</text>
+<rect x="796" y="92" width="354" height="162" rx="10" fill="#181C22" stroke="#A78BFA" stroke-width="1.5"/>
+<rect x="812.0" y="108.0" width="28.0" height="28.0" rx="14" fill="#141619" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="826.0" y="122.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#A78BFA" dominant-baseline="central">3</text>
+<text x="850" y="127" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Load Balancer + Stateless</text>
+<rect x="812.0" y="150.0" width="322.0" height="32.0" rx="7" fill="#1F181C" stroke="#323844" stroke-width="1.5"/>
+<text x="973.0" y="166.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA" dominant-baseline="central">Incident: noon rush + server 2 dies</text>
+<text x="812" y="210" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8">Fix: round robin, health checks, shared sessions</text>
+<text x="812" y="236" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#64748B">Start simple — add each box only when needed.</text>
+<rect x="48" y="274" width="354" height="162" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<rect x="64.0" y="290.0" width="28.0" height="28.0" rx="14" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="78.0" y="304.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731" dominant-baseline="central">4</text>
+<text x="102" y="309" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">B-Tree Index + Redis Cache</text>
+<rect x="64.0" y="332.0" width="322.0" height="32.0" rx="7" fill="#1F181C" stroke="#323844" stroke-width="1.5"/>
+<text x="225.0" y="348.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5B731" dominant-baseline="central">Incident: 2 s scan + 247 × 5,000 / s</text>
+<text x="64" y="392" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8">Fix: 3-step lookup (4 ms) + cache-aside (1 ms)</text>
+<text x="64" y="418" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#64748B">Start simple — add each box only when needed.</text>
+<rect x="422" y="274" width="354" height="162" rx="10" fill="#181C22" stroke="#2DD4BF" stroke-width="1.5"/>
+<rect x="438.0" y="290.0" width="28.0" height="28.0" rx="14" fill="#141619" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="452.0" y="304.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2DD4BF" dominant-baseline="central">5</text>
+<text x="476" y="309" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Read Replicas + Failover</text>
+<rect x="438.0" y="332.0" width="322.0" height="32.0" rx="7" fill="#1F181C" stroke="#323844" stroke-width="1.5"/>
+<text x="599.0" y="348.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2DD4BF" dominant-baseline="central">Incident: 3:00 AM primary disk crash</text>
+<text x="438" y="392" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8">Fix: replicate reads + auto-promote + read-your-writes</text>
+<text x="438" y="418" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#64748B">Start simple — add each box only when needed.</text>
+<rect x="796" y="274" width="354" height="162" rx="10" fill="#181C22" stroke="#60A5FA" stroke-width="1.5"/>
+<rect x="812.0" y="290.0" width="28.0" height="28.0" rx="14" fill="#141619" stroke="#60A5FA" stroke-width="1.5"/>
+<text x="826.0" y="304.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#60A5FA" dominant-baseline="central">6</text>
+<text x="850" y="309" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Sharding + Consistent Hash</text>
+<rect x="812.0" y="332.0" width="322.0" height="32.0" rx="7" fill="#1F181C" stroke="#323844" stroke-width="1.5"/>
+<text x="973.0" y="348.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#60A5FA" dominant-baseline="central">Incident: write bottleneck + hot shard</text>
+<text x="812" y="392" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8">Fix: split by group % / ring + split hot key</text>
+<text x="812" y="418" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#64748B">Start simple — add each box only when needed.</text>
+<rect x="48" y="456" width="354" height="162" rx="10" fill="#181C22" stroke="#FB923C" stroke-width="1.5"/>
+<rect x="64.0" y="472.0" width="28.0" height="28.0" rx="14" fill="#141619" stroke="#FB923C" stroke-width="1.5"/>
+<text x="78.0" y="486.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB923C" dominant-baseline="central">7</text>
+<text x="102" y="491" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Message Queue + Workers</text>
+<rect x="64.0" y="514.0" width="322.0" height="32.0" rx="7" fill="#1F181C" stroke="#323844" stroke-width="1.5"/>
+<text x="225.0" y="530.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB923C" dominant-baseline="central">Incident: 200,000 bells in one request</text>
+<text x="64" y="574" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8">Fix: enqueue 1 job (0.2 s), fan-out async + DLQ</text>
+<text x="64" y="600" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#64748B">Start simple — add each box only when needed.</text>
+<rect x="422" y="456" width="354" height="162" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<rect x="438.0" y="472.0" width="28.0" height="28.0" rx="14" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="452.0" y="486.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80" dominant-baseline="central">8</text>
+<text x="476" y="491" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Upsert + Idempotency Key</text>
+<rect x="438.0" y="514.0" width="322.0" height="32.0" rx="7" fill="#1F181C" stroke="#323844" stroke-width="1.5"/>
+<text x="599.0" y="530.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">Incident: Ben in tunnel × 4 votes</text>
+<text x="438" y="574" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8">Fix: UNIQUE constraint + k7f2 key + deterministic ID</text>
+<text x="438" y="600" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#64748B">Start simple — add each box only when needed.</text>
+<rect x="796" y="456" width="354" height="162" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<rect x="812.0" y="472.0" width="28.0" height="28.0" rx="14" fill="#141619" stroke="#FB7185" stroke-width="1.5"/>
+<text x="826.0" y="486.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">9</text>
+<text x="850" y="491" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Timeout + Jitter + Breaker</text>
+<rect x="812.0" y="514.0" width="322.0" height="32.0" rx="7" fill="#1F181C" stroke="#323844" stroke-width="1.5"/>
+<text x="973.0" y="530.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB7185" dominant-baseline="central">Incident: 30 s slow restaurant service</text>
+<text x="812" y="574" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8">Fix: 1s timeout, exp backoff+jitter, 30s breaker, p99</text>
+<text x="812" y="600" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#64748B">Start simple — add each box only when needed.</text>
+</svg>

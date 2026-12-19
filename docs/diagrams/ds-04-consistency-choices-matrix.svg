@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Two replication design choices (when to acknowledge writes and where to route reads) determine the consistency model">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Copies in sync <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">two choices pick your consistency model</tspan></text>
+<rect x="48" y="86" width="1104" height="210" rx="10" fill="#181C22" stroke="#323844" stroke-width="1.5"/>
+<text x="62" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">choice 1 · when does the leader say &quot;done&quot;? (determines what a crash can lose)</text>
+<rect x="72" y="130" width="336" height="144" rx="10" fill="#141619" stroke="#FB7185" stroke-width="1.5"/>
+<text x="240" y="162" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#FB7185" dominant-baseline="central">① right away (async)</text>
+<text x="240" y="198" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">leader saves &amp; replies immediately</text>
+<text x="240" y="238" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8" dominant-baseline="central">fast, but crash loses confirmed writes</text>
+<rect x="428" y="130" width="336" height="144" rx="10" fill="#141619" stroke="#FB923C" stroke-width="1.5"/>
+<text x="596" y="162" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#FB923C" dominant-baseline="central">② after every copy (sync)</text>
+<text x="596" y="198" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">leader waits for all 3 replicas</text>
+<text x="596" y="238" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8" dominant-baseline="central">zero loss, but 1 slow/dead replica stalls all writes</text>
+<rect x="784" y="130" width="336" height="144" rx="10" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="952" y="162" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">③ after a majority (quorum)</text>
+<text x="952" y="198" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">leader waits for 2 of 3 replicas</text>
+<text x="952" y="238" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8" dominant-baseline="central">survives 1 crash or slow disk without stalling!</text>
+<rect x="48" y="318" width="540" height="260" rx="10" fill="#181C22" stroke="#323844" stroke-width="1.5"/>
+<text x="62" y="338" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">choice 2 · which copy answers a read?</text>
+<rect x="72" y="366" width="234" height="186" rx="10" fill="#141619" stroke="#FB923C" stroke-width="1.5"/>
+<text x="189" y="400" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#FB923C" dominant-baseline="central">any copy (follower)</text>
+<text x="189" y="446" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8"><tspan x="189" dy="0">spreads read load,</tspan><tspan x="189" dy="15.36">but may read stale $112</tspan></text>
+<rect x="114.0" y="504.0" width="150.0" height="28.0" rx="7" fill="#1F242D" stroke="#323844" stroke-width="1.5"/>
+<text x="189.0" y="518.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">fine for chat</text>
+<rect x="330" y="366" width="234" height="186" rx="10" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="447" y="400" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">the leader only</text>
+<text x="447" y="446" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9"><tspan x="447" dy="0">leader holds every change;</tspan><tspan x="447" dy="15.36">always sees latest $100</tspan></text>
+<rect x="362.0" y="504.0" width="170.0" height="28.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="447.0" y="518.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">required for money</text>
+<rect x="612" y="318" width="540" height="260" rx="10" fill="#181C22" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="626" y="338" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2DD4BF" dominant-baseline="central">consistency ladder (promise about what reads see)</text>
+<rect x="638.6" y="378.0" width="486.7" height="48.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="882.0" y="402.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80" dominant-baseline="central">TOP · Strong Consistency (Linearizability): acts like 1 machine</text>
+<line x1="882" y1="434" x2="882" y2="482" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#arr-muted)"/>
+<rect x="638.6" y="490.0" width="486.7" height="48.0" rx="7" fill="#252014" stroke="#F5B731" stroke-width="1.5"/>
+<text x="882.0" y="514.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731" dominant-baseline="central">BOTTOM · Eventual Consistency: copies catch up once writes stop</text>
+</svg>

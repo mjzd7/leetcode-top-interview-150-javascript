@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="The Daily Five Git workflow loop (status, add, commit, pull, push) and fixing the divergent branches error cleanly">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">The daily five &amp; divergent branches <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">what you actually type 95% of every workday</tspan></text>
+<rect x="48" y="86" width="580" height="480" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="62" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">the daily five · 95% of your Git commands</text>
+<rect x="78.0" y="146.0" width="210.0" height="46.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="183.0" y="169.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8" dominant-baseline="central">1. git status</text>
+<text x="310" y="169" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">check what changed (red vs green)</text>
+<line x1="183" y1="192" x2="183" y2="224" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<rect x="78.0" y="224.0" width="210.0" height="46.0" rx="7" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="183.0" y="247.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80" dominant-baseline="central">2. git add</text>
+<text x="310" y="247" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">pick ready files onto the tray</text>
+<line x1="183" y1="270" x2="183" y2="302" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<rect x="78.0" y="302.0" width="210.0" height="46.0" rx="7" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="183.0" y="325.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731" dominant-baseline="central">3. git commit -m &quot;...&quot;</text>
+<text x="310" y="325" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">save durable snapshot locally</text>
+<line x1="183" y1="348" x2="183" y2="380" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<rect x="78.0" y="380.0" width="210.0" height="46.0" rx="7" fill="#141619" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="183.0" y="403.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#A78BFA" dominant-baseline="central">4. git pull</text>
+<text x="310" y="403" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">download teammates&#x27; commits first</text>
+<line x1="183" y1="426" x2="183" y2="458" stroke="#A78BFA" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<rect x="78.0" y="458.0" width="210.0" height="46.0" rx="7" fill="#141619" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="183.0" y="481.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2DD4BF" dominant-baseline="central">5. git push</text>
+<text x="310" y="481" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">share your commits on GitHub</text>
+<rect x="658" y="86" width="494" height="480" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="672" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">when both committed on main · &#x27;divergent branches&#x27;</text>
+<rect x="684" y="144" width="442" height="166" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M684,154 a10,10 0 0 1 10,-10 h422 a10,10 0 0 1 10,10 v24 h-442 z" fill="#22262E"/>
+<circle cx="700" cy="161" r="4.5" fill="#475569"/>
+<circle cx="714" cy="161" r="4.5" fill="#475569"/>
+<circle cx="728" cy="161" r="4.5" fill="#475569"/>
+<rect x="760.9" y="149" width="288.2" height="29" rx="5" fill="#181B20"/>
+<line x1="764.9" y1="150" x2="1045.1" y2="150" stroke="#F5B731" stroke-width="2"/>
+<text x="905.0" y="164" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">$ git pull → error &amp; 1-time fix</text>
+<text x="708" y="196" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="718" y="196" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">fatal: Need to specify how to reconcile</tspan></text>
+<text x="708" y="219" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="718" y="219" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">       divergent branches.</tspan></text>
+<text x="708" y="242" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="718" y="242" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<rect x="686" y="253.5" width="438" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="686" y="253.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="708" y="265" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="718" y="265" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">$ git config --global pull.rebase false</tspan></text>
+<text x="708" y="288" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="718" y="288" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#64748B"># Tells Git once: merge divergent branches!</tspan></text>
+<text x="905" y="356" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F1F5F9">After setting pull.rebase false once:</text>
+<rect x="684.0" y="396.0" width="442.0" height="42.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="905.0" y="417.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">git pull creates automatic merge commit (&#x27;Merge branch main&#x27;)</text>
+<text x="905" y="480" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#38BDF8">Or better team habit: work on branches + Pull Requests!</text>
+</svg>

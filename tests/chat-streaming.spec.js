@@ -555,3 +555,84 @@ test('an assistant answer can be copied from the message itself', async ({ page 
   await expect(copyBtn).toHaveCount(1);
   await expect(copyBtn).toHaveAttribute('aria-label', /copy/i);
 });
+
+test('composer wraps without horizontal overflow and supports multi-line editing ergonomics', async ({ page }) => {
+  await page.route('**/api/chat', (route) => route.fulfill({
+    status: 200,
+    contentType: 'text/event-stream',
+    body: delta('Got it.') + 'data: [DONE]\n\n',
+  }));
+  await page.goto(`/#${PROBLEM}`);
+  await page.waitForSelector(`${log} .ltc-empty`, { state: 'attached' });
+  await openChat(page);
+
+  // 1. Resting state: placeholder fits cleanly with no horizontal scroll and non-zero height.
+  const resting = await page.evaluate(() => {
+    const box = document.getElementById('ltcInput');
+    const comp = document.querySelector('.ltc-composer');
+    const cs = getComputedStyle(box);
+    return {
+      sw: box.scrollWidth,
+      cw: box.clientWidth,
+      ch: box.clientHeight,
+      ox: cs.overflowX,
+      multiline: comp.getAttribute('data-multiline'),
+    };
+  });
+  expect(resting.ch).toBeGreaterThanOrEqual(34);
+  expect(resting.sw).toBeLessThanOrEqual(resting.cw);
+  expect(resting.ox).toBe('hidden');
+  expect(resting.multiline).toBe('false');
+
+  // 2. Long unbroken identifier wraps without introducing horizontal scroll.
+  await page.locator(input).fill('veryLongUnbrokenIdentifier_' + 'x'.repeat(120));
+  const wrapped = await page.evaluate(() => {
+    const box = document.getElementById('ltcInput');
+    const comp = document.querySelector('.ltc-composer');
+    return {
+      sw: box.scrollWidth,
+      cw: box.clientWidth,
+      multiline: comp.getAttribute('data-multiline'),
+      meta: document.getElementById('ltcInputMeta')?.textContent || '',
+    };
+  });
+  expect(wrapped.sw).toBeLessThanOrEqual(wrapped.cw);
+  expect(wrapped.multiline).toBe('true');
+  expect(wrapped.meta).toContain('chars');
+
+  // 3. Expand toggle grows editor height ceiling and collapses back.
+  const beforeExpand = (await page.locator(input).boundingBox()).height;
+  await page.locator('#ltcExpand').click();
+  await expect(page.locator('#ltcExpand')).toHaveAttribute('aria-expanded', 'true');
+  const expandedH = (await page.locator(input).boundingBox()).height;
+  expect(expandedH).toBeGreaterThanOrEqual(beforeExpand);
+  await page.locator('#ltcExpand').click();
+  await expect(page.locator('#ltcExpand')).toHaveAttribute('aria-expanded', 'false');
+
+  // 4. Tab/Shift+Tab indents/outdents inside a fenced code block.
+  await page.locator(input).fill('```js\nconst a = 1;\n```');
+  await page.evaluate(() => {
+    const box = document.getElementById('ltcInput');
+    box.focus();
+    box.setSelectionRange(6, 6);
+  });
+  await page.keyboard.press('Tab');
+  await expect(page.locator(input)).toHaveValue('```js\n  const a = 1;\n```');
+  await page.keyboard.press('Shift+Tab');
+  await expect(page.locator(input)).toHaveValue('```js\nconst a = 1;\n```');
+
+  // 5. Shift+Enter continues bullet lists.
+  await page.locator(input).fill('- item one');
+  await page.locator(input).focus();
+  await page.keyboard.press('Shift+Enter');
+  await page.keyboard.type('item two');
+  await expect(page.locator(input)).toHaveValue('- item one\n- item two');
+
+  // 6. Sending resets expanded/multiline state back to compact resting pill.
+  await page.locator('#ltcExpand').click();
+  await page.locator(sendBtn).click();
+  await expect(assistantBody(page)).toContainText('Got it.', { timeout: 15_000 });
+  await expect(page.locator('.ltc-composer')).toHaveAttribute('data-multiline', 'false');
+  await expect(page.locator('.ltc-composer')).toHaveAttribute('data-expanded', 'false');
+  await expect(page.locator('#ltcExpand')).toBeHidden();
+});

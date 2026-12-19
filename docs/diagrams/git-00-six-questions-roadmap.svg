@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Git in six questions roadmap: Git &amp; GitHub, Commits &amp; Staging, Push/Pull/Clone, Branches &amp; HEAD, Merge Conflicts, and Pull Requests">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Git in six questions <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">one mental model replacing a wall of intimidating commands</tspan></text>
+<rect x="48" y="92" width="352" height="212" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="62" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">① What are Git and GitHub?</text>
+<rect x="68.0" y="146.0" width="312.0" height="30.0" rx="7" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="224.0" y="161.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central">Git · GitHub</text>
+<text x="68" y="216" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9"><tspan x="68" dy="0">Git saves snapshots locally;</tspan><tspan x="68" dy="16.64">GitHub hosts shared team copies.</tspan></text>
+<rect x="424" y="92" width="352" height="212" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="438" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">② How do we save a version?</text>
+<rect x="444.0" y="146.0" width="312.0" height="30.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="600.0" y="161.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" dominant-baseline="central">init · status · add · commit · log</text>
+<text x="444" y="216" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9"><tspan x="444" dy="0">Pick finished changes onto tray;</tspan><tspan x="444" dy="16.64">save snapshot into .git/ folder.</tspan></text>
+<rect x="800" y="92" width="352" height="212" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="814" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">③ How do we share on GitHub?</text>
+<rect x="820.0" y="146.0" width="312.0" height="30.0" rx="7" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="976.0" y="161.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">remote · push · clone · pull</text>
+<text x="820" y="216" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9"><tspan x="820" dy="0">Commit stays on laptop; push uploads</tspan><tspan x="820" dy="16.64">and pull syncs teammates&#x27; commits.</tspan></text>
+<rect x="48" y="336" width="352" height="212" rx="10" fill="#181C22" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="62" y="356" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#A78BFA" dominant-baseline="central">④ Build new without breaking?</text>
+<rect x="68.0" y="390.0" width="312.0" height="30.0" rx="7" fill="#141619" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="224.0" y="405.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#A78BFA" dominant-baseline="central">branch · switch · HEAD · merge</text>
+<text x="68" y="460" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9"><tspan x="68" dy="0">Isolate half-built work on a branch;</tspan><tspan x="68" dy="16.64">merge when done (HEAD tracks you).</tspan></text>
+<rect x="424" y="336" width="352" height="212" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="438" y="356" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">⑤ Two edit the same line?</text>
+<rect x="444.0" y="390.0" width="312.0" height="30.0" rx="7" fill="#141619" stroke="#FB7185" stroke-width="1.5"/>
+<text x="600.0" y="405.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185" dominant-baseline="central">merge conflict · &lt;&lt;&lt;&lt; ==== &gt;&gt;&gt;&gt;</text>
+<text x="444" y="460" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9"><tspan x="444" dy="0">Git pauses rather than guessing;</tspan><tspan x="444" dy="16.64">keep what works, add, commit.</tspan></text>
+<rect x="800" y="336" width="352" height="212" rx="10" fill="#181C22" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="814" y="356" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2DD4BF" dominant-baseline="central">⑥ Team review before main?</text>
+<rect x="820.0" y="390.0" width="312.0" height="30.0" rx="7" fill="#141619" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="976.0" y="405.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF" dominant-baseline="central">push branch · PR · LGTM · pull</text>
+<text x="820" y="460" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9"><tspan x="820" dy="0">Second pair of eyes checks diff;</tspan><tspan x="820" dy="16.64">GitHub records --no-ff join commit.</tspan></text>
+<line x1="400" y1="198" x2="424" y2="198" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<line x1="776" y1="198" x2="800" y2="198" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+<path d="M 976,304 L 976,320 L 224,320 L 224,336" fill="none" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<line x1="400" y1="442" x2="424" y2="442" stroke="#A78BFA" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+<line x1="776" y1="442" x2="800" y2="442" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+</svg>

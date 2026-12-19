@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Sam builds Lunch Roulette for 10 coworkers on one server and one database">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Lunch Roulette <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">twenty minutes to pick lunch</tspan></text>
+<rect x="100" y="92" width="160" height="74" rx="10" fill="#191C22" stroke="#323844" stroke-width="1.5"/>
+<text x="114" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">12:00 · Office</text>
+<text x="180" y="146" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F5B731">20 min debate</text>
+<circle cx="325" cy="128" r="28" fill="#191C22" stroke="#94A3B8" stroke-width="2"/>
+<line x1="325" y1="128" x2="325" y2="108" stroke="#F1F5F9" stroke-width="2"/><line x1="325" y1="128" x2="340" y2="128" stroke="#F1F5F9" stroke-width="2"/>
+<rect x="70" y="340" width="440" height="22" rx="6" fill="#232832" stroke="#323844" stroke-width="1.5"/>
+<circle cx="180" cy="272" r="11" fill="#FDE68A" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="170" y="284" width="20" height="22" rx="6" fill="#60A5FA"/>
+<line x1="175" y1="306" x2="175" y2="322" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<line x1="185" y1="306" x2="185" y2="322" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<text x="180" y="338" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Sam</text>
+<circle cx="350" cy="272" r="11" fill="#FDE68A" stroke="#1E293B" stroke-width="1.4"/>
+<path d="M339,269 a11,9 0 0 1 22,0 z" fill="#FB923C"/>
+<rect x="340" y="284" width="20" height="22" rx="6" fill="#4ADE80"/>
+<line x1="345" y1="306" x2="345" y2="322" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<line x1="355" y1="306" x2="355" y2="322" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<text x="372" y="270" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="20" font-weight="700" fill="#FB7185" dominant-baseline="central">?</text>
+<text x="350" y="338" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Ben</text>
+<g transform="translate(560.17,130.00) scale(1.0472)"><rect x="0" y="0" width="120" height="212" rx="18" fill="#111317" stroke="#F1F5F9" stroke-width="2.2"/><rect x="7" y="12" width="106" height="188" rx="12" fill="#191C22" stroke="#2D333F" stroke-width="1"/><rect x="44" y="17" width="32" height="3.5" rx="2" fill="#3F4756"/><circle cx="20" cy="36" r="6.5" fill="none" stroke="#FB923C" stroke-width="1.5"/><path d="M20,29.5 L20,42.5 M14.5,33 L25.5,39 M25.5,33 L14.5,39" stroke="#FB923C" stroke-width="1"/><text x="30" y="36" dominant-baseline="central" font-family="'Georgia', 'Times New Roman', serif" font-size="8.6" font-weight="600" fill="#F1F5F9">Lunch Roulette</text><rect x="13" y="50" width="94" height="38" rx="6" fill="#21252E" stroke="#303642" stroke-width="1"/><polygon points="21,61 36,61 28,78" fill="#F5B731" stroke="#FB923C" stroke-width="1.2"/><circle cx="27" cy="67" r="1.8" fill="#FB7185"/><circle cx="30" cy="71" r="1.6" fill="#FB7185"/><text x="51" y="69" dominant-baseline="central" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F1F5F9">4</text><rect x="66" y="59" width="36" height="20" rx="4" fill="#3B2313" stroke="#FB923C" stroke-width="1"/><text x="84" y="69" dominant-baseline="central" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="600" fill="#F1F5F9">Vote</text><rect x="13" y="94" width="94" height="38" rx="6" fill="#21252E" stroke="#303642" stroke-width="1"/><rect x="20" y="108" width="16" height="10" rx="4" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1"/><rect x="21" y="106" width="14" height="5" rx="2.5" fill="#FB923C"/><text x="51" y="113" dominant-baseline="central" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F1F5F9">2</text><rect x="66" y="103" width="36" height="20" rx="4" fill="#3B2313" stroke="#FB923C" stroke-width="1"/><text x="84" y="113" dominant-baseline="central" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="600" fill="#F1F5F9">Vote</text><rect x="13" y="138" width="94" height="38" rx="6" fill="#21252E" stroke="#303642" stroke-width="1"/><path d="M19,162 A9,9 0 0 1 37,162 Z" fill="#F5B731" stroke="#FB923C" stroke-width="1.2"/><path d="M22,161 Q28,155 34,161" fill="none" stroke="#4ADE80" stroke-width="2"/><text x="51" y="157" dominant-baseline="central" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F1F5F9">1</text><rect x="66" y="147" width="36" height="20" rx="4" fill="#3B2313" stroke="#FB923C" stroke-width="1"/><text x="84" y="157" dominant-baseline="central" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="600" fill="#F1F5F9">Vote</text></g>
+<text x="623.0" y="369.0" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">10 coworkers</text>
+<rect x="548.9" y="386.0" width="148.2" height="28.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="623.0" y="400.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F5B731" dominant-baseline="central">Winner: Pizza Palace</text>
+<rect x="810" y="160" width="76" height="90" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="877" cy="169" r="2.5" fill="#4ADE80"/>
+<rect x="816" y="176.0" width="64" height="18.666666666666668" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="824" cy="185.33333333333334" r="1.6" fill="#4ADE80"/>
+<circle cx="831" cy="185.33333333333334" r="1.6" fill="#475569"/>
+<circle cx="838" cy="185.33333333333334" r="1.6" fill="#4ADE80"/>
+<circle cx="845" cy="185.33333333333334" r="1.6" fill="#475569"/>
+<line x1="867" y1="180.0" x2="867" y2="190.66666666666666" stroke="#475569" stroke-width="1.2"/>
+<line x1="871" y1="180.0" x2="871" y2="190.66666666666666" stroke="#475569" stroke-width="1.2"/>
+<line x1="875" y1="180.0" x2="875" y2="190.66666666666666" stroke="#475569" stroke-width="1.2"/>
+<rect x="816" y="198.66666666666666" width="64" height="18.666666666666668" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="824" cy="208.0" r="1.6" fill="#475569"/>
+<circle cx="831" cy="208.0" r="1.6" fill="#4ADE80"/>
+<circle cx="838" cy="208.0" r="1.6" fill="#475569"/>
+<circle cx="845" cy="208.0" r="1.6" fill="#4ADE80"/>
+<line x1="867" y1="202.66666666666666" x2="867" y2="213.33333333333331" stroke="#475569" stroke-width="1.2"/>
+<line x1="871" y1="202.66666666666666" x2="871" y2="213.33333333333331" stroke="#475569" stroke-width="1.2"/>
+<line x1="875" y1="202.66666666666666" x2="875" y2="213.33333333333331" stroke="#475569" stroke-width="1.2"/>
+<rect x="816" y="221.33333333333334" width="64" height="18.666666666666668" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="824" cy="230.66666666666669" r="1.6" fill="#4ADE80"/>
+<circle cx="831" cy="230.66666666666669" r="1.6" fill="#475569"/>
+<circle cx="838" cy="230.66666666666669" r="1.6" fill="#4ADE80"/>
+<circle cx="845" cy="230.66666666666669" r="1.6" fill="#475569"/>
+<line x1="867" y1="225.33333333333334" x2="867" y2="236.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="871" y1="225.33333333333334" x2="871" y2="236.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="875" y1="225.33333333333334" x2="875" y2="236.0" stroke="#475569" stroke-width="1.2"/>
+<text x="848.0" y="266" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">one server</text>
+<path d="M990,169 v68 a41.0,11 0 0 0 82,0 v-68" fill="#181C23" stroke="#F1F5F9" stroke-width="1.8"/>
+<ellipse cx="1031.0" cy="169" rx="41.0" ry="11" fill="#222731" stroke="#F1F5F9" stroke-width="1.8"/>
+<path d="M990,195.8 a41.0,8.25 0 0 0 82,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M990,221.0 a41.0,8.25 0 0 0 82,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="1006" y1="184" x2="1032" y2="184" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1006" y1="204" x2="1042" y2="204" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1006" y1="224" x2="1028" y2="224" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1031.0" y="264" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">one database</text>
+<line x1="686" y1="205" x2="810" y2="205" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<circle cx="727.3" cy="205.0" r="3.2" fill="#F5B731"/>
+<circle cx="768.7" cy="205.0" r="3.2" fill="#F5B731"/>
+<line x1="886" y1="205" x2="990" y2="205" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+<circle cx="920.7" cy="205.0" r="3.2" fill="#2DD4BF"/>
+<circle cx="955.3" cy="205.0" r="3.2" fill="#2DD4BF"/>
+<circle cx="963" cy="407" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M955,420 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="944" cy="464" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M936,477 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="963" cy="404" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M955,417 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="916" cy="462" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M908,475 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="952" cy="438" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M944,451 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="910" cy="407" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M902,420 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="956" cy="465" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M948,478 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="931" cy="412" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M923,425 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="921" cy="449" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M913,462 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="895" cy="456" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M887,469 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<text x="930" y="509" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">10 users · works perfectly</text>
+</svg>

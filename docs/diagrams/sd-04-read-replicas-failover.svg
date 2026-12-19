@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Read replicas: primary handles writes and replicates to read replicas for read capacity, redundancy, and automatic failover">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Read replicas <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">copies of one database &amp; failover</tspan></text>
+<rect x="48" y="86" width="365" height="290" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h345 a10,10 0 0 1 10,10 v24 h-365 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="135.60000000000002" y="91" width="189.79999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="139.60000000000002" y1="92" x2="321.4" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="230.5" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">server · pseudocode</text>
+<text x="72" y="138.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4"><tspan fill="#94A3B8">on </tspan><tspan fill="#F5B731">POST /votes (ticket):</tspan></text>
+<text x="72" y="158.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="158.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4"><tspan fill="#F1F5F9">  user = </tspan><tspan fill="#38BDF8">sessions[ticket]</tspan></text>
+<rect x="50" y="168.0" width="361" height="20.0" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="168.0" width="3.5" height="20.0" fill="#F5B731"/>
+<text x="72" y="178.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="178.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4"><tspan fill="#F1F5F9">  save </tspan><tspan fill="#94A3B8">the vote in </tspan><tspan fill="#F5B731">primary</tspan></text>
+<text x="72" y="198.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="198.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4"><tspan fill="#FB7185">  delete </tspan><tspan fill="#F5B731">the cached count</tspan></text>
+<text x="72" y="218.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="218.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4"><tspan fill="#A78BFA">  reply </tspan><tspan fill="#4ADE80">200 OK</tspan></text>
+<text x="72" y="238.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="238.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4" fill="#F1F5F9"></text>
+<text x="72" y="258.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="258.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4"><tspan fill="#94A3B8">on </tspan><tspan fill="#38BDF8">GET /results:</tspan></text>
+<text x="72" y="278.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">8</text>
+<text x="82" y="278.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4"><tspan fill="#F1F5F9">  count = </tspan><tspan fill="#F5B731">cache.get(group)</tspan></text>
+<text x="72" y="298.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">9</text>
+<text x="82" y="298.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4"><tspan fill="#A78BFA">  if </tspan><tspan fill="#F1F5F9">count is missing:</tspan></text>
+<rect x="50" y="308.0" width="361" height="20.0" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="308.0" width="3.5" height="20.0" fill="#F5B731"/>
+<text x="72" y="318.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">10</text>
+<text x="82" y="318.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4"><tspan fill="#F1F5F9">    count = </tspan><tspan fill="#2DD4BF">replica.count(group)</tspan></text>
+<text x="72" y="338.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">11</text>
+<text x="82" y="338.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4"><tspan fill="#4ADE80">    cache.set(group, count, 5 s)</tspan></text>
+<text x="72" y="358.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.599999999999998" font-weight="500" fill="#64748B" dominant-baseline="central">12</text>
+<text x="82" y="358.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.4"><tspan fill="#A78BFA">  reply </tspan><tspan fill="#F1F5F9">count</tspan></text>
+<text x="700" y="96" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#F5B731" dominant-baseline="central">primary (writes)</text>
+<path d="M688.0,125 L686.0,114 L695.0,120 L700.0,112 L705.0,120 L714.0,114 L712.0,125 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M656,141 v72 a44.0,11 0 0 0 88,0 v-72" fill="#181C23" stroke="#F5B731" stroke-width="1.8"/>
+<ellipse cx="700.0" cy="141" rx="44.0" ry="11" fill="#222731" stroke="#F5B731" stroke-width="1.8"/>
+<path d="M656,169.48 a44.0,8.25 0 0 0 88,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M656,195.8 a44.0,8.25 0 0 0 88,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="672" y1="156" x2="698" y2="156" stroke="#F5B731" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="672" y1="176" x2="708" y2="176" stroke="#F5B731" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="672" y1="196" x2="694" y2="196" stroke="#F5B731" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M530,336 v66 a42.0,11 0 0 0 84,0 v-66" fill="#181C23" stroke="#2DD4BF" stroke-width="1.8"/>
+<ellipse cx="572.0" cy="336" rx="42.0" ry="11" fill="#222731" stroke="#2DD4BF" stroke-width="1.8"/>
+<path d="M530,361.96 a42.0,8.25 0 0 0 84,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M530,386.6 a42.0,8.25 0 0 0 84,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="546" y1="351" x2="572" y2="351" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="546" y1="371" x2="582" y2="371" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="546" y1="391" x2="568" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="572.0" y="429" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">read replica 1</text>
+<path d="M790,336 v66 a42.0,11 0 0 0 84,0 v-66" fill="#181C23" stroke="#2DD4BF" stroke-width="1.8"/>
+<ellipse cx="832.0" cy="336" rx="42.0" ry="11" fill="#222731" stroke="#2DD4BF" stroke-width="1.8"/>
+<path d="M790,361.96 a42.0,8.25 0 0 0 84,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M790,386.6 a42.0,8.25 0 0 0 84,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="806" y1="351" x2="832" y2="351" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="806" y1="371" x2="842" y2="371" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="806" y1="391" x2="828" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="832.0" y="429" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">read replica 2</text>
+<line x1="675" y1="224" x2="582" y2="325" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-muted)"/>
+<line x1="725" y1="224" x2="822" y2="325" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-muted)"/>
+<path d="M413,165 Q534.5,145.0 656,175" fill="none" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<path d="M413,305 Q471.5,357.0 530,365" fill="none" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+<rect x="930" y="120" width="222" height="320" rx="10" fill="#191C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="944" y="140" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">failover · 3:00 AM crash</text>
+<path d="M996,176 v54 a37.0,11 0 0 0 74,0 v-54" fill="#181C23" stroke="#FB7185" stroke-width="1.8"/>
+<ellipse cx="1033.0" cy="176" rx="37.0" ry="11" fill="#222731" stroke="#FB7185" stroke-width="1.8"/>
+<path d="M996,196.92 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M996,218.2 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="1012" y1="191" x2="1038" y2="191" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1012" y1="211" x2="1048" y2="211" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1012" y1="231" x2="1034" y2="231" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1014" y1="185" x2="1052" y2="227" stroke="#FB7185" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1052" y1="185" x2="1014" y2="227" stroke="#FB7185" stroke-width="3.5" stroke-linecap="round"/>
+<text x="1033.0" y="257" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">old primary</text>
+<line x1="1033" y1="268" x2="1033" y2="310" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<text x="1096" y="294" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#4ADE80">promote</text>
+<path d="M1021.0,315 L1019.0,304 L1028.0,310 L1033.0,302 L1038.0,310 L1047.0,304 L1045.0,315 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M996,331 v54 a37.0,11 0 0 0 74,0 v-54" fill="#181C23" stroke="#4ADE80" stroke-width="1.8"/>
+<ellipse cx="1033.0" cy="331" rx="37.0" ry="11" fill="#222731" stroke="#4ADE80" stroke-width="1.8"/>
+<path d="M996,351.92 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M996,373.2 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="1012" y1="346" x2="1038" y2="346" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1012" y1="366" x2="1048" y2="366" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1012" y1="386" x2="1034" y2="386" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1033.0" y="412" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">new primary</text>
+<rect x="460.0" y="505.0" width="210.0" height="32.0" rx="7" fill="#192128" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="565.0" y="521.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8" dominant-baseline="central">read capacity ×2+</text>
+<rect x="685.6" y="505.0" width="218.9" height="32.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="795.0" y="521.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80" dominant-baseline="central">redundancy · zero data loss</text>
+</svg>

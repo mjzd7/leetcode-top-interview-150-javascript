@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="First-time Git identity setup, initializing a repository with git init, and interpreting git status red untracked vs green staged state">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Setup, init &amp; status <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">identity configuration + creating .git + reading status colors</tspan></text>
+<rect x="48" y="86" width="550" height="200" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h530 a10,10 0 0 1 10,10 v24 h-550 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="166.60000000000002" y="91" width="312.79999999999995" height="29" rx="5" fill="#181B20"/>
+<line x1="170.60000000000002" y1="92" x2="475.4" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="323.0" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">one-time global setup · git config</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">$ git --version</tspan><tspan fill="#64748B">                      # verify install</tspan></text>
+<rect x="50" y="149.5" width="546" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="149.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">$ git config --global user.name &quot;Sam Lee&quot;</tspan></text>
+<rect x="50" y="172.5" width="546" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="172.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">$ git config --global user.email &quot;sam@example.com&quot;</tspan></text>
+<rect x="50" y="195.5" width="546" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="195.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#38BDF8">$ git config --global init.defaultBranch main</tspan></text>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<text x="72" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="253" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#64748B"># Name + email stamped onto every commit snapshot</tspan></text>
+<rect x="48" y="306" width="550" height="268" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,316 a10,10 0 0 1 10,-10 h530 a10,10 0 0 1 10,10 v24 h-550 z" fill="#22262E"/>
+<circle cx="64" cy="323" r="4.5" fill="#475569"/>
+<circle cx="78" cy="323" r="4.5" fill="#475569"/>
+<circle cx="92" cy="323" r="4.5" fill="#475569"/>
+<rect x="219.9" y="311" width="206.2" height="29" rx="5" fill="#181B20"/>
+<line x1="223.9" y1="312" x2="422.1" y2="312" stroke="#F5B731" stroke-width="2"/>
+<text x="323.0" y="326" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">git init + git status</text>
+<text x="72" y="358.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="358.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">$ mkdir todo-app &amp;&amp; cd todo-app</tspan></text>
+<text x="72" y="379.8" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="379.8" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">$ git init</tspan></text>
+<text x="72" y="401.6" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="401.6" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">Initialized empty Git repository in todo-app/.git/</tspan></text>
+<text x="72" y="423.4" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="423.4" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#38BDF8">$ git status</tspan></text>
+<text x="72" y="445.2" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="445.2" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">On branch main · No commits yet</tspan></text>
+<text x="72" y="467.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="467.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">Untracked files:</tspan></text>
+<rect x="50" y="477.90000000000003" width="546" height="21.8" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="477.90000000000003" width="3.5" height="21.8" fill="#F5B731"/>
+<text x="72" y="488.8" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="488.8" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">  index.html</tspan><tspan fill="#64748B">   ← RED = Git sees it, NOT saved yet</tspan></text>
+<text x="72" y="510.6" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">8</text>
+<text x="82" y="510.6" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">$ git add index.html &amp;&amp; git status</tspan></text>
+<text x="72" y="532.4" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">9</text>
+<text x="82" y="532.4" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">Changes to be committed:</tspan></text>
+<rect x="50" y="543.3000000000001" width="546" height="21.8" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="543.3000000000001" width="3.5" height="21.8" fill="#F5B731"/>
+<text x="72" y="554.2" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">10</text>
+<text x="82" y="554.2" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">  new file: index.html</tspan><tspan fill="#64748B"> ← GREEN = staged on tray!</tspan></text>
+<rect x="626" y="86" width="526" height="224" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="640" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">what &#x27;git init&#x27; created inside todo-app/</text>
+<rect x="656" y="146" width="208" height="128" rx="10" fill="#141619" stroke="#F1F5F9" stroke-width="1.5"/>
+<text x="670" y="166" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">visible files</text>
+<rect x="684.0" y="200.0" width="152.0" height="36.0" rx="7" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="760.0" y="218.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">index.html</text>
+<rect x="900" y="146" width="222" height="128" rx="10" fill="#141619" stroke="#F5B731" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="914" y="166" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">hidden .git/ folder</text>
+<text x="1011" y="212" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8"><tspan x="1011" dy="0">all snapshots,</tspan><tspan x="1011" dy="15.36">branches &amp; history</tspan><tspan x="1011" dy="15.36">live right here</tspan></text>
+<rect x="626" y="336" width="526" height="238" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="640" y="356" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">decoding git commit output</text>
+<rect x="654.0" y="392.0" width="470.0" height="42.0" rx="7" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="889.0" y="413.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">$ git commit -m &quot;Add task list&quot;  →  [main (root-commit) 374b164]</text>
+<text x="654" y="466" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9"><tspan x="654" dy="0">• main: branch we committed onto</tspan><tspan x="654" dy="15.36">• (root-commit): very first snapshot in repo history</tspan><tspan x="654" dy="15.36">• 374b164: first 7 hex chars of the unique commit SHA-1 ID</tspan></text>
+</svg>

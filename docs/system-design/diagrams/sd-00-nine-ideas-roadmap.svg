@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="System design nine ideas in three parts: Part 1 One server, Part 2 More users, Part 3 When things go wrong">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">System design <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">nine ideas in three parts</tspan></text>
+<rect x="48" y="86" width="240" height="550" rx="10" fill="#171A20" stroke="#323844" stroke-width="1.5"/>
+<text x="62" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">1 · One server</text>
+<text x="64" y="136" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">1  client · server ·</text>
+<text x="85" y="156" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">database</text>
+<text x="64" y="178" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8">one request, one round trip</text>
+<g transform="translate(130.87,196.00) scale(0.5189)"><rect x="0" y="0" width="120" height="212" rx="18" fill="#111317" stroke="#F1F5F9" stroke-width="2.2"/><rect x="7" y="12" width="106" height="188" rx="12" fill="#191C22" stroke="#2D333F" stroke-width="1"/><rect x="44" y="17" width="32" height="3.5" rx="2" fill="#3F4756"/><circle cx="20" cy="36" r="6.5" fill="none" stroke="#FB923C" stroke-width="1.5"/><path d="M20,29.5 L20,42.5 M14.5,33 L25.5,39 M25.5,33 L14.5,39" stroke="#FB923C" stroke-width="1"/><text x="30" y="36" dominant-baseline="central" font-family="'Georgia', 'Times New Roman', serif" font-size="8.6" font-weight="600" fill="#F1F5F9">Lunch Roulette</text><rect x="14" y="52" width="92" height="58" rx="8" fill="#21252E" stroke="#303642" stroke-width="1"/><polygon points="24,72 41,72 32,91" fill="#F5B731" stroke="#FB923C" stroke-width="1.2"/><text x="50" y="74" dominant-baseline="central" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="700" fill="#F1F5F9">Pizza</text><text x="50" y="90" dominant-baseline="central" font-family="'Georgia', 'Times New Roman', serif" font-size="10" fill="#94A3B8">Palace</text><rect x="14" y="118" width="92" height="28" rx="6" fill="#432312" stroke="#FB923C" stroke-width="1.4"/><text x="60" y="132" dominant-baseline="central" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="600" fill="#F1F5F9">Vote</text></g>
+<rect x="116.0" y="318.0" width="96.0" height="24.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="164.0" y="330.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F5B731" dominant-baseline="central">POST /votes</text>
+<rect x="122.0" y="348.0" width="84.0" height="24.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="164.0" y="360.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">200 OK</text>
+<rect x="132" y="384" width="62" height="70" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="185" cy="393" r="2.5" fill="#4ADE80"/>
+<rect x="138" y="400.0" width="50" height="12.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="146" cy="406.0" r="1.6" fill="#4ADE80"/>
+<circle cx="153" cy="406.0" r="1.6" fill="#475569"/>
+<circle cx="160" cy="406.0" r="1.6" fill="#4ADE80"/>
+<circle cx="167" cy="406.0" r="1.6" fill="#475569"/>
+<line x1="175" y1="404.0" x2="175" y2="408.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="179" y1="404.0" x2="179" y2="408.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="183" y1="404.0" x2="183" y2="408.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="138" y="416.0" width="50" height="12.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="146" cy="422.0" r="1.6" fill="#475569"/>
+<circle cx="153" cy="422.0" r="1.6" fill="#4ADE80"/>
+<circle cx="160" cy="422.0" r="1.6" fill="#475569"/>
+<circle cx="167" cy="422.0" r="1.6" fill="#4ADE80"/>
+<line x1="175" y1="420.0" x2="175" y2="424.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="179" y1="420.0" x2="179" y2="424.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="183" y1="420.0" x2="183" y2="424.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="138" y="432.0" width="50" height="12.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="146" cy="438.0" r="1.6" fill="#4ADE80"/>
+<circle cx="153" cy="438.0" r="1.6" fill="#475569"/>
+<circle cx="160" cy="438.0" r="1.6" fill="#4ADE80"/>
+<circle cx="167" cy="438.0" r="1.6" fill="#475569"/>
+<line x1="175" y1="436.0" x2="175" y2="440.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="179" y1="436.0" x2="179" y2="440.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="183" y1="436.0" x2="183" y2="440.0" stroke="#475569" stroke-width="1.2"/>
+<path d="M128,481 v44 a35.0,11 0 0 0 70,0 v-44" fill="#181C23" stroke="#F1F5F9" stroke-width="1.8"/>
+<ellipse cx="163.0" cy="481" rx="35.0" ry="11" fill="#222731" stroke="#F1F5F9" stroke-width="1.8"/>
+<path d="M128,497.72 a35.0,8.25 0 0 0 70,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M128,516.2 a35.0,8.25 0 0 0 70,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="144" y1="496" x2="170" y2="496" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="144" y1="516" x2="180" y2="516" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="144" y1="536" x2="166" y2="536" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="105" y="580" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F1F5F9">200 ms</text>
+<text x="105" y="598" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8">latency</text>
+<text x="220" y="580" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F1F5F9">500 / s</text>
+<text x="220" y="598" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8">throughput</text>
+<rect x="304" y="86" width="424" height="550" rx="10" fill="#171A20" stroke="#323844" stroke-width="1.5"/>
+<text x="318" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">2 · More users</text>
+<rect x="318" y="124" width="192" height="245" rx="10" fill="#20242C" stroke="#323844" stroke-width="1.5"/>
+<text x="330" y="148" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F1F5F9">2  load balancer</text>
+<text x="330" y="168" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">spreads requests over</text>
+<text x="330" y="182" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">stateless servers</text>
+<polygon points="375.3,236.0 375.3,256.0 358.0,266.0 340.7,256.0 340.7,236.0 358.0,226.0" fill="#191C24" stroke="#F1F5F9" stroke-width="1.8"/>
+<path d="M346,246 h14 M356,246 q4,-9 13,-9 M356,246 q4,9 13,9" fill="none" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="372,237 367,234 367,240" fill="#A78BFA"/>
+<polygon points="372,246 367,243 367,249" fill="#A78BFA"/>
+<polygon points="372,255 367,252 367,258" fill="#A78BFA"/>
+<rect x="454" y="206" width="38" height="30" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="483" cy="215" r="2.5" fill="#4ADE80"/>
+<rect x="460" y="222.0" width="26" height="-1.3333333333333335" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="468" cy="221.33333333333334" r="1.6" fill="#4ADE80"/>
+<circle cx="475" cy="221.33333333333334" r="1.6" fill="#475569"/>
+<circle cx="482" cy="221.33333333333334" r="1.6" fill="#4ADE80"/>
+<circle cx="489" cy="221.33333333333334" r="1.6" fill="#475569"/>
+<line x1="473" y1="226.0" x2="473" y2="216.66666666666666" stroke="#475569" stroke-width="1.2"/>
+<line x1="477" y1="226.0" x2="477" y2="216.66666666666666" stroke="#475569" stroke-width="1.2"/>
+<line x1="481" y1="226.0" x2="481" y2="216.66666666666666" stroke="#475569" stroke-width="1.2"/>
+<rect x="460" y="224.66666666666666" width="26" height="-1.3333333333333335" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="468" cy="224.0" r="1.6" fill="#475569"/>
+<circle cx="475" cy="224.0" r="1.6" fill="#4ADE80"/>
+<circle cx="482" cy="224.0" r="1.6" fill="#475569"/>
+<circle cx="489" cy="224.0" r="1.6" fill="#4ADE80"/>
+<line x1="473" y1="228.66666666666666" x2="473" y2="219.33333333333331" stroke="#475569" stroke-width="1.2"/>
+<line x1="477" y1="228.66666666666666" x2="477" y2="219.33333333333331" stroke="#475569" stroke-width="1.2"/>
+<line x1="481" y1="228.66666666666666" x2="481" y2="219.33333333333331" stroke="#475569" stroke-width="1.2"/>
+<rect x="460" y="227.33333333333334" width="26" height="-1.3333333333333335" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="468" cy="226.66666666666669" r="1.6" fill="#4ADE80"/>
+<circle cx="475" cy="226.66666666666669" r="1.6" fill="#475569"/>
+<circle cx="482" cy="226.66666666666669" r="1.6" fill="#4ADE80"/>
+<circle cx="489" cy="226.66666666666669" r="1.6" fill="#475569"/>
+<line x1="473" y1="231.33333333333334" x2="473" y2="222.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="477" y1="231.33333333333334" x2="477" y2="222.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="481" y1="231.33333333333334" x2="481" y2="222.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="378" y1="246" x2="454" y2="221" stroke="#A78BFA" stroke-width="1.8"/>
+<rect x="454" y="242" width="38" height="30" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="483" cy="251" r="2.5" fill="#4ADE80"/>
+<rect x="460" y="258.0" width="26" height="-1.3333333333333335" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="468" cy="257.3333333333333" r="1.6" fill="#4ADE80"/>
+<circle cx="475" cy="257.3333333333333" r="1.6" fill="#475569"/>
+<circle cx="482" cy="257.3333333333333" r="1.6" fill="#4ADE80"/>
+<circle cx="489" cy="257.3333333333333" r="1.6" fill="#475569"/>
+<line x1="473" y1="262.0" x2="473" y2="252.66666666666669" stroke="#475569" stroke-width="1.2"/>
+<line x1="477" y1="262.0" x2="477" y2="252.66666666666669" stroke="#475569" stroke-width="1.2"/>
+<line x1="481" y1="262.0" x2="481" y2="252.66666666666669" stroke="#475569" stroke-width="1.2"/>
+<rect x="460" y="260.6666666666667" width="26" height="-1.3333333333333335" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="468" cy="260.0" r="1.6" fill="#475569"/>
+<circle cx="475" cy="260.0" r="1.6" fill="#4ADE80"/>
+<circle cx="482" cy="260.0" r="1.6" fill="#475569"/>
+<circle cx="489" cy="260.0" r="1.6" fill="#4ADE80"/>
+<line x1="473" y1="264.6666666666667" x2="473" y2="255.33333333333337" stroke="#475569" stroke-width="1.2"/>
+<line x1="477" y1="264.6666666666667" x2="477" y2="255.33333333333337" stroke="#475569" stroke-width="1.2"/>
+<line x1="481" y1="264.6666666666667" x2="481" y2="255.33333333333337" stroke="#475569" stroke-width="1.2"/>
+<rect x="460" y="263.3333333333333" width="26" height="-1.3333333333333335" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="468" cy="262.66666666666663" r="1.6" fill="#4ADE80"/>
+<circle cx="475" cy="262.66666666666663" r="1.6" fill="#475569"/>
+<circle cx="482" cy="262.66666666666663" r="1.6" fill="#4ADE80"/>
+<circle cx="489" cy="262.66666666666663" r="1.6" fill="#475569"/>
+<line x1="473" y1="267.3333333333333" x2="473" y2="258.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="477" y1="267.3333333333333" x2="477" y2="258.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="481" y1="267.3333333333333" x2="481" y2="258.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="378" y1="246" x2="454" y2="257" stroke="#A78BFA" stroke-width="1.8"/>
+<rect x="454" y="278" width="38" height="30" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="483" cy="287" r="2.5" fill="#4ADE80"/>
+<rect x="460" y="294.0" width="26" height="-1.3333333333333335" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="468" cy="293.3333333333333" r="1.6" fill="#4ADE80"/>
+<circle cx="475" cy="293.3333333333333" r="1.6" fill="#475569"/>
+<circle cx="482" cy="293.3333333333333" r="1.6" fill="#4ADE80"/>
+<circle cx="489" cy="293.3333333333333" r="1.6" fill="#475569"/>
+<line x1="473" y1="298.0" x2="473" y2="288.6666666666667" stroke="#475569" stroke-width="1.2"/>
+<line x1="477" y1="298.0" x2="477" y2="288.6666666666667" stroke="#475569" stroke-width="1.2"/>
+<line x1="481" y1="298.0" x2="481" y2="288.6666666666667" stroke="#475569" stroke-width="1.2"/>
+<rect x="460" y="296.6666666666667" width="26" height="-1.3333333333333335" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="468" cy="296.0" r="1.6" fill="#475569"/>
+<circle cx="475" cy="296.0" r="1.6" fill="#4ADE80"/>
+<circle cx="482" cy="296.0" r="1.6" fill="#475569"/>
+<circle cx="489" cy="296.0" r="1.6" fill="#4ADE80"/>
+<line x1="473" y1="300.6666666666667" x2="473" y2="291.33333333333337" stroke="#475569" stroke-width="1.2"/>
+<line x1="477" y1="300.6666666666667" x2="477" y2="291.33333333333337" stroke="#475569" stroke-width="1.2"/>
+<line x1="481" y1="300.6666666666667" x2="481" y2="291.33333333333337" stroke="#475569" stroke-width="1.2"/>
+<rect x="460" y="299.3333333333333" width="26" height="-1.3333333333333335" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="468" cy="298.66666666666663" r="1.6" fill="#4ADE80"/>
+<circle cx="475" cy="298.66666666666663" r="1.6" fill="#475569"/>
+<circle cx="482" cy="298.66666666666663" r="1.6" fill="#4ADE80"/>
+<circle cx="489" cy="298.66666666666663" r="1.6" fill="#475569"/>
+<line x1="473" y1="303.3333333333333" x2="473" y2="294.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="477" y1="303.3333333333333" x2="477" y2="294.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="481" y1="303.3333333333333" x2="481" y2="294.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="378" y1="246" x2="454" y2="293" stroke="#A78BFA" stroke-width="1.8"/>
+<text x="366" y="306" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#A78BFA">round robin</text>
+<rect x="352.0" y="326.0" width="124.0" height="26.0" rx="7" fill="#171A20" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="414.0" y="339.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2DD4BF" dominant-baseline="central">sessions</text>
+<rect x="522" y="124" width="192" height="245" rx="10" fill="#20242C" stroke="#323844" stroke-width="1.5"/>
+<text x="534" y="148" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F1F5F9">3  index · cache</text>
+<text x="534" y="168" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">find rows fast, keep answers</text>
+<text x="534" y="192" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8">CREATE INDEX ...</text>
+<text x="534" y="208" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#F1F5F9">(group_id)</text>
+<rect x="534.0" y="232.0" width="36.0" height="22.0" rx="7" fill="#171A20" stroke="#323844" stroke-width="1.5"/>
+<text x="552.0" y="243.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#94A3B8" dominant-baseline="central">B</text>
+<rect x="534.0" y="278.0" width="36.0" height="22.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="552.0" y="289.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#F5B731" dominant-baseline="central">42</text>
+<line x1="552" y1="254" x2="552" y2="278" stroke="#F5B731" stroke-width="1.8"/>
+<path d="M612,243 v42 a44.0,11 0 0 0 88,0 v-42" fill="#181C23" stroke="#F5B731" stroke-width="1.8"/>
+<ellipse cx="656.0" cy="243" rx="44.0" ry="11" fill="#222731" stroke="#F5B731" stroke-width="1.8"/>
+<path d="M612,258.88 a44.0,8.25 0 0 0 88,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M612,276.8 a44.0,8.25 0 0 0 88,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<polygon points="658.0,253.84000000000003 648.0,269.84000000000003 656.0,269.84000000000003 653.0,282.84000000000003 665.0,265.84000000000003 657.0,265.84000000000003" fill="#F5B731"/>
+<rect x="604.0" y="304.0" width="104.0" height="24.0" rx="7" fill="#171A20" stroke="#F5B731" stroke-width="1.5"/>
+<text x="656.0" y="316.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F5B731" dominant-baseline="central">Pizza: 247</text>
+<text x="656" y="344" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8">cache</text>
+<rect x="318" y="380" width="192" height="242" rx="10" fill="#20242C" stroke="#323844" stroke-width="1.5"/>
+<text x="330" y="404" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F1F5F9">4  replicas · shards</text>
+<text x="330" y="424" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">copy the data, split the data</text>
+<path d="M350.0,451 L348.0,440 L357.0,446 L362.0,438 L367.0,446 L376.0,440 L374.0,451 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M338,467 v26 a24.0,11 0 0 0 48,0 v-26" fill="#181C23" stroke="#2DD4BF" stroke-width="1.8"/>
+<ellipse cx="362.0" cy="467" rx="24.0" ry="11" fill="#222731" stroke="#2DD4BF" stroke-width="1.8"/>
+<path d="M338,476.16 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M338,489.6 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="354" y1="482" x2="380" y2="482" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="354" y1="502" x2="390" y2="502" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="354" y1="522" x2="376" y2="522" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M432,453 v18 a20.0,11 0 0 0 40,0 v-18" fill="#181C23" stroke="#2DD4BF" stroke-width="1.8"/>
+<ellipse cx="452.0" cy="453" rx="20.0" ry="11" fill="#222731" stroke="#2DD4BF" stroke-width="1.8"/>
+<path d="M432,458.8 a20.0,8.25 0 0 0 40,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M432,470.0 a20.0,8.25 0 0 0 40,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="448" y1="468" x2="474" y2="468" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="448" y1="488" x2="484" y2="488" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="448" y1="508" x2="470" y2="508" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M432,501 v18 a20.0,11 0 0 0 40,0 v-18" fill="#181C23" stroke="#2DD4BF" stroke-width="1.8"/>
+<ellipse cx="452.0" cy="501" rx="20.0" ry="11" fill="#222731" stroke="#2DD4BF" stroke-width="1.8"/>
+<path d="M432,506.8 a20.0,8.25 0 0 0 40,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M432,518.0 a20.0,8.25 0 0 0 40,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="448" y1="516" x2="474" y2="516" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="448" y1="536" x2="484" y2="536" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="448" y1="556" x2="470" y2="556" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="386" y1="476" x2="432" y2="462" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#arr-muted)"/>
+<line x1="386" y1="484" x2="432" y2="510" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#arr-muted)"/>
+<rect x="334.0" y="544.0" width="160.0" height="24.0" rx="7" fill="#171A20" stroke="#323844" stroke-width="1.5"/>
+<text x="414.0" y="556.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central">shard = group % 4</text>
+<rect x="334.0" y="578.0" width="36.0" height="28.0" rx="7" fill="#171A20" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="352.0" y="592.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2DD4BF" dominant-baseline="central">0</text>
+<rect x="375.0" y="578.0" width="36.0" height="28.0" rx="7" fill="#171A20" stroke="#60A5FA" stroke-width="1.5"/>
+<text x="393.0" y="592.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#60A5FA" dominant-baseline="central">1</text>
+<rect x="416.0" y="578.0" width="36.0" height="28.0" rx="7" fill="#171A20" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="434.0" y="592.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA" dominant-baseline="central">2</text>
+<rect x="457.0" y="578.0" width="36.0" height="28.0" rx="7" fill="#171A20" stroke="#FB7185" stroke-width="1.5"/>
+<text x="475.0" y="592.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB7185" dominant-baseline="central">3</text>
+<rect x="522" y="380" width="192" height="242" rx="10" fill="#20242C" stroke="#323844" stroke-width="1.5"/>
+<text x="534" y="404" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F1F5F9">5  object storage · CDN</text>
+<text x="534" y="424" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">big files, served from nearby</text>
+<rect x="534" y="442" width="110" height="56" rx="10" fill="#171A20" stroke="#323844" stroke-width="1.5"/>
+<text x="562" y="486" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#F1F5F9">5 MB</text>
+<text x="612" y="486" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#F1F5F9">5 MB</text>
+<text x="678" y="460" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#FB7185" text-decoration="line-through">12 s</text>
+<text x="678" y="484" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80">→ 1 s</text>
+<rect x="534" y="510" width="168" height="96" rx="10" fill="#171A20" stroke="#262B34" stroke-width="1.2"/>
+<polygon points="544.1,531.1 574.3,525.4 581.0,536.9 571.0,552.2 560.9,559.9 550.8,550.3" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="571.0,563.8 584.4,565.7 589.4,579.1 577.7,594.5 569.3,583.0" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="606.2,529.2 626.4,525.4 631.4,540.7 614.6,544.6 606.2,536.9" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="607.9,548.4 628.1,548.4 634.8,565.7 623.0,583.0 611.3,569.5" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="631.4,527.3 678.5,527.3 688.6,546.5 671.8,561.8 648.2,558.0 634.8,542.6" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="665.0,573.4 685.2,573.4 686.9,586.8 668.4,588.7" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<circle cx="566" cy="540" r="3.5" fill="#F5B731"/><circle cx="622" cy="534" r="3.5" fill="#38BDF8"/><circle cx="678" cy="548" r="3.5" fill="#38BDF8"/>
+<rect x="744" y="86" width="408" height="550" rx="10" fill="#171A20" stroke="#323844" stroke-width="1.5"/>
+<text x="758" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">3 · When things go wrong</text>
+<rect x="758" y="124" width="184" height="245" rx="10" fill="#20242C" stroke="#323844" stroke-width="1.5"/>
+<text x="770" y="148" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F1F5F9">6  message queue</text>
+<text x="770" y="168" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">slow work, done later</text>
+<rect x="774" y="192" width="152" height="44" rx="10" fill="#171A20" stroke="#F5B731" stroke-width="1.5"/>
+<text x="850" y="212" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9">voting ended</text>
+<text x="850" y="228" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#94A3B8">group 6</text>
+<rect x="774" y="274" width="152" height="44" rx="10" fill="#171A20" stroke="#323844" stroke-width="1.5"/>
+<rect x="786" y="284" width="26" height="22" rx="4" fill="#232832" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="820" y="284" width="26" height="22" rx="4" fill="#232832" stroke="#F5B731" stroke-width="1.2"/>
+<rect x="854" y="284" width="26" height="22" rx="4" fill="#232832" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="888" y="284" width="26" height="22" rx="4" fill="#232832" stroke="#94A3B8" stroke-width="1.2"/>
+<line x1="850" y1="236" x2="850" y2="274" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="3 3"/>
+<rect x="954" y="124" width="184" height="245" rx="10" fill="#20242C" stroke="#323844" stroke-width="1.5"/>
+<text x="966" y="148" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F1F5F9">7  idempotency</text>
+<text x="966" y="168" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">twice counts once</text>
+<rect x="970.0" y="196.0" width="70.0" height="24.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="1005.0" y="208.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central">k7f2</text>
+<rect x="1052.0" y="196.0" width="70.0" height="24.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="1087.0" y="208.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central">k7f2</text>
+<line x1="1005" y1="220" x2="1046" y2="256" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="3 3"/>
+<line x1="1087" y1="220" x2="1046" y2="256" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="3 3"/>
+<rect x="968.0" y="258.0" width="156.0" height="26.0" rx="7" fill="#171A20" stroke="#323844" stroke-width="1.5"/>
+<text x="1046.0" y="271.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#F1F5F9" dominant-baseline="central">ben · 42 · 9 · pizza</text>
+<text x="972" y="312" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#60A5FA">ON CONFLICT ...</text>
+<text x="986" y="332" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#60A5FA">DO UPDATE</text>
+<rect x="758" y="380" width="184" height="242" rx="10" fill="#20242C" stroke="#323844" stroke-width="1.5"/>
+<text x="770" y="404" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F1F5F9">8  rate limiting</text>
+<text x="770" y="424" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">a token bucket per user</text>
+<text x="786" y="456" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731">+1 / s</text>
+<polygon points="784,486 864,486 854,578 794,578" fill="#171A20" stroke="#F1F5F9" stroke-width="1.6"/>
+<circle cx="804" cy="516" r="6" fill="#332810" stroke="#F5B731" stroke-width="1.4"/>
+<circle cx="820" cy="516" r="6" fill="#332810" stroke="#F5B731" stroke-width="1.4"/>
+<circle cx="836" cy="516" r="6" fill="#332810" stroke="#F5B731" stroke-width="1.4"/>
+<circle cx="804" cy="534" r="6" fill="#332810" stroke="#F5B731" stroke-width="1.4"/>
+<circle cx="820" cy="534" r="6" fill="#332810" stroke="#F5B731" stroke-width="1.4"/>
+<circle cx="836" cy="534" r="6" fill="#332810" stroke="#F5B731" stroke-width="1.4"/>
+<circle cx="798" cy="552" r="6" fill="#332810" stroke="#F5B731" stroke-width="1.4"/>
+<circle cx="814" cy="552" r="6" fill="#332810" stroke="#F5B731" stroke-width="1.4"/>
+<circle cx="830" cy="552" r="6" fill="#332810" stroke="#F5B731" stroke-width="1.4"/>
+<circle cx="846" cy="552" r="6" fill="#332810" stroke="#F5B731" stroke-width="1.4"/>
+<rect x="882.0" y="488.0" width="46.0" height="26.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="905.0" y="501.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">429</text>
+<rect x="954" y="380" width="184" height="242" rx="10" fill="#20242C" stroke="#F5B731" stroke-width="1.5"/>
+<text x="966" y="402" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#F5B731">9  timeouts · backoff ·</text>
+<text x="982" y="420" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#F5B731">breaker · monitoring</text>
+<text x="966" y="440" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">contain a broken part</text>
+<path d="M972,486 Q987.0,464.0 1002,486" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="3 3"/>
+<path d="M1002,486 Q1023.0,454.0 1044,486" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="3 3"/>
+<path d="M1044,486 Q1081.0,446.0 1118,486" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="3 3"/>
+<text x="1042" y="514" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#F1F5F9">1 s   2 s      4 s</text>
+<line x1="974" y1="586" x2="1008" y2="554" stroke="#FB7185" stroke-width="3" stroke-linecap="round"/>
+<circle cx="974" cy="586" r="4" fill="#F1F5F9"/><circle cx="1014" cy="586" r="4" fill="#F1F5F9"/>
+<polyline points="1044,540 1044,590 1126,590" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+<path d="M1046,580 Q1068,574 1086,580 T1124,578" fill="none" stroke="#F1F5F9" stroke-width="1.5"/>
+</svg>

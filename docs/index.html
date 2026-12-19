@@ -907,6 +907,10 @@ body[data-resizing] * { user-select: none !important; }
     .ltc-panel[data-mode="floating"] .ltc-stop {
       width: 34px; height: 34px; border-radius: 9px;
     }
+    .ltc-panel[data-mode="floating"] #ltcInput {
+      min-height: 34px;
+      padding: 0.36rem 0.35rem 0.36rem 0;
+    }
     .ltc-panel[data-mode="floating"] .ltc-chip {
       min-height: 32px; padding: 0.35rem 0.75rem;
     }
@@ -1333,25 +1337,175 @@ body[data-resizing] * { user-select: none !important; }
     /* One pill, not a bare textarea over two rectangles: the field and its
        controls share a border, so the composer reads as a single control. */
     .ltc-composer {
-      display: flex; align-items: flex-end; gap: 0.4rem;
-      border: 1px solid rgba(148, 163, 184, 0.18); border-radius: 18px;
-      background: var(--surface); padding: 0.35rem 0.35rem 0.35rem 0.8rem;
-      transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-rows: auto;
+      align-items: center;
+      column-gap: 0.4rem;
+      border: 1px solid var(--border-soft, rgba(148, 163, 184, 0.18));
+      border-radius: 18px;
+      background: var(--canvas-sub, var(--surface));
+      padding: 0.35rem 0.35rem 0.35rem 0.9rem;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-radius 0.18s ease;
     }
     .ltc-composer:focus-within {
-      border-color: rgba(200, 250, 75, 0.45);
-      background: #0F131C;
-      box-shadow: 0 0 0 3px rgba(200, 250, 75, 0.07);
+      border-color: var(--accent, rgba(200, 250, 75, 0.55));
+      background: var(--canvas-sub, #0F131C);
+      box-shadow: 0 0 0 3px var(--accent-soft, rgba(200, 250, 75, 0.08));
+    }
+    .ltc-composer[data-multiline="true"],
+    .ltc-composer[data-expanded="true"] {
+      grid-template-rows: auto auto;
+      row-gap: 0.35rem;
+      align-items: center;
+      padding: 0.55rem 0.4rem 0.4rem 0.85rem;
+      border-radius: 16px;
     }
     #ltcInput {
-      flex: 1 1 auto; min-width: 0; resize: none; border: 0; background: transparent;
-      padding: 0.4rem 0; font-size: 13.5px; line-height: 1.55; color: #E9EDF4;
-      font-family: var(--font-body); min-height: 30px; max-height: 168px;
+      box-sizing: border-box;
+      display: block;
+      width: 100%;
+      min-width: 0;
+      margin: 0;
+      resize: none;
+      border: 0;
+      background: transparent;
+      padding: 0.48rem 0.35rem 0.48rem 0;
+      font-size: 13.5px;
+      line-height: 1.55;
+      letter-spacing: 0;
+      color: var(--fg, #E9EDF4);
+      font-family: var(--font-body);
+      min-height: 38px;
+      max-height: 260px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      word-break: normal;
+      overflow-x: hidden;
+      overflow-y: hidden;
+      tab-size: 2;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(148, 163, 184, 0.28) transparent;
+    }
+    @supports (field-sizing: content) {
+      #ltcInput {
+        field-sizing: content;
+      }
+    }
+    @media (max-width: 1023px) {
+      #ltcInput {
+        font-size: 16px;
+        line-height: 1.45;
+      }
+    }
+    #ltcInput::-webkit-scrollbar { width: 6px; height: 0; }
+    #ltcInput::-webkit-scrollbar-track { background: transparent; }
+    #ltcInput::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.28);
+      border-radius: 999px;
+    }
+    #ltcInput::-webkit-scrollbar-thumb:hover {
+      background: rgba(148, 163, 184, 0.45);
+    }
+    html[data-theme="light"] #ltcInput::-webkit-scrollbar-thumb {
+      background: rgba(16, 24, 40, 0.22);
+    }
+    html[data-theme="light"] #ltcInput::-webkit-scrollbar-thumb:hover {
+      background: rgba(16, 24, 40, 0.38);
+    }
+    .ltc-composer[data-multiline="true"] #ltcInput,
+    .ltc-composer[data-expanded="true"] #ltcInput {
+      grid-column: 1 / -1;
+      grid-row: 1;
+      padding: 0.2rem 0.45rem 0.3rem 0;
+    }
+    .ltc-composer[data-expanded="true"] #ltcInput {
+      min-height: 150px;
+      max-height: 540px;
+    }
+    @media (max-width: 1023px) {
+      .ltc-composer[data-expanded="true"] #ltcInput {
+        min-height: 112px;
+      }
     }
     #ltcInput:focus { outline: none; }
-    #ltcInput::placeholder { color: #5A6377; }
+    #ltcInput::placeholder { color: var(--fg-muted, #5A6377); opacity: 0.85; }
     #ltcInput:disabled { opacity: 0.55; }
-    .ltc-actions { display: flex; gap: 0.35rem; align-items: center; flex-shrink: 0; }
+    .ltc-composer-tools {
+      display: none;
+      align-items: center;
+      gap: 0.45rem;
+      min-width: 0;
+    }
+    .ltc-composer[data-multiline="true"] .ltc-composer-tools,
+    .ltc-composer[data-expanded="true"] .ltc-composer-tools {
+      display: flex;
+      grid-column: 1;
+      grid-row: 2;
+    }
+    .ltc-format-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.15rem;
+    }
+    .ltc-tool-btn, .ltc-expand {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      padding: 0;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--fg-muted, #8B94A7);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .ltc-tool-btn svg, .ltc-expand svg { width: 14px; height: 14px; }
+    .ltc-tool-btn:hover, .ltc-expand:hover {
+      color: var(--fg, #E9EDF4);
+      background: var(--canvas-ins, rgba(148, 163, 184, 0.1));
+      border-color: var(--border-soft, rgba(148, 163, 184, 0.16));
+    }
+    .ltc-tool-btn:focus-visible, .ltc-expand:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .ltc-expand[aria-expanded="true"] {
+      color: var(--accent);
+      background: var(--accent-soft, rgba(200, 250, 75, 0.1));
+      border-color: var(--accent-rim, rgba(200, 250, 75, 0.35));
+    }
+    .ltc-expand .ltc-icon-collapse { display: none; }
+    .ltc-expand[aria-expanded="true"] .ltc-icon-expand { display: none; }
+    .ltc-expand[aria-expanded="true"] .ltc-icon-collapse { display: block; }
+    .ltc-input-meta {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      line-height: 1;
+      color: var(--fg-subtle, #768390);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .ltc-actions {
+      display: flex;
+      gap: 0.35rem;
+      align-items: center;
+      flex-shrink: 0;
+      align-self: center;
+    }
+    .ltc-composer[data-multiline="true"] .ltc-actions,
+    .ltc-composer[data-expanded="true"] .ltc-actions {
+      grid-column: 2;
+      grid-row: 2;
+      align-self: center;
+    }
     .ltc-send, .ltc-stop {
       display: inline-flex; align-items: center; justify-content: center;
       /* 44px: WCAG 2.5.8 AA only asks 24, and 34 cleared it. This is the one
@@ -1705,7 +1859,25 @@ body[data-resizing] * { user-select: none !important; }
         <div class="ltc-think-line" aria-hidden="true"></div>
         <div class="ltc-composer">
           <textarea id="ltcInput" rows="1" placeholder="Ask about this page, any other guide, or the web…" aria-label="Message the assistant" enterkeyhint="send"></textarea>
+          <div class="ltc-composer-tools" hidden>
+            <div class="ltc-format-bar" role="toolbar" aria-label="Formatting shortcuts">
+              <button type="button" class="ltc-tool-btn" data-fmt="code" title="Inline code (⌘E / Ctrl+E)" aria-label="Wrap selection in inline code">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </button>
+              <button type="button" class="ltc-tool-btn" data-fmt="fence" title="Code block" aria-label="Insert code block">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 10l-2 2 2 2M15 10l2 2-2 2"/></svg>
+              </button>
+              <button type="button" class="ltc-tool-btn" data-fmt="list" title="Bullet list" aria-label="Toggle bullet list">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="9" y1="6" x2="20" y2="6"/><line x1="9" y1="12" x2="20" y2="12"/><line x1="9" y1="18" x2="20" y2="18"/><circle cx="4.5" cy="6" r="1" fill="currentColor"/><circle cx="4.5" cy="12" r="1" fill="currentColor"/><circle cx="4.5" cy="18" r="1" fill="currentColor"/></svg>
+              </button>
+            </div>
+            <span id="ltcInputMeta" class="ltc-input-meta" aria-live="off"></span>
+          </div>
           <div class="ltc-actions">
+            <button id="ltcExpand" class="ltc-expand" type="button" hidden aria-expanded="false" aria-label="Expand composer editor" title="Expand editor (⌘⇧X)">
+              <svg class="ltc-icon-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              <svg class="ltc-icon-collapse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+            </button>
             <button id="ltcStop" class="ltc-stop" type="button" hidden aria-label="Stop generating">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/></svg>
             </button>
@@ -1767,7 +1939,10 @@ body[data-resizing] * { user-select: none !important; }
       'FRESHER ROADMAP': 3,
       'MID-LEVEL ROADMAP': 4,
       'SYSTEM DESIGN': 6,
-      'ADVANCED ALGORITHMS': 7,
+      'DISTRIBUTED SYSTEMS': 7,
+      'CI/CD': 8,
+      'GIT': 9,
+      'ADVANCED ALGORITHMS': 10,
     };
     const catOrderKey = (cat) => (cat in CATEGORY_ORDER ? CATEGORY_ORDER[cat] : 5);
     DATA.sort((a, b) => catOrderKey(a.category) - catOrderKey(b.category));
@@ -1787,6 +1962,9 @@ body[data-resizing] * { user-select: none !important; }
       'FRESHER ROADMAP',
       'MID-LEVEL ROADMAP',
       'SYSTEM DESIGN',
+      'DISTRIBUTED SYSTEMS',
+      'CI/CD',
+      'GIT',
       'ADVANCED ALGORITHMS'
     ]);
     function isQuestionCategory(cat) {
@@ -1848,6 +2026,9 @@ body[data-resizing] * { user-select: none !important; }
       'BIT MANIPULATION': '<path d="M6 4v16M11 4v16M16 4v16M21 4v16"/><path d="M3.5 8.5h5M8.5 15.5h5M13.5 8.5h5M18.5 15.5h5"/>',
       'KADANES ALGORITHM': '<path d="M3 17l4.5-6 4 3.5L21 6"/><path d="M15.5 6H21v5.5"/>',
       'SYSTEM DESIGN': '<rect x="3" y="4" width="7" height="5.5" rx="1.2"/><rect x="14" y="4" width="7" height="5.5" rx="1.2"/><rect x="8.5" y="14.5" width="7" height="5.5" rx="1.2"/><path d="M6.5 9.5V12h11V9.5M12 12v2.5"/>',
+      'DISTRIBUTED SYSTEMS': '<circle cx="12" cy="5.5" r="2.3"/><circle cx="5.5" cy="17.5" r="2.3"/><circle cx="18.5" cy="17.5" r="2.3"/><path d="M10.4 7.3 7 15.6M13.6 7.3 17 15.6M7.8 17.5h8.4"/>',
+      'CI/CD': '<circle cx="6.5" cy="12" r="2.5"/><circle cx="17.5" cy="12" r="2.5"/><path d="M9 12h6M13.2 9.5 15.7 12l-2.5 2.5M17.5 7V4.5M17.5 19.5V17"/>',
+      'GIT': '<circle cx="7" cy="6" r="2.2"/><circle cx="7" cy="18" r="2.2"/><circle cx="17" cy="10" r="2.2"/><path d="M7 8.2v7.6M7 14c0-2.5 10-1.5 10-4"/>',
       'ADVANCED ALGORITHMS': '<path d="M4 19L10 5l6 14M6.5 14h7M16 12h4M18 10v4"/>',
     };
     const catIcon = (cat) =>
@@ -1859,7 +2040,7 @@ body[data-resizing] * { user-select: none !important; }
        problems keep their own LeetCode number, which a reader already knows.
        The 25 non-problem rows would collide with problems 1..4 on a bare leading
        digit, so they get a letter that says which kind of guide they are. */
-    const PRIMER_CODE = { 'FOUNDATIONS': 'P', 'MAANG GUIDES': 'G', 'MODERN ENGINEER SKILLS': 'S', 'FRESHER ROADMAP': 'F', 'MID-LEVEL ROADMAP': 'M', 'SYSTEM DESIGN': 'SD', 'ADVANCED ALGORITHMS': 'A' };
+    const PRIMER_CODE = { 'FOUNDATIONS': 'P', 'MAANG GUIDES': 'G', 'MODERN ENGINEER SKILLS': 'S', 'FRESHER ROADMAP': 'F', 'MID-LEVEL ROADMAP': 'M', 'SYSTEM DESIGN': 'SD', 'DISTRIBUTED SYSTEMS': 'DS', 'CI/CD': 'CI', 'GIT': 'GT', 'ADVANCED ALGORITHMS': 'A' };
     const guideCode = (entry, indexInCategory) => {
       const cat = entry.category;
       const letter = PRIMER_CODE[cat];
@@ -1994,7 +2175,7 @@ body[data-resizing] * { user-select: none !important; }
       if (box.top < navBox.top) nav.scrollTop -= navBox.top - box.top + 8;
       else if (box.bottom > navBox.bottom) nav.scrollTop += box.bottom - navBox.bottom + 8;
     }
-    const DEFAULT_COLLAPSED_CATS = ['MODERN ENGINEER SKILLS', 'MAANG GUIDES', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN'];
+    const DEFAULT_COLLAPSED_CATS = ['MODERN ENGINEER SKILLS', 'MAANG GUIDES', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN', 'DISTRIBUTED SYSTEMS', 'CI/CD', 'GIT'];
     let collapsedCats = new Set(DEFAULT_COLLAPSED_CATS);
     try {
       const raw = localStorage.getItem('lt150-collapsed-cats');
@@ -2718,7 +2899,7 @@ body[data-resizing] * { user-select: none !important; }
       crumbRow.classList.add('hidden');
       crumbRow.classList.remove('flex');
       articleHead.innerHTML = '';
-      const ROADMAP_CATS = new Set(['MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN', 'ADVANCED ALGORITHMS']);
+      const ROADMAP_CATS = new Set(['MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN', 'DISTRIBUTED SYSTEMS', 'CI/CD', 'GIT', 'ADVANCED ALGORITHMS']);
       const problemTracks = DATA.filter(c => c.category !== 'FOUNDATIONS' && c.category !== 'MAANG GUIDES' && !ROADMAP_CATS.has(c.category));
       const trackCount = problemTracks.length;
       const problemCount = problemTracks.reduce((n, c) => n + c.items.length, 0);
@@ -2829,10 +3010,13 @@ body[data-resizing] * { user-select: none !important; }
           guideCard('architecture-spec', 'System Architecture &amp; ADRs', '15 Technical Decisions &amp; Governance', 'QuickJS WASM sandbox, zero-dependency vanilla DOM, 240Hz Euler spring cursor, and delimiter-fenced Edge AI streaming.') +
           guideCard('edge-cases-matrix', 'Edge-Case Verification Matrix', '24-Chapter Exhaustive Test Coverage', '828 curriculum assertions, 395 chat security assertions, 64 sandbox judge assertions, and AST execution traces.') +
         '</div>' +
-        '<h2 id="sec-system-design">System Design · Complete Video Masterclass</h2>' +
-        '<p>End-to-end distributed systems intuition, back-of-the-envelope capacity math, architecture schematics, graphs, and real-world trade-offs across 17 chapters:</p>' +
-        '<div class="grid sm:grid-cols-1 gap-2.5 my-4">' +
-          guideCard('docs_system-design_index', 'Masterclass · 17 Chapters', 'Literally Everything About System Design', 'From Fermi estimation, Base62 &amp; Snowflake IDs, and Push/Pull fan-out to 2M connections, CRDTs, Geo-sharding, LSM/B-Trees, Kafka, Autocomplete, Rate Limiting &amp; Ticketmaster queues.') +
+        '<h2 id="sec-system-design">First-Principles Systems &amp; Engineering Manuals</h2>' +
+        '<p>Deep-dive visual manuals teaching how reliable systems, distributed consensus, automated CI/CD pipelines, and Git internals actually work from first principles:</p>' +
+        '<div class="grid sm:grid-cols-2 gap-2.5 my-4">' +
+          guideCard('docs_system-design_index', 'System Design · 11 Chapters + Synthesis', 'System Design: 10 to 1,000,000 Users', 'Load balancers, statelessness, B-Tree indexes, Redis cache-aside, replicas, consistent hashing, S3/CDNs, queues, idempotency, rate limits &amp; p99.') +
+          guideCard('docs_distributed-systems_index', 'Distributed Systems · 10 Chapters + Synthesis', 'Distributed Systems: Partial Failure to Sagas', 'Failure detectors, idempotency keys, majority quorums, Raft/Paxos consensus, CAP &amp; PACELC per feature, Lamport/Vector clocks, 2PC &amp; Sagas.') +
+          guideCard('docs_ci-cd_index', 'CI/CD · 7 Chapters + Synthesis', 'CI/CD: From Manual Pushes to Pipelines', 'Unit tests (node --test), GitHub Actions ephemeral runners, gated deploy jobs (needs: test), PR branch protection &amp; fast git revert rollbacks.') +
+          guideCard('docs_git_index', 'Git · 8 Chapters + Synthesis', 'Git &amp; GitHub: Four-Place Mental Model', 'Working tree, staging tray, .git/ commits, origin/main tracking, HEAD pointers, fast-forward vs 2-parent merges, conflict markers &amp; PR reviews.') +
         '</div>' +
         '<h2 id="sec-adv-alg">Advanced Algorithms · Harvard CS 224</h2>' +
         '<p>Beyond comparison-based limits: graduate-level lecture notes, blackboard frame captures, flowcharts, and formal proofs from Prof. Jelani Nelson’s Harvard CS 224 course:</p>' +

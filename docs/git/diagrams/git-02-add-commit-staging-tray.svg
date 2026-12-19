@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Why Git has a staging area: packing completed style.css on the tray while holding half-done index.html back in Working Tree">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">The staging area <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">why git add and git commit are two separate steps</tspan></text>
+<rect x="48" y="86" width="300" height="460" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="62" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">1. working tree · in progress</text>
+<rect x="68" y="152" width="260" height="134" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="82" y="172" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">index.html (MODIFIED)</text>
+<text x="84" y="216" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F1F5F9"><tspan x="84" dy="0">&lt;form&gt; started...</tspan><tspan x="84" dy="14.72">NO submit button yet!</tspan><tspan x="84" dy="14.72">(half-finished — broken)</tspan></text>
+<rect x="68" y="326" width="260" height="134" rx="10" fill="#18211C" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="82" y="346" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">style.css (UNTRACKED)</text>
+<text x="84" y="390" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#4ADE80"><tspan x="84" dy="0">body { font-family: ... }</tspan><tspan x="84" dy="14.72">100% tested &amp; finished!</tspan></text>
+<text x="198" y="502" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="700" fill="#F5B731">Hold half-done form back!</text>
+<line x1="348" y1="392" x2="476" y2="264" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<rect x="362.0" y="286.0" width="102.0" height="28.0" rx="7" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="413.0" y="300.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">git add</text>
+<rect x="478" y="86" width="300" height="460" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="492" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">2. staging area · snapshot tray</text>
+<rect x="500.0" y="180.0" width="256.0" height="56.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="628.0" y="208.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">style.css ✓ (ready for snapshot)</text>
+<rect x="500" y="276" width="256" height="120" rx="10" fill="#141619" stroke="#323844" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="628" y="326" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8"><tspan x="628" dy="0">index.html stays UNSTAGED</tspan><tspan x="628" dy="14.08">(keeps previous committed version</tspan><tspan x="628" dy="14.08">in the next snapshot)</tspan></text>
+<rect x="500.0" y="438.0" width="256.0" height="44.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="628.0" y="453.29" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" dominant-baseline="central"><tspan x="628.0" dy="0">Later when finished:</tspan><tspan x="628.0" dy="14.08">git add .   (stages ALL files)</tspan></text>
+<line x1="778" y1="286" x2="850" y2="286" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<text x="814" y="262" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731">commit</text>
+<rect x="852" y="86" width="300" height="460" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="866" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">3. saved commits (.git/)</text>
+<rect x="872.0" y="166.0" width="260.0" height="52.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="1002.0" y="192.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#94A3B8" dominant-baseline="central">374b164  Add task list</text>
+<line x1="1002" y1="218" x2="1002" y2="260" stroke="#F5B731" stroke-width="1.8"/>
+<rect x="872.0" y="260.0" width="260.0" height="52.0" rx="7" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="1002.0" y="286.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">6554820  Add styles (css only)</text>
+<line x1="1002" y1="312" x2="1002" y2="354" stroke="#F5B731" stroke-width="1.8"/>
+<rect x="872.0" y="354.0" width="260.0" height="52.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="1002.0" y="380.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" dominant-baseline="central">03b122d  Add task form (later)</text>
+<text x="1002" y="468" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="700" fill="#4ADE80">Every snapshot compiles &amp; works!</text>
+</svg>

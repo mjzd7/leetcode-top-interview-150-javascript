@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Lamport clock rules: increment on local events, attach counter to messages, set receiver = max(local, msg) + 1 so cause &lt; effect always holds">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Lamport clock <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">a counter, not a physical time</tspan></text>
+<rect x="48" y="86" width="410" height="260" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="62" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">three simple rules</text>
+<text x="68" y="140" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9" dominant-baseline="central">1. Local event:   c = c + 1</text>
+<text x="68" y="180" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#38BDF8" dominant-baseline="central">2. Send message:  c = c + 1; attach c</text>
+<text x="68" y="220" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">3. Receive (m):   c = max(c, m) + 1</text>
+<rect x="68.0" y="268.0" width="370.0" height="44.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="253.0" y="290.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80" dominant-baseline="central">Guarantee: if A caused B, then L(A) &lt; L(B)</text>
+<rect x="488" y="86" width="664" height="340" rx="10" fill="#181C22" stroke="#323844" stroke-width="1.5"/>
+<text x="502" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">causal trace: Ben sends (5) → Amy jumps to max(2, 5) + 1 = 6 → replies (7)</text>
+<text x="510" y="150" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#38BDF8" dominant-baseline="central">Ben (12:00:10)</text>
+<line x1="510" y1="185" x2="1115" y2="185" stroke="#38BDF8" stroke-width="2"/>
+<text x="510" y="290" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#A78BFA" dominant-baseline="central">Amy (12:00:08)</text>
+<line x1="510" y1="328" x2="1115" y2="328" stroke="#A78BFA" stroke-width="2"/>
+<circle cx="725" cy="185" r="14" fill="#332810" stroke="#F5B731" stroke-width="2"/>
+<text x="725" y="185" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F5B731" dominant-baseline="central">5</text>
+<text x="725" y="150" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">&quot;paid you back!&quot;</text>
+<circle cx="670" cy="328" r="12" fill="#141619" stroke="#94A3B8" stroke-width="1.5"/>
+<text x="670" y="328" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8" dominant-baseline="central">2</text>
+<circle cx="870" cy="328" r="15" fill="#122B1E" stroke="#4ADE80" stroke-width="2"/>
+<text x="870" y="328" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">6</text>
+<text x="870" y="366" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#4ADE80" dominant-baseline="central">max(2, 5) + 1 = 6</text>
+<circle cx="1025" cy="328" r="15" fill="#122B1E" stroke="#4ADE80" stroke-width="2"/>
+<text x="1025" y="328" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">7</text>
+<text x="1025" y="366" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">&quot;thanks!&quot; (sent @ 7)</text>
+<line x1="736" y1="196" x2="856" y2="316" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<rect x="48" y="456" width="1104" height="134" rx="10" fill="#181C22" stroke="#323844" stroke-width="1.5"/>
+<text x="62" y="476" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">chat order result</text>
+<rect x="74.0" y="512.0" width="470.0" height="44.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="309.0" y="534.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB7185" dominant-baseline="central">✗ before (wall clock):  [12:00:08] thanks!  →  [12:00:10] paid!</text>
+<rect x="580.0" y="512.0" width="540.0" height="44.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="850.0" y="534.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">✓ after (Lamport):     [5] paid you back!  →  [7] thanks!</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="SQL UNIQUE(user_id, round_id) constraint plus ON CONFLICT DO UPDATE (upsert) enforces one vote per user per round">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Unique constraint <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">one vote per user per round</tspan></text>
+<circle cx="140" cy="192" r="11" fill="#FDE68A" stroke="#1E293B" stroke-width="1.4"/>
+<path d="M129,189 a11,9 0 0 1 22,0 z" fill="#FB923C"/>
+<rect x="130" y="204" width="20" height="22" rx="6" fill="#4ADE80"/>
+<line x1="135" y1="226" x2="135" y2="242" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<line x1="145" y1="226" x2="145" y2="242" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<rect x="88.0" y="326.0" width="114.0" height="26.0" rx="7" fill="#191C22" stroke="#64748B" stroke-width="1.5"/>
+<text x="145.0" y="339.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#64748B" dominant-baseline="central">POST: add new</text>
+<rect x="88.0" y="360.0" width="114.0" height="28.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="145.0" y="374.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">PUT: replace</text>
+<rect x="280.0" y="92.0" width="66.0" height="24.0" rx="7" fill="#192128" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="313.0" y="104.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2DD4BF" dominant-baseline="central">votes</text>
+<rect x="274" y="116" width="576" height="210" rx="10" fill="#181C22" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="298" y="142" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#2DD4BF">user</text>
+<text x="402" y="142" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#2DD4BF">group</text>
+<text x="500" y="142" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#2DD4BF">round</text>
+<text x="600" y="142" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#2DD4BF">restaurant</text>
+<line x1="286" y1="152" x2="838" y2="152" stroke="#2DD4BF" stroke-width="1"/>
+<rect x="286" y="162" width="552" height="34" rx="5" fill="rgba(74,222,128,0.12)" stroke="#4ADE80" stroke-width="1.2"/>
+<text x="298" y="185" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F5B731">ben</text>
+<text x="408" y="185" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#F1F5F9">42</text>
+<text x="508" y="185" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F5B731">9</text>
+<text x="600" y="185" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#4ADE80">sushi (updated in place)</text>
+<text x="298" y="224" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">ben</text>
+<text x="408" y="224" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">42</text>
+<text x="508" y="224" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">9</text>
+<text x="600" y="224" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">pizza</text>
+<line x1="288" y1="220" x2="836" y2="220" stroke="#FB7185" stroke-width="1.2" opacity="0.6"/>
+<text x="298" y="256" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">ben</text>
+<text x="408" y="256" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">42</text>
+<text x="508" y="256" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">9</text>
+<text x="600" y="256" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">pizza</text>
+<line x1="288" y1="252" x2="836" y2="252" stroke="#FB7185" stroke-width="1.2" opacity="0.6"/>
+<text x="298" y="288" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">ben</text>
+<text x="408" y="288" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">42</text>
+<text x="508" y="288" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">9</text>
+<text x="600" y="288" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#64748B" text-decoration="line-through">pizza</text>
+<line x1="288" y1="284" x2="836" y2="284" stroke="#FB7185" stroke-width="1.2" opacity="0.6"/>
+<text x="298" y="356" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F5B731">🔒 UNIQUE (user_id, round_id)</text>
+<text x="980" y="175" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#94A3B8">rows for</text>
+<text x="980" y="198" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">ben · round 9</text>
+<text x="952" y="266" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="52" font-weight="700" fill="#4ADE80">1</text>
+<text x="1018" y="256" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="24" font-weight="500" fill="#64748B" text-decoration="line-through">4</text>
+<rect x="64" y="410" width="1072" height="186" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M64,420 a10,10 0 0 1 10,-10 h1052 a10,10 0 0 1 10,10 v24 h-1072 z" fill="#22262E"/>
+<circle cx="80" cy="427" r="4.5" fill="#475569"/>
+<circle cx="94" cy="427" r="4.5" fill="#475569"/>
+<circle cx="108" cy="427" r="4.5" fill="#475569"/>
+<rect x="525.0" y="415" width="150" height="29" rx="5" fill="#181B20"/>
+<line x1="529.0" y1="416" x2="671.0" y2="416" stroke="#F5B731" stroke-width="2"/>
+<text x="600.0" y="430" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">votes.sql</text>
+<rect x="66" y="450.5" width="1068" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="66" y="450.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="88" y="462" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="98" y="462" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#60A5FA">ALTER TABLE </tspan><tspan fill="#F1F5F9">votes </tspan><tspan fill="#60A5FA">ADD UNIQUE </tspan><tspan fill="#F5B731">(user_id, round_id);</tspan><tspan fill="#F5B731">  # unique constraint</tspan></text>
+<text x="88" y="485" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="98" y="485" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<text x="88" y="508" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="98" y="508" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#60A5FA">INSERT INTO </tspan><tspan fill="#F1F5F9">votes </tspan><tspan fill="#60A5FA">VALUES </tspan><tspan fill="#F1F5F9">(&#x27;ben&#x27;, 42, 9, &#x27;pizza&#x27;)</tspan></text>
+<rect x="66" y="519.5" width="1068" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="66" y="519.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="88" y="531" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="98" y="531" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#60A5FA">  ON CONFLICT </tspan><tspan fill="#F5B731">(user_id, round_id) </tspan><tspan fill="#60A5FA">DO UPDATE SET </tspan><tspan fill="#4ADE80">restaurant = &#x27;pizza&#x27;;</tspan><tspan fill="#94A3B8">  # upsert</tspan></text>
+</svg>

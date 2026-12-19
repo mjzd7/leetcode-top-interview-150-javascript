@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Sam&#x27;s Excuse-O-Matic 3000 fails live with No excuse found!, motivating six mysterious GitHub Actions keywords across three progressive CI/CD goals">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">CI/CD <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">from &#x27;No excuse found!&#x27; to a self-testing, self-shipping site</tspan></text>
+<rect x="48" y="88" width="330" height="165" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="62" y="108" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">Excuse-O-Matic 3000 · live site</text>
+<text x="72" y="146" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8" dominant-baseline="central">Your career-saving excuse machine.</text>
+<rect x="72.0" y="172.0" width="200.0" height="32.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="172.0" y="188.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#FB7185" dominant-baseline="central">No excuse found!</text>
+<rect x="72.0" y="214.0" width="130.0" height="24.0" rx="7" fill="#21252E" stroke="#323844" stroke-width="1.5"/>
+<text x="137.0" y="226.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central">Generate Excuse</text>
+<rect x="412" y="88" width="740" height="165" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="426" y="108" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">ci.yml · words that look like gibberish until you see their problem</text>
+<rect x="430.0" y="142.0" width="106.0" height="32.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="483.0" y="158.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8" dominant-baseline="central">on:</text>
+<text x="483" y="198" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8" dominant-baseline="central">when runs</text>
+<rect x="548.0" y="142.0" width="106.0" height="32.0" rx="7" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="601.0" y="158.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731" dominant-baseline="central">jobs:</text>
+<text x="601" y="198" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8" dominant-baseline="central">work units</text>
+<rect x="666.0" y="142.0" width="106.0" height="32.0" rx="7" fill="#141619" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="719.0" y="158.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2DD4BF" dominant-baseline="central">runs-on:</text>
+<text x="719" y="198" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8" dominant-baseline="central">fresh VM</text>
+<rect x="784.0" y="142.0" width="106.0" height="32.0" rx="7" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="837.0" y="158.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80" dominant-baseline="central">steps:</text>
+<text x="837" y="198" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8" dominant-baseline="central">to-do list</text>
+<rect x="902.0" y="142.0" width="106.0" height="32.0" rx="7" fill="#141619" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="955.0" y="158.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#A78BFA" dominant-baseline="central">uses:</text>
+<text x="955" y="198" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8" dominant-baseline="central">reused code</text>
+<rect x="1020.0" y="142.0" width="106.0" height="32.0" rx="7" fill="#141619" stroke="#FB923C" stroke-width="1.5"/>
+<text x="1073.0" y="158.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB923C" dominant-baseline="central">needs:</text>
+<text x="1073" y="198" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8" dominant-baseline="central">wait for green</text>
+<rect x="48" y="290" width="352" height="250" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="62" y="310" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">Part 1 · Catch bugs automatically</text>
+<text x="68" y="366" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="500" fill="#F1F5F9"><tspan x="68" dy="0">Write code that tests your code,</tspan><tspan x="68" dy="17.92">and run it on every push.</tspan></text>
+<rect x="68.0" y="474.0" width="312.0" height="36.0" rx="7" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="224.0" y="492.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5B731" dominant-baseline="central">Unit tests + GitHub Actions CI</text>
+<rect x="424" y="290" width="352" height="250" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="438" y="310" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">Part 2 · Ship only what passed</text>
+<text x="444" y="366" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="500" fill="#F1F5F9"><tspan x="444" dy="0">Stop broken pushes from hitting</tspan><tspan x="444" dy="17.92">the live public website.</tspan></text>
+<rect x="444.0" y="474.0" width="312.0" height="36.0" rx="7" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="600.0" y="492.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">Deploy job gated by needs: test</text>
+<rect x="800" y="290" width="352" height="250" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="814" y="310" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">Part 3 · Keep main safe</text>
+<text x="820" y="366" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="500" fill="#F1F5F9"><tspan x="820" dy="0">Stop teammates breaking main;</tspan><tspan x="820" dy="17.92">undo slipped bugs fast.</tspan></text>
+<rect x="820.0" y="474.0" width="312.0" height="36.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="976.0" y="492.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" dominant-baseline="central">Pull requests + git revert</text>
+<line x1="376" y1="415" x2="424" y2="415" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<line x1="776" y1="415" x2="800" y2="415" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+</svg>

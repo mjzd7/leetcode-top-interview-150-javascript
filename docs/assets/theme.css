@@ -1944,15 +1944,10 @@ html[data-theme="light"] .chat-code .token.cdata {
 .ltc-composer {
   position: relative;
   overflow: hidden;
-  display: flex;
-  align-items: flex-end;
-  gap: 0.4rem;
-  border: 1px solid var(--border-soft) !important;
-  border-radius: 18px;
-  background: var(--canvas-sub) !important;
-  padding: 0.35rem 0.35rem 0.35rem 0.8rem;
+  border-color: var(--border-soft);
+  background: var(--canvas-sub);
   box-shadow: var(--shadow-rest);
-  transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-radius 0.18s ease, transform 0.18s ease;
 }
 
 .ltc-composer::before {
@@ -1966,13 +1961,23 @@ html[data-theme="light"] .chat-code .token.cdata {
 }
 
 .ltc-composer:hover {
-  border-color: color-mix(in srgb, var(--accent) 32%, var(--border)) !important;
+  border-color: color-mix(in srgb, var(--accent) 32%, var(--border));
 }
 
 .ltc-composer:focus-within {
-  border-color: var(--accent) !important;
-  background: var(--canvas-sub) !important;
+  border-color: var(--accent);
+  background: var(--canvas-sub);
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 15%, transparent);
+}
+
+html[data-theme="light"] .ltc-composer {
+  background: var(--canvas);
+  border-color: var(--border-soft);
+}
+
+html[data-theme="light"] .ltc-composer:focus-within {
+  background: var(--canvas);
+  border-color: var(--accent);
 }
 
 .ltc-composer > * {

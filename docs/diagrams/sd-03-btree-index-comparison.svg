@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="CREATE INDEX builds a B-tree over group_id so lookup takes 3 steps and 4 ms instead of 1,000,000 rows in 2.0 s (500x faster)">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Index <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">find rows without reading them all</tspan></text>
+<rect x="48" y="86" width="340" height="178" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h320 a10,10 0 0 1 10,10 v24 h-340 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="143.0" y="91" width="150" height="29" rx="5" fill="#181B20"/>
+<line x1="147.0" y1="92" x2="289.0" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="218.0" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">database · SQL</text>
+<rect x="50" y="126.5" width="336" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="126.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#60A5FA">CREATE INDEX </tspan><tspan fill="#F1F5F9">votes_by_group</tspan></text>
+<rect x="50" y="149.5" width="336" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="149.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#60A5FA">  ON </tspan><tspan fill="#F1F5F9">votes (group_id);</tspan></text>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#60A5FA">SELECT </tspan><tspan fill="#F1F5F9">* </tspan><tspan fill="#60A5FA">FROM </tspan><tspan fill="#2DD4BF">votes</tspan></text>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#60A5FA">  WHERE </tspan><tspan fill="#F1F5F9">group_id = </tspan><tspan fill="#F5B731">42</tspan></text>
+<rect x="52.0" y="412.0" width="76.0" height="34.0" rx="7" fill="#252014" stroke="#F5B731" stroke-width="1.5"/>
+<text x="90.0" y="429.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F5B731" dominant-baseline="central">1–99</text>
+<rect x="46.0" y="386.0" width="22.0" height="22.0" rx="11" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="57.0" y="397.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central">1</text>
+<text x="90" y="472" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#F1F5F9">B-tree</text>
+<rect x="160.0" y="294.0" width="80.0" height="34.0" rx="7" fill="#191C22" stroke="#323844" stroke-width="1.5"/>
+<text x="200.0" y="311.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central">1–33</text>
+<rect x="160.0" y="412.0" width="80.0" height="34.0" rx="7" fill="#252014" stroke="#F5B731" stroke-width="1.5"/>
+<text x="200.0" y="429.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F5B731" dominant-baseline="central">34–66</text>
+<rect x="154.0" y="386.0" width="22.0" height="22.0" rx="11" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="165.0" y="397.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central">2</text>
+<rect x="160.0" y="530.0" width="80.0" height="34.0" rx="7" fill="#191C22" stroke="#323844" stroke-width="1.5"/>
+<text x="200.0" y="547.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central">67–99</text>
+<rect x="278.0" y="294.0" width="114.0" height="34.0" rx="7" fill="#191C22" stroke="#323844" stroke-width="1.5"/>
+<text x="335.0" y="311.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central">1   2   3</text>
+<rect x="278.0" y="412.0" width="114.0" height="34.0" rx="7" fill="#252014" stroke="#F5B731" stroke-width="1.5"/>
+<text x="335.0" y="429.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F5B731" dominant-baseline="central">41  42  43</text>
+<rect x="272.0" y="386.0" width="22.0" height="22.0" rx="11" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="283.0" y="397.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central">3</text>
+<rect x="278.0" y="530.0" width="114.0" height="34.0" rx="7" fill="#191C22" stroke="#323844" stroke-width="1.5"/>
+<text x="335.0" y="547.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central">97  98  99</text>
+<line x1="128" y1="429" x2="160" y2="311" stroke="#94A3B8" stroke-width="1.8"/>
+<line x1="128" y1="429" x2="160" y2="429" stroke="#F5B731" stroke-width="2.2"/>
+<line x1="128" y1="429" x2="160" y2="547" stroke="#94A3B8" stroke-width="1.8"/>
+<line x1="240" y1="311" x2="278" y2="311" stroke="#94A3B8" stroke-width="1.8"/>
+<line x1="240" y1="429" x2="278" y2="429" stroke="#F5B731" stroke-width="2.2"/>
+<line x1="240" y1="547" x2="278" y2="547" stroke="#94A3B8" stroke-width="1.8"/>
+<rect x="460.0" y="82.0" width="198.0" height="26.0" rx="7" fill="#192128" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="559.0" y="95.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2DD4BF" dominant-baseline="central">votes · 1,000,000 rows</text>
+<rect x="454" y="108" width="412" height="520" rx="10" fill="#181C22" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="474" y="134" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#2DD4BF">user</text>
+<text x="546" y="134" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#2DD4BF">group</text>
+<text x="630" y="134" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#2DD4BF">round</text>
+<text x="734" y="134" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#2DD4BF">restaurant</text>
+<line x1="464" y1="144" x2="856" y2="144" stroke="#2DD4BF" stroke-width="1"/>
+<text x="484" y="176" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="176" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F1F5F9">29</text>
+<text x="648" y="176" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">10</text>
+<text x="772" y="176" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">burger</text>
+<rect x="464" y="193" width="392" height="29" rx="4" fill="rgba(245,183,49,0.16)" stroke="#F5B731" stroke-width="1.2"/>
+<path d="M392,429 Q428.0,306.0 464,207" fill="none" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<text x="484" y="213" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F5B731">42</text>
+<text x="648" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">6</text>
+<text x="772" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F5B731">burger</text>
+<text x="484" y="250" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="250" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F1F5F9">7</text>
+<text x="648" y="250" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">3</text>
+<text x="772" y="250" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">pizza</text>
+<text x="484" y="287" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="287" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F1F5F9">61</text>
+<text x="648" y="287" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">10</text>
+<text x="772" y="287" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">pizza</text>
+<rect x="464" y="304" width="392" height="29" rx="4" fill="rgba(245,183,49,0.16)" stroke="#F5B731" stroke-width="1.2"/>
+<path d="M392,429 Q428.0,361.5 464,318" fill="none" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<text x="484" y="324" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="324" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F5B731">42</text>
+<text x="648" y="324" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">8</text>
+<text x="772" y="324" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F5B731">ramen</text>
+<text x="484" y="361" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="361" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F1F5F9">3</text>
+<text x="648" y="361" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">10</text>
+<text x="772" y="361" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">taco</text>
+<text x="484" y="398" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="398" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F1F5F9">88</text>
+<text x="648" y="398" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">10</text>
+<text x="772" y="398" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">taco</text>
+<text x="484" y="435" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="435" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F1F5F9">17</text>
+<text x="648" y="435" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">9</text>
+<text x="772" y="435" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">ramen</text>
+<rect x="464" y="452" width="392" height="29" rx="4" fill="rgba(245,183,49,0.16)" stroke="#F5B731" stroke-width="1.2"/>
+<path d="M392,429 Q428.0,435.5 464,466" fill="none" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<text x="484" y="472" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="472" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F5B731">42</text>
+<text x="648" y="472" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">7</text>
+<text x="772" y="472" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F5B731">taco</text>
+<text x="484" y="509" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="509" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F1F5F9">5</text>
+<text x="648" y="509" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">2</text>
+<text x="772" y="509" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">burger</text>
+<text x="484" y="546" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="546" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F1F5F9">73</text>
+<text x="648" y="546" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">9</text>
+<text x="772" y="546" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">burger</text>
+<text x="484" y="583" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#64748B">user</text>
+<text x="564" y="583" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F1F5F9">91</text>
+<text x="648" y="583" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#F1F5F9">9</text>
+<text x="772" y="583" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">ramen</text>
+<text x="1030" y="146" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#4ADE80">steps to group 42</text>
+<text x="1030" y="188" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="34" font-weight="700" fill="#4ADE80">3</text>
+<text x="1030" y="224" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="17" font-weight="500" fill="#FB7185" text-decoration="line-through">1,000,000</text>
+<circle cx="1030" cy="336" r="48" fill="#171A20" stroke="#2D333F" stroke-width="2"/>
+<circle cx="1030" cy="336" r="42" fill="none" stroke="#282D38" stroke-width="5"/>
+<circle cx="1030" cy="336" r="42" fill="none" stroke="#4ADE80" stroke-width="5" stroke-dasharray="36.9 263.9" stroke-linecap="round" transform="rotate(135 1030 336)"/>
+<text x="1030" y="336" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#F1F5F9" dominant-baseline="central">4 ms</text>
+<text x="1030" y="399" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F5B731" dominant-baseline="central">per search</text>
+<text x="1030" y="420" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#94A3B8" text-decoration="line-through">2.0 s</text>
+<text x="1030" y="464" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="15" font-weight="700" fill="#4ADE80">× 500 faster</text>
+<rect x="903.8" y="514.0" width="252.4" height="52.0" rx="7" fill="#191C22" stroke="#323844" stroke-width="1.5"/>
+<text x="1030.0" y="533.595" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#94A3B8" dominant-baseline="central"><tspan x="1030.0" dy="0">trade-off:</tspan><tspan x="1030.0" dy="13.44">+ index update on write · disk space</tspan></text>
+</svg>

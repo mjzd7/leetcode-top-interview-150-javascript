@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Two-Phase Commit (Prepare + Commit/Abort) ensures all-or-nothing atomicity, but blocks locked accounts if the coordinator crashes">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Two-phase commit <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">agree first, then do it (blocking on crash)</tspan></text>
+<rect x="48" y="86" width="540" height="480" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="62" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">2PC · Phase 1 (Prepare) &amp; Phase 2 (Abort/Commit)</text>
+<rect x="278" y="138" width="72" height="76" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="341" cy="147" r="2.5" fill="#4ADE80"/>
+<rect x="284" y="154.0" width="60" height="14.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="292" cy="161.0" r="1.6" fill="#4ADE80"/>
+<circle cx="299" cy="161.0" r="1.6" fill="#475569"/>
+<circle cx="306" cy="161.0" r="1.6" fill="#4ADE80"/>
+<circle cx="313" cy="161.0" r="1.6" fill="#475569"/>
+<line x1="331" y1="158.0" x2="331" y2="164.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="335" y1="158.0" x2="335" y2="164.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="339" y1="158.0" x2="339" y2="164.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="284" y="172.0" width="60" height="14.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="292" cy="179.0" r="1.6" fill="#475569"/>
+<circle cx="299" cy="179.0" r="1.6" fill="#4ADE80"/>
+<circle cx="306" cy="179.0" r="1.6" fill="#475569"/>
+<circle cx="313" cy="179.0" r="1.6" fill="#4ADE80"/>
+<line x1="331" y1="176.0" x2="331" y2="182.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="335" y1="176.0" x2="335" y2="182.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="339" y1="176.0" x2="339" y2="182.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="284" y="190.0" width="60" height="14.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="292" cy="197.0" r="1.6" fill="#4ADE80"/>
+<circle cx="299" cy="197.0" r="1.6" fill="#475569"/>
+<circle cx="306" cy="197.0" r="1.6" fill="#4ADE80"/>
+<circle cx="313" cy="197.0" r="1.6" fill="#475569"/>
+<line x1="331" y1="194.0" x2="331" y2="200.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="335" y1="194.0" x2="335" y2="200.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="339" y1="194.0" x2="339" y2="200.0" stroke="#475569" stroke-width="1.2"/>
+<text x="314.0" y="230" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">coordinator</text>
+<path d="M162.0,320 L160.0,309 L169.0,315 L174.0,307 L179.0,315 L188.0,309 L186.0,320 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M136,336 v58 a38.0,11 0 0 0 76,0 v-58" fill="#181C23" stroke="#F5B731" stroke-width="1.8"/>
+<ellipse cx="174.0" cy="336" rx="38.0" ry="11" fill="#222731" stroke="#F5B731" stroke-width="1.8"/>
+<path d="M136,358.6 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M136,381.0 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="152" y1="351" x2="178" y2="351" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="152" y1="371" x2="188" y2="371" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="152" y1="391" x2="174" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="174.0" y="421" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">shard 1 (Ben $28)</text>
+<path d="M446.0,320 L444.0,309 L453.0,315 L458.0,307 L463.0,315 L472.0,309 L470.0,320 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M420,336 v58 a38.0,11 0 0 0 76,0 v-58" fill="#181C23" stroke="#FB7185" stroke-width="1.8"/>
+<ellipse cx="458.0" cy="336" rx="38.0" ry="11" fill="#222731" stroke="#FB7185" stroke-width="1.8"/>
+<path d="M420,358.6 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M420,381.0 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="436" y1="351" x2="462" y2="351" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="436" y1="371" x2="472" y2="371" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="436" y1="391" x2="458" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="458.0" y="421" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">shard 2 (Amy hold)</text>
+<line x1="278" y1="242" x2="212" y2="325" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<line x1="350" y1="242" x2="420" y2="325" stroke="#FB7185" stroke-width="1.8" marker-end="url(#arr-red)"/>
+<rect x="60.0" y="248.0" width="146.0" height="28.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="133.0" y="262.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F5B731" dominant-baseline="central">P1: lock + vote YES</text>
+<rect x="424.0" y="248.0" width="148.0" height="28.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="498.0" y="262.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FB7185" dominant-baseline="central">P1: vote NO (hold)</text>
+<rect x="112.9" y="468.0" width="410.1" height="38.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="318.0" y="487.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">Phase 2 → ABORT: Shard 1 discards change; Ben keeps $28</text>
+<rect x="612" y="86" width="540" height="480" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="626" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">when the coordinator crashes after Phase 1</text>
+<rect x="842" y="138" width="72" height="76" rx="7" fill="#181B21" stroke="#FB7185" stroke-width="1.8"/>
+<circle cx="905" cy="147" r="2.5" fill="#FB7185"/>
+<rect x="848" y="154.0" width="60" height="14.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="856" cy="161.0" r="1.6" fill="#FB7185"/>
+<circle cx="863" cy="161.0" r="1.6" fill="#FB7185"/>
+<circle cx="870" cy="161.0" r="1.6" fill="#FB7185"/>
+<circle cx="877" cy="161.0" r="1.6" fill="#FB7185"/>
+<line x1="895" y1="158.0" x2="895" y2="164.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="899" y1="158.0" x2="899" y2="164.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="903" y1="158.0" x2="903" y2="164.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="848" y="172.0" width="60" height="14.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="856" cy="179.0" r="1.6" fill="#FB7185"/>
+<circle cx="863" cy="179.0" r="1.6" fill="#FB7185"/>
+<circle cx="870" cy="179.0" r="1.6" fill="#FB7185"/>
+<circle cx="877" cy="179.0" r="1.6" fill="#FB7185"/>
+<line x1="895" y1="176.0" x2="895" y2="182.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="899" y1="176.0" x2="899" y2="182.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="903" y1="176.0" x2="903" y2="182.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="848" y="190.0" width="60" height="14.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="856" cy="197.0" r="1.6" fill="#FB7185"/>
+<circle cx="863" cy="197.0" r="1.6" fill="#FB7185"/>
+<circle cx="870" cy="197.0" r="1.6" fill="#FB7185"/>
+<circle cx="877" cy="197.0" r="1.6" fill="#FB7185"/>
+<line x1="895" y1="194.0" x2="895" y2="200.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="899" y1="194.0" x2="899" y2="200.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="903" y1="194.0" x2="903" y2="200.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="858" y1="158" x2="898" y2="198" stroke="#FB7185" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="898" y1="158" x2="858" y2="198" stroke="#FB7185" stroke-width="3.5" stroke-linecap="round"/>
+<text x="878.0" y="230" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">coordinator CRASHED!</text>
+<path d="M726.0,320 L724.0,309 L733.0,315 L738.0,307 L743.0,315 L752.0,309 L750.0,320 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M700,336 v58 a38.0,11 0 0 0 76,0 v-58" fill="#181C23" stroke="#F5B731" stroke-width="1.8"/>
+<ellipse cx="738.0" cy="336" rx="38.0" ry="11" fill="#222731" stroke="#F5B731" stroke-width="1.8"/>
+<path d="M700,358.6 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M700,381.0 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="716" y1="351" x2="742" y2="351" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="716" y1="371" x2="752" y2="371" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="716" y1="391" x2="738" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="738.0" y="421" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">shard 1 (LOCKED 🔒)</text>
+<path d="M1010.0,320 L1008.0,309 L1017.0,315 L1022.0,307 L1027.0,315 L1036.0,309 L1034.0,320 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M984,336 v58 a38.0,11 0 0 0 76,0 v-58" fill="#181C23" stroke="#F5B731" stroke-width="1.8"/>
+<ellipse cx="1022.0" cy="336" rx="38.0" ry="11" fill="#222731" stroke="#F5B731" stroke-width="1.8"/>
+<path d="M984,358.6 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M984,381.0 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="1000" y1="351" x2="1026" y2="351" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1000" y1="371" x2="1036" y2="371" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1000" y1="391" x2="1022" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1022.0" y="421" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">shard 2 (LOCKED 🔒)</text>
+<line x1="842" y1="242" x2="776" y2="325" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="914" y1="242" x2="984" y2="325" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="4 3"/>
+<rect x="624.0" y="248.0" width="146.0" height="28.0" rx="7" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="697.0" y="262.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F5B731" dominant-baseline="central">voted YES · commit?</text>
+<rect x="988.0" y="248.0" width="148.0" height="28.0" rx="7" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="1062.0" y="262.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F5B731" dominant-baseline="central">voted YES · abort?</text>
+<text x="882" y="462" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#FB7185" dominant-baseline="central">Neither shard can safely commit or abort alone!</text>
+<rect x="742.0" y="496.0" width="280.0" height="34.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="882.0" y="513.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">BLOCKING until coordinator recovers</text>
+</svg>

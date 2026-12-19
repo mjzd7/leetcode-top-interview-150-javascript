@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Split brain: a slow leader triggers a false 2-second timeout takeover, leaving two active leaders that let Amy withdraw $200 from $100">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Split brain <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">two leaders, one $100 balance</tspan></text>
+<rect x="48" y="86" width="355" height="210" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h335 a10,10 0 0 1 10,10 v24 h-355 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="97.80000000000001" y="91" width="255.39999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="101.80000000000001" y1="92" x2="349.2" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="225.5" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">naive failover · pseudocode</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">every 2 s:</tspan></text>
+<rect x="50" y="149.5" width="351" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="149.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">  if </tspan><tspan fill="#FB7185">no heartbeat for 2 s:</tspan></text>
+<rect x="50" y="172.5" width="351" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="172.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">    take over as leader!</tspan></text>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F1F5F9">withdraw(Amy, $100):</tspan></text>
+<text x="72" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="253" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  if </tspan><tspan fill="#2DD4BF">bal &gt;= $100: save on 3 of 5</tspan></text>
+<path d="M526.0,107 L524.0,96 L533.0,102 L538.0,94 L543.0,102 L552.0,96 L550.0,107 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M500,123 v58 a38.0,11 0 0 0 76,0 v-58" fill="#181C23" stroke="#FB7185" stroke-width="1.8"/>
+<ellipse cx="538.0" cy="123" rx="38.0" ry="11" fill="#222731" stroke="#FB7185" stroke-width="1.8"/>
+<path d="M500,145.6 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M500,168.0 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="516" y1="138" x2="542" y2="138" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="516" y1="158" x2="552" y2="158" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="516" y1="178" x2="538" y2="178" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="538.0" y="208" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">old leader (slow 3s)</text>
+<path d="M791.0,107 L789.0,96 L798.0,102 L803.0,94 L808.0,102 L817.0,96 L815.0,107 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M765,123 v58 a38.0,11 0 0 0 76,0 v-58" fill="#181C23" stroke="#F5B731" stroke-width="1.8"/>
+<ellipse cx="803.0" cy="123" rx="38.0" ry="11" fill="#222731" stroke="#F5B731" stroke-width="1.8"/>
+<path d="M765,145.6 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M765,168.0 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="781" y1="138" x2="807" y2="138" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="781" y1="158" x2="817" y2="158" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="781" y1="178" x2="803" y2="178" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="803.0" y="208" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">new leader</text>
+<circle cx="110" cy="367" r="11" fill="#FDE68A" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="100" y="379" width="20" height="22" rx="6" fill="#A78BFA"/>
+<line x1="105" y1="401" x2="105" y2="417" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<line x1="115" y1="401" x2="115" y2="417" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<text x="110" y="433" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Amy ($100)</text>
+<rect x="215.0" y="355.0" width="146.0" height="28.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="288.0" y="369.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185" dominant-baseline="central">phone: -$100 ✓</text>
+<rect x="215.0" y="398.0" width="146.0" height="28.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="288.0" y="412.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185" dominant-baseline="central">laptop: -$100 ✓</text>
+<path d="M490,376 v50 a34.0,11 0 0 0 68,0 v-50" fill="#181C23" stroke="#323844" stroke-width="1.8"/>
+<ellipse cx="524.0" cy="376" rx="34.0" ry="11" fill="#222731" stroke="#323844" stroke-width="1.8"/>
+<path d="M490,395.24 a34.0,8.25 0 0 0 68,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M490,415.4 a34.0,8.25 0 0 0 68,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="506" y1="391" x2="532" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="506" y1="411" x2="542" y2="411" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="506" y1="431" x2="528" y2="431" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="524.0" y="453" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">follower 1</text>
+<line x1="538" y1="226" x2="524" y2="365" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="803" y1="226" x2="524" y2="365" stroke="#F5B731" stroke-width="1.8" stroke-dasharray="4 3"/>
+<path d="M655,376 v50 a34.0,11 0 0 0 68,0 v-50" fill="#181C23" stroke="#323844" stroke-width="1.8"/>
+<ellipse cx="689.0" cy="376" rx="34.0" ry="11" fill="#222731" stroke="#323844" stroke-width="1.8"/>
+<path d="M655,395.24 a34.0,8.25 0 0 0 68,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M655,415.4 a34.0,8.25 0 0 0 68,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="671" y1="391" x2="697" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="671" y1="411" x2="707" y2="411" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="671" y1="431" x2="693" y2="431" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="689.0" y="453" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">follower 2</text>
+<line x1="538" y1="226" x2="689" y2="365" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="803" y1="226" x2="689" y2="365" stroke="#F5B731" stroke-width="1.8" stroke-dasharray="4 3"/>
+<path d="M820,376 v50 a34.0,11 0 0 0 68,0 v-50" fill="#181C23" stroke="#323844" stroke-width="1.8"/>
+<ellipse cx="854.0" cy="376" rx="34.0" ry="11" fill="#222731" stroke="#323844" stroke-width="1.8"/>
+<path d="M820,395.24 a34.0,8.25 0 0 0 68,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M820,415.4 a34.0,8.25 0 0 0 68,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="836" y1="391" x2="862" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="836" y1="411" x2="872" y2="411" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="836" y1="431" x2="858" y2="431" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="854.0" y="453" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">follower 3</text>
+<line x1="538" y1="226" x2="854" y2="365" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="803" y1="226" x2="854" y2="365" stroke="#F5B731" stroke-width="1.8" stroke-dasharray="4 3"/>
+<rect x="950" y="120" width="202" height="260" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="964" y="140" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">catastrophe</text>
+<text x="1051" y="185" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="34" font-weight="700" fill="#FB7185" dominant-baseline="central">$200</text>
+<text x="1051" y="224" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8" dominant-baseline="central">withdrawn from</text>
+<text x="1051" y="250" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="15" font-weight="700" fill="#F1F5F9" dominant-baseline="central">$100 balance</text>
+<rect x="978.0" y="300.0" width="146.0" height="36.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="1051.0" y="318.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#FB7185" dominant-baseline="central">SPLIT BRAIN</text>
+<text x="600" y="560" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F5B731" dominant-baseline="central">Followers cannot tell which leader is valid without numbered terms and majority votes (consensus).</text>
+</svg>

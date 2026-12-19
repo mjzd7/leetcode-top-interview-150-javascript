@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Why CI alone does not protect production: CI runs and fails red while GitHub Pages independently publishes broken main">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Why CI alone isn&#x27;t enough <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">a red test alerts you — it does not block publishing</tspan></text>
+<rect x="48.0" y="128.0" width="220.0" height="44.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="158.0" y="150.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#FB7185" dominant-baseline="central">push bug (+1) to main</text>
+<line x1="268" y1="142" x2="370" y2="120" stroke="#FB7185" stroke-width="1.8" marker-end="url(#arr-red)"/>
+<line x1="268" y1="158" x2="370" y2="330" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<rect x="370" y="86" width="420" height="130" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="384" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">Workflow 1 · CI (runs tests)</text>
+<text x="392" y="140" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#FB7185" dominant-baseline="central">✗ test failed: got &#x27;My keyboard&#x27; instead</text>
+<text x="392" y="178" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8" dominant-baseline="central">Told Sam about bug, did NOT block Pages!</text>
+<rect x="370" y="260" width="420" height="145" rx="10" fill="#18211C" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="384" y="280" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">Workflow 2 · GitHub Pages (Source: branch main)</text>
+<text x="392" y="314" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">✓ pages-build-deployment: succeeded!</text>
+<text x="392" y="352" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Runs completely side-by-side; ignores CI status!</text>
+<line x1="790" y1="332" x2="858" y2="332" stroke="#FB7185" stroke-width="1.8" marker-end="url(#arr-red)"/>
+<rect x="858" y="224" width="294" height="210" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="872" y="244" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">live production website</text>
+<text x="1005" y="300" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="18" font-weight="700" fill="#FB7185" dominant-baseline="central">No excuse found!</text>
+<rect x="890.0" y="354.0" width="230.0" height="38.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="1005.0" y="373.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">BUG WENT LIVE ANYWAY</text>
+<rect x="48" y="456" width="1104" height="110" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="600" y="494" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="15" font-weight="700" fill="#F5B731" dominant-baseline="central">The diagnosis: checking (test) and publishing (Pages) are disconnected.</text>
+<text x="600" y="532" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Fix: switch Pages source to &#x27;GitHub Actions&#x27;, and add a deploy job gated by needs: test.</text>
+</svg>

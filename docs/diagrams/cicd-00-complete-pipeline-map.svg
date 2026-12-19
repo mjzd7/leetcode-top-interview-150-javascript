@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Complete CI/CD architecture map from push to live: unit tests, GitHub Actions CI, gated CD deploy, pull requests with required checks, and rollbacks">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">CI/CD · from push to live <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">five building blocks organized into three defensive layers</tspan></text>
+<rect x="48" y="86" width="1104" height="175" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="62" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">Layer 1 · Catch bugs automatically (CI)</text>
+<rect x="72" y="128" width="490" height="112" rx="10" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="86" y="148" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">① unit tests · code that checks your code</text>
+<text x="92" y="178" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F5B731" dominant-baseline="central">assert.strictEqual(getExcuse(0), &quot;My cat...&quot;)</text>
+<text x="92" y="210" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#4ADE80" dominant-baseline="central">$ node --test  → catches bugs in milliseconds locally</text>
+<line x1="562" y1="184" x2="610" y2="184" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<rect x="610" y="128" width="520" height="112" rx="10" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="624" y="148" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">② CI (GitHub Actions) · every push tested automatically</text>
+<text x="630" y="178" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">on: push → fresh ubuntu-latest runner checks out &amp; tests</text>
+<text x="630" y="210" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8" dominant-baseline="central">Never forgets, runs 24/7 even at 2 AM</text>
+<rect x="48" y="282" width="1104" height="140" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="62" y="302" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">Layer 2 · Ship only what passed (CD)</text>
+<rect x="90.0" y="344.0" width="170.0" height="44.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="175.0" y="366.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">✓ test job</text>
+<line x1="260" y1="366" x2="396" y2="366" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<rect x="274.0" y="326.0" width="108.0" height="26.0" rx="7" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="328.0" y="339.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central">needs: test</text>
+<rect x="396.0" y="344.0" width="210.0" height="44.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="501.0" y="366.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">🚀 deploy job (Pages)</text>
+<line x1="606" y1="366" x2="700" y2="366" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+<rect x="700" y="324" width="424" height="80" rx="10" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="720" y="354" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Red test → deploy skipped (site stays on last green version)</text>
+<text x="720" y="384" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8" dominant-baseline="central">Only tested artifacts in public/ reach live visitors</text>
+<rect x="48" y="444" width="1104" height="152" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="62" y="464" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">Layer 3 · Keep shared main safe &amp; recover fast</text>
+<rect x="72" y="486" width="520" height="92" rx="10" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="86" y="506" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">④ pull requests + required checks</text>
+<text x="92" y="534" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Feature branch → PR runs test BEFORE merging into main</text>
+<text x="92" y="558" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8" dominant-baseline="central">Branch protection blocks broken code &amp; direct main pushes</text>
+<rect x="622" y="486" width="508" height="92" rx="10" fill="#141619" stroke="#FB923C" stroke-width="1.5"/>
+<text x="636" y="506" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB923C" dominant-baseline="central">⑤ rollbacks · git revert</text>
+<text x="642" y="534" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">When a bug escapes tests, click Revert → new commit undoes old</text>
+<text x="642" y="558" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8" dominant-baseline="central">Flows through test → deploy automatically to restore green site</text>
+</svg>

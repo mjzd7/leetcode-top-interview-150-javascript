@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Replacing manual file copies like index_final_v2.html and emailed files with one folder tracked by Git snapshot commits">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Version control <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">replacing &#x27;index_final_v2_FIXED.html&#x27; chaos with snapshots</tspan></text>
+<rect x="48" y="88" width="520" height="460" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="62" y="108" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">without Git · manual copies &amp; email chaos</text>
+<rect x="86.0" y="152.0" width="444.0" height="40.0" rx="7" fill="#141619" stroke="#94A3B8" stroke-width="1.5"/>
+<text x="308.0" y="172.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#94A3B8" dominant-baseline="central">index_final.html</text>
+<rect x="86.0" y="210.0" width="444.0" height="40.0" rx="7" fill="#141619" stroke="#94A3B8" stroke-width="1.5"/>
+<text x="308.0" y="230.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#94A3B8" dominant-baseline="central">index_final_v2.html</text>
+<rect x="86.0" y="268.0" width="444.0" height="40.0" rx="7" fill="#141619" stroke="#FB923C" stroke-width="1.5"/>
+<text x="308.0" y="288.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB923C" dominant-baseline="central">index_really_final.html</text>
+<rect x="86.0" y="326.0" width="444.0" height="40.0" rx="7" fill="#141619" stroke="#FB7185" stroke-width="1.5"/>
+<text x="308.0" y="346.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">index_final_FIXED.html</text>
+<rect x="86.0" y="384.0" width="444.0" height="40.0" rx="7" fill="#141619" stroke="#FB7185" stroke-width="1.5"/>
+<text x="308.0" y="404.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">index_final_MINE.html  (emailed by teammate!)</text>
+<text x="308" y="480" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#FB7185" dominant-baseline="central">Which copy is the real latest version?!</text>
+<rect x="604" y="88" width="548" height="460" rx="10" fill="#18211C" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="618" y="108" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">with Git · ONE clean folder + full history</text>
+<rect x="636" y="146" width="200" height="148" rx="10" fill="#141619" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="650" y="166" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2DD4BF" dominant-baseline="central">todo-app/</text>
+<rect x="664.0" y="212.0" width="144.0" height="38.0" rx="7" fill="#181C22" stroke="#F1F5F9" stroke-width="1.5"/>
+<text x="736.0" y="231.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central">index.html</text>
+<line x1="836" y1="220" x2="888" y2="220" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<rect x="888" y="146" width="234" height="316" rx="10" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="902" y="166" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">saved commits (.git/)</text>
+<rect x="908.0" y="200.0" width="194.0" height="48.0" rx="7" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="1005.0" y="224.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">[374b164]  Add task list</text>
+<line x1="1005" y1="248" x2="1005" y2="276" stroke="#F5B731" stroke-width="1.8"/>
+<rect x="908.0" y="276.0" width="194.0" height="48.0" rx="7" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="1005.0" y="300.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">[6554820]  Add styles</text>
+<line x1="1005" y1="324" x2="1005" y2="352" stroke="#F5B731" stroke-width="1.8"/>
+<rect x="908.0" y="352.0" width="194.0" height="48.0" rx="7" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="1005.0" y="376.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">[03b122d]  Add task form</text>
+<text x="878" y="500" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">Every commit holds: file snapshot + author + message + parent ID.</text>
+</svg>

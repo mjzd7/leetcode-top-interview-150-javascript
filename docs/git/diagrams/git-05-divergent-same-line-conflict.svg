@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Why a merge conflict happens: teammate changes h1 on main while feature/title edits the same h1 line and auto-merges style.css">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Merge conflict trigger <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">Git auto-merges different files, stops when both touch the same line</tspan></text>
+<rect x="48" y="86" width="530" height="186" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="62" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">teammate pushed on main (cdcf193)</text>
+<rect x="74.0" y="146.0" width="478.0" height="38.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="313.0" y="165.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#38BDF8" dominant-baseline="central">index.html:  &lt;h1&gt;Team To-Do&lt;/h1&gt;</text>
+<text x="74" y="218" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#94A3B8">We run git pull on main → main gets cdcf193.</text>
+<rect x="622" y="86" width="530" height="186" rx="10" fill="#181C22" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="636" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#A78BFA" dominant-baseline="central">your branch feature/title (ee8bd72)</text>
+<rect x="648.0" y="146.0" width="478.0" height="38.0" rx="7" fill="#141619" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="887.0" y="165.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#A78BFA" dominant-baseline="central">index.html:  &lt;h1&gt;My Tasks&lt;/h1&gt;   (+ teal style.css)</text>
+<text x="648" y="218" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#94A3B8">Neither knew about the other&#x27;s heading edit!</text>
+<rect x="48" y="304" width="530" height="260" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,314 a10,10 0 0 1 10,-10 h510 a10,10 0 0 1 10,10 v24 h-530 z" fill="#22262E"/>
+<circle cx="64" cy="321" r="4.5" fill="#475569"/>
+<circle cx="78" cy="321" r="4.5" fill="#475569"/>
+<circle cx="92" cy="321" r="4.5" fill="#475569"/>
+<rect x="140.20000000000002" y="309" width="345.59999999999997" height="29" rx="5" fill="#181B20"/>
+<line x1="144.20000000000002" y1="310" x2="481.79999999999995" y2="310" stroke="#F5B731" stroke-width="2"/>
+<text x="313.0" y="324" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">$ git merge feature/title → git status</text>
+<text x="72" y="356" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="356" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">Auto-merging style.css</tspan><tspan fill="#64748B">   # different file: succeeded!</tspan></text>
+<rect x="50" y="367.5" width="526" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="367.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="379" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="379" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">CONFLICT (content): Merge conflict in index.html</tspan></text>
+<text x="72" y="402" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="402" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<text x="72" y="425" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="425" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">Changes to be committed:</tspan></text>
+<text x="72" y="448" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="448" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">  modified: style.css</tspan><tspan fill="#64748B">      ← already staged safely</tspan></text>
+<text x="72" y="471" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="471" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">Unmerged paths:</tspan></text>
+<rect x="50" y="482.5" width="526" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="482.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="494" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="494" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">  both modified: index.html</tspan><tspan fill="#64748B">  ← waiting on you!</tspan></text>
+<rect x="622" y="304" width="530" height="260" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="636" y="324" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">nothing is broken — Git is asking YOU</text>
+<text x="648" y="370" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#4ADE80">• style.css: only one branch modified it → merged silently!</text>
+<text x="648" y="408" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#FB7185">• index.html: BOTH edited line 1 → Git refuses to guess!</text>
+<rect x="648.0" y="456.0" width="478.0" height="38.0" rx="7" fill="#141619" stroke="#FB923C" stroke-width="1.5"/>
+<text x="887.0" y="475.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB923C" dominant-baseline="central">Want out cleanly?   $ git merge --abort</text>
+<text x="887" y="528" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8">Abort restores working tree &amp; staging area to pre-merge state.</text>
+</svg>

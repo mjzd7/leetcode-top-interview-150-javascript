@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Why replicas need a single leader: concurrent $100 and $50 spends must execute in one agreed order across all copies">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Replicas <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">three copies, one leader (single order)</tspan></text>
+<rect x="48" y="92" width="532" height="480" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="62" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">without a leader · divergent orders!</text>
+<rect x="116.0" y="146.0" width="180.0" height="30.0" rx="7" fill="#1F242D" stroke="#323844" stroke-width="1.5"/>
+<text x="206.0" y="161.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9" dominant-baseline="central">Amy starts with $112</text>
+<rect x="72.0" y="200.0" width="120.0" height="28.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="132.0" y="214.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5B731" dominant-baseline="central">tx A: -$100</text>
+<rect x="210.0" y="200.0" width="120.0" height="28.0" rx="7" fill="#192128" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="270.0" y="214.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" dominant-baseline="central">tx B: -$50</text>
+<path d="M96,316 v64 a41.0,11 0 0 0 82,0 v-64" fill="#181C23" stroke="#FB7185" stroke-width="1.8"/>
+<ellipse cx="137.0" cy="316" rx="41.0" ry="11" fill="#222731" stroke="#FB7185" stroke-width="1.8"/>
+<path d="M96,341.12 a41.0,8.25 0 0 0 82,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M96,365.2 a41.0,8.25 0 0 0 82,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="112" y1="331" x2="138" y2="331" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="112" y1="351" x2="148" y2="351" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="112" y1="371" x2="134" y2="371" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="137.0" y="407" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">copy 1</text>
+<rect x="71.6" y="424.0" width="154.7" height="56.0" rx="7" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="149.0" y="445.595" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central"><tspan x="149.0" dy="0">1st: -$100 ✓</tspan><tspan x="149.0" dy="13.44">2nd: -$50 ✗ (bal $12)</tspan></text>
+<path d="M330,316 v64 a41.0,11 0 0 0 82,0 v-64" fill="#181C23" stroke="#FB7185" stroke-width="1.8"/>
+<ellipse cx="371.0" cy="316" rx="41.0" ry="11" fill="#222731" stroke="#FB7185" stroke-width="1.8"/>
+<path d="M330,341.12 a41.0,8.25 0 0 0 82,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M330,365.2 a41.0,8.25 0 0 0 82,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="346" y1="331" x2="372" y2="331" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="346" y1="351" x2="382" y2="351" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="346" y1="371" x2="368" y2="371" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="371.0" y="407" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">copy 2</text>
+<rect x="302.4" y="424.0" width="161.2" height="56.0" rx="7" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="383.0" y="445.595" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F1F5F9" dominant-baseline="central"><tspan x="383.0" dy="0">1st: -$50 ✓</tspan><tspan x="383.0" dy="13.44">2nd: -$100 ✗ (bal $62)</tspan></text>
+<text x="314" y="524" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#FB7185" dominant-baseline="central">copies disagree forever ($12 vs $62)!</text>
+<rect x="620" y="92" width="532" height="480" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="634" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">with one leader · identical order</text>
+<path d="M874.0,160 L872.0,149 L881.0,155 L886.0,147 L891.0,155 L900.0,149 L898.0,160 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M842,176 v68 a44.0,11 0 0 0 88,0 v-68" fill="#181C23" stroke="#F5B731" stroke-width="1.8"/>
+<ellipse cx="886.0" cy="176" rx="44.0" ry="11" fill="#222731" stroke="#F5B731" stroke-width="1.8"/>
+<path d="M842,202.8 a44.0,8.25 0 0 0 88,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M842,228.0 a44.0,8.25 0 0 0 88,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="858" y1="191" x2="884" y2="191" stroke="#F5B731" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="858" y1="211" x2="894" y2="211" stroke="#F5B731" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="858" y1="231" x2="880" y2="231" stroke="#F5B731" stroke-width="2.2" stroke-linecap="round"/>
+<text x="886.0" y="271" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">leader</text>
+<rect x="952.0" y="180.0" width="164.0" height="46.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="1034.0" y="196.29" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central"><tspan x="1034.0" dy="0">order:</tspan><tspan x="1034.0" dy="14.08">1) -$100  2) -$50 ✗</tspan></text>
+<path d="M710,356 v62 a40.0,11 0 0 0 80,0 v-62" fill="#181C23" stroke="#2DD4BF" stroke-width="1.8"/>
+<ellipse cx="750.0" cy="356" rx="40.0" ry="11" fill="#222731" stroke="#2DD4BF" stroke-width="1.8"/>
+<path d="M710,380.28 a40.0,8.25 0 0 0 80,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M710,403.8 a40.0,8.25 0 0 0 80,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="726" y1="371" x2="752" y2="371" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="726" y1="391" x2="762" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="726" y1="411" x2="748" y2="411" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="750.0" y="445" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">follower 1</text>
+<path d="M980,356 v62 a40.0,11 0 0 0 80,0 v-62" fill="#181C23" stroke="#2DD4BF" stroke-width="1.8"/>
+<ellipse cx="1020.0" cy="356" rx="40.0" ry="11" fill="#222731" stroke="#2DD4BF" stroke-width="1.8"/>
+<path d="M980,380.28 a40.0,8.25 0 0 0 80,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M980,403.8 a40.0,8.25 0 0 0 80,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="996" y1="371" x2="1022" y2="371" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="996" y1="391" x2="1032" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="996" y1="411" x2="1018" y2="411" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1020.0" y="445" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">follower 2</text>
+<line x1="862" y1="255" x2="764" y2="345" stroke="#2DD4BF" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-cyan)"/>
+<line x1="910" y1="255" x2="1010" y2="345" stroke="#2DD4BF" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-cyan)"/>
+<rect x="694.0" y="468.0" width="120.0" height="30.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="754.0" y="483.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">bal: $12 ✓</text>
+<rect x="964.0" y="468.0" width="120.0" height="30.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="1024.0" y="483.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">bal: $12 ✓</text>
+<text x="886" y="524" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">followers apply leader&#x27;s stream in exact order</text>
+</svg>

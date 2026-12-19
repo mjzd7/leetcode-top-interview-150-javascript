@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Saga pattern: run local steps on each shard with zero locks, and run compensating actions to undo earlier steps if a later step fails">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Saga <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">step by step, undo on failure (no locks)</tspan></text>
+<rect x="564" y="96" width="72" height="76" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="627" cy="105" r="2.5" fill="#4ADE80"/>
+<rect x="570" y="112.0" width="60" height="14.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="578" cy="119.0" r="1.6" fill="#4ADE80"/>
+<circle cx="585" cy="119.0" r="1.6" fill="#475569"/>
+<circle cx="592" cy="119.0" r="1.6" fill="#4ADE80"/>
+<circle cx="599" cy="119.0" r="1.6" fill="#475569"/>
+<line x1="617" y1="116.0" x2="617" y2="122.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="621" y1="116.0" x2="621" y2="122.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="625" y1="116.0" x2="625" y2="122.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="570" y="130.0" width="60" height="14.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="578" cy="137.0" r="1.6" fill="#475569"/>
+<circle cx="585" cy="137.0" r="1.6" fill="#4ADE80"/>
+<circle cx="592" cy="137.0" r="1.6" fill="#475569"/>
+<circle cx="599" cy="137.0" r="1.6" fill="#4ADE80"/>
+<line x1="617" y1="134.0" x2="617" y2="140.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="621" y1="134.0" x2="621" y2="140.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="625" y1="134.0" x2="625" y2="140.0" stroke="#475569" stroke-width="1.2"/>
+<rect x="570" y="148.0" width="60" height="14.0" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="578" cy="155.0" r="1.6" fill="#4ADE80"/>
+<circle cx="585" cy="155.0" r="1.6" fill="#475569"/>
+<circle cx="592" cy="155.0" r="1.6" fill="#4ADE80"/>
+<circle cx="599" cy="155.0" r="1.6" fill="#475569"/>
+<line x1="617" y1="152.0" x2="617" y2="158.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="621" y1="152.0" x2="621" y2="158.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="625" y1="152.0" x2="625" y2="158.0" stroke="#475569" stroke-width="1.2"/>
+<text x="600.0" y="188" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">saga coordinator</text>
+<rect x="64" y="218" width="320" height="130" rx="10" fill="#18221D" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="78" y="238" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">① take $12 from Ben</text>
+<text x="224" y="276" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9"><tspan x="224" dy="0">Shard 1 commits immediately</tspan><tspan x="224" dy="16.0">Ben: $28 → $16 (no lock)</tspan></text>
+<rect x="440" y="218" width="320" height="130" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="454" y="238" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">② add $12 to Amy (FAILS)</text>
+<text x="600" y="276" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#FB7185"><tspan x="600" dy="0">Shard 2 rejects (on hold)</tspan><tspan x="600" dy="16.0">no accounts locked!</tspan></text>
+<rect x="816" y="218" width="320" height="130" rx="10" fill="#241E14" stroke="#F5B731" stroke-width="1.5"/>
+<text x="830" y="238" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">③ compensating step (UNDO)</text>
+<text x="976" y="276" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F5B731"><tspan x="976" dy="0">give Ben his $12 back on Shard 1</tspan><tspan x="976" dy="16.0">Ben: $16 → $28 ✓</tspan></text>
+<line x1="384" y1="283" x2="440" y2="283" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#arr-muted)"/>
+<line x1="760" y1="283" x2="816" y2="283" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<rect x="64" y="392" width="530" height="160" rx="10" fill="#181C22" stroke="#FB923C" stroke-width="1.5"/>
+<text x="78" y="412" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB923C" dominant-baseline="central">Saga trade-off: temporary in-between state</text>
+<text x="86" y="448" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#4ADE80" dominant-baseline="central">• Zero locks: other payments never block if coordinator pauses</text>
+<text x="86" y="482" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#FB923C" dominant-baseline="central">• Downside: briefly, Ben sees $16 while Amy is still at $100</text>
+<text x="86" y="516" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8" dominant-baseline="central">  (lack of isolation — compensating step restores invariant)</text>
+<rect x="626" y="392" width="510" height="160" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="650" y="434" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="18" font-weight="700" fill="#0F172A">SAGAS</text>
+<text x="650" y="466" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#475569">Hector Garcia-Molina &amp; Kenneth Salem (Princeton, 1987)</text>
+<text x="650" y="506" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#92400E"><tspan x="650" dy="0">Long-lived transactions decomposed into sub-transactions,</tspan><tspan x="650" dy="15.36">each paired with a semantic compensating action.</tspan></text>
+</svg>

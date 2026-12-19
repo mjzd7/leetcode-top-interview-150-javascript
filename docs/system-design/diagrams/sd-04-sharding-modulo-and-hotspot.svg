@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Sharding by group % 4 scales writes across 4 primaries; splitting hot key group 6 by member % 4 fixes hotspots">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Sharding &amp; Hot spot <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">shard = group % 4 &amp; splitting a hot key</tspan></text>
+<rect x="48" y="86" width="365" height="345" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h345 a10,10 0 0 1 10,10 v24 h-365 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="135.60000000000002" y="91" width="189.79999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="139.60000000000002" y1="92" x2="321.4" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="230.5" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">server · pseudocode</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F5B731">POST /votes (ticket):</tspan></text>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  user = </tspan><tspan fill="#38BDF8">sessions[ticket]</tspan></text>
+<rect x="50" y="172.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="172.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  shard = </tspan><tspan fill="#60A5FA">shards[group % 4]</tspan></text>
+<rect x="50" y="195.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="195.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">  if </tspan><tspan fill="#F5B731">group is 6:</tspan></text>
+<rect x="50" y="218.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="218.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">    shard = </tspan><tspan fill="#4ADE80">shards[member % 4]</tspan></text>
+<text x="72" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="253" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  save </tspan><tspan fill="#94A3B8">the vote in </tspan><tspan fill="#2DD4BF">shard</tspan></text>
+<text x="72" y="276" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="276" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">  delete </tspan><tspan fill="#F5B731">the cached count</tspan></text>
+<text x="72" y="299" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">8</text>
+<text x="82" y="299" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">  reply </tspan><tspan fill="#4ADE80">200 OK</tspan></text>
+<text x="72" y="322" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">9</text>
+<text x="82" y="322" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<text x="72" y="345" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">10</text>
+<text x="82" y="345" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F1F5F9">GET /results: ...</tspan></text>
+<rect x="460" y="118" width="224" height="120" rx="10" fill="#191C22" stroke="#F1F5F9" stroke-width="1.5"/>
+<text x="474" y="138" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">shard router</text>
+<text x="476" y="170" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#60A5FA">shard = group % 4</text>
+<text x="476" y="194" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#FB7185">6 % 4 = 2  (hotspot!)</text>
+<text x="476" y="218" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731">group 6: member % 4</text>
+<rect x="740.0" y="162.0" width="170.0" height="30.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="825.0" y="177.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731" dominant-baseline="central">splitting a hot key</text>
+<line x1="413" y1="185" x2="460" y2="185" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<path d="M525.0,360 L523.0,349 L532.0,355 L537.0,347 L542.0,355 L551.0,349 L549.0,360 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M500,376 v58 a37.0,11 0 0 0 74,0 v-58" fill="#181C23" stroke="#2DD4BF" stroke-width="1.8"/>
+<ellipse cx="537.0" cy="376" rx="37.0" ry="11" fill="#222731" stroke="#2DD4BF" stroke-width="1.8"/>
+<path d="M500,398.6 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M500,421.0 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="516" y1="391" x2="542" y2="391" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="516" y1="411" x2="552" y2="411" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="516" y1="431" x2="538" y2="431" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="537.0" y="461" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">shard 0</text>
+<path d="M552,387 v36 a24.0,11 0 0 0 48,0 v-36" fill="#181C23" stroke="#475569" stroke-width="1.8"/>
+<ellipse cx="576.0" cy="387" rx="24.0" ry="11" fill="#222731" stroke="#475569" stroke-width="1.8"/>
+<path d="M552,400.36 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M552,416.6 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="568" y1="402" x2="594" y2="402" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="568" y1="422" x2="604" y2="422" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="568" y1="442" x2="590" y2="442" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="572" y1="238" x2="537" y2="365" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<circle cx="554.5" cy="301.5" r="3.2" fill="#F5B731"/>
+<rect x="510" y="476" width="56" height="8" rx="4" fill="#272C35"/>
+<rect x="510" y="476" width="28" height="8" rx="4" fill="#2DD4BF"/>
+<path d="M690.0,360 L688.0,349 L697.0,355 L702.0,347 L707.0,355 L716.0,349 L714.0,360 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M665,376 v58 a37.0,11 0 0 0 74,0 v-58" fill="#181C23" stroke="#60A5FA" stroke-width="1.8"/>
+<ellipse cx="702.0" cy="376" rx="37.0" ry="11" fill="#222731" stroke="#60A5FA" stroke-width="1.8"/>
+<path d="M665,398.6 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M665,421.0 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="681" y1="391" x2="707" y2="391" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="681" y1="411" x2="717" y2="411" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="681" y1="431" x2="703" y2="431" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+<text x="702.0" y="461" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">shard 1</text>
+<path d="M717,387 v36 a24.0,11 0 0 0 48,0 v-36" fill="#181C23" stroke="#475569" stroke-width="1.8"/>
+<ellipse cx="741.0" cy="387" rx="24.0" ry="11" fill="#222731" stroke="#475569" stroke-width="1.8"/>
+<path d="M717,400.36 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M717,416.6 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="733" y1="402" x2="759" y2="402" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="733" y1="422" x2="769" y2="422" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="733" y1="442" x2="755" y2="442" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="572" y1="238" x2="702" y2="365" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<circle cx="637.0" cy="301.5" r="3.2" fill="#F5B731"/>
+<rect x="675" y="476" width="56" height="8" rx="4" fill="#272C35"/>
+<rect x="675" y="476" width="28" height="8" rx="4" fill="#60A5FA"/>
+<path d="M855.0,360 L853.0,349 L862.0,355 L867.0,347 L872.0,355 L881.0,349 L879.0,360 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M830,376 v58 a37.0,11 0 0 0 74,0 v-58" fill="#181C23" stroke="#A78BFA" stroke-width="1.8"/>
+<ellipse cx="867.0" cy="376" rx="37.0" ry="11" fill="#222731" stroke="#A78BFA" stroke-width="1.8"/>
+<path d="M830,398.6 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M830,421.0 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="846" y1="391" x2="872" y2="391" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="846" y1="411" x2="882" y2="411" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="846" y1="431" x2="868" y2="431" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<text x="867.0" y="461" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">shard 2</text>
+<path d="M882,387 v36 a24.0,11 0 0 0 48,0 v-36" fill="#181C23" stroke="#475569" stroke-width="1.8"/>
+<ellipse cx="906.0" cy="387" rx="24.0" ry="11" fill="#222731" stroke="#475569" stroke-width="1.8"/>
+<path d="M882,400.36 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M882,416.6 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="898" y1="402" x2="924" y2="402" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="898" y1="422" x2="934" y2="422" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="898" y1="442" x2="920" y2="442" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="572" y1="238" x2="867" y2="365" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<circle cx="719.5" cy="301.5" r="3.2" fill="#F5B731"/>
+<rect x="840" y="476" width="56" height="8" rx="4" fill="#272C35"/>
+<rect x="840" y="476" width="28" height="8" rx="4" fill="#A78BFA"/>
+<path d="M1020.0,360 L1018.0,349 L1027.0,355 L1032.0,347 L1037.0,355 L1046.0,349 L1044.0,360 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M995,376 v58 a37.0,11 0 0 0 74,0 v-58" fill="#181C23" stroke="#FB7185" stroke-width="1.8"/>
+<ellipse cx="1032.0" cy="376" rx="37.0" ry="11" fill="#222731" stroke="#FB7185" stroke-width="1.8"/>
+<path d="M995,398.6 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M995,421.0 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="1011" y1="391" x2="1037" y2="391" stroke="#FB7185" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1011" y1="411" x2="1047" y2="411" stroke="#FB7185" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1011" y1="431" x2="1033" y2="431" stroke="#FB7185" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1032.0" y="461" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">shard 3</text>
+<path d="M1047,387 v36 a24.0,11 0 0 0 48,0 v-36" fill="#181C23" stroke="#475569" stroke-width="1.8"/>
+<ellipse cx="1071.0" cy="387" rx="24.0" ry="11" fill="#222731" stroke="#475569" stroke-width="1.8"/>
+<path d="M1047,400.36 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M1047,416.6 a24.0,8.25 0 0 0 48,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="1063" y1="402" x2="1089" y2="402" stroke="#FB7185" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1063" y1="422" x2="1099" y2="422" stroke="#FB7185" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1063" y1="442" x2="1085" y2="442" stroke="#FB7185" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="572" y1="238" x2="1032" y2="365" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<circle cx="802.0" cy="301.5" r="3.2" fill="#F5B731"/>
+<rect x="1005" y="476" width="56" height="8" rx="4" fill="#272C35"/>
+<rect x="1005" y="476" width="28" height="8" rx="4" fill="#FB7185"/>
+<rect x="90.0" y="466.0" width="178.0" height="30.0" rx="7" fill="#25203A" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="179.0" y="481.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#A78BFA" dominant-baseline="central">group 6 · 200,000</text>
+<circle cx="149" cy="529" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M141,542 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="204" cy="589" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M196,602 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="157" cy="541" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M149,554 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="151" cy="594" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M143,607 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="194" cy="566" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M186,579 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="161" cy="540" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M153,553 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="153" cy="563" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M145,576 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="155" cy="529" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M147,542 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="212" cy="537" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M204,550 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="160" cy="516" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M152,529 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="187" cy="543" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M179,556 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="143" cy="525" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M135,538 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="188" cy="553" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M180,566 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="151" cy="535" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M143,548 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="199" cy="579" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M191,592 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="169" cy="591" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M161,604 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="164" cy="570" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M156,583 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="151" cy="538" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M143,551 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="136" cy="549" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M128,562 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="168" cy="523" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M160,536 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="201" cy="581" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M193,594 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="170" cy="528" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M162,541 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="208" cy="566" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M200,579 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="156" cy="538" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M148,551 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="182" cy="521" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M174,534 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="139" cy="567" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M131,580 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="197" cy="560" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M189,573 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="155" cy="561" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M147,574 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="490" y="520" width="620" height="86" rx="10" fill="#191C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="510" y="552" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F5B731">Hotspot trade-off:</text>
+<text x="650" y="552" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9">normal groups hit 1 shard (200 ms); group 6 writes spread across all 4</text>
+<text x="510" y="582" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#38BDF8">Counting group 6 sums all 4 shards and stores the total in Redis cache.</text>
+</svg>

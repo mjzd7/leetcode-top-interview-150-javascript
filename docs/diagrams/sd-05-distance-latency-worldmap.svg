@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Speed of light across oceans: New York to Europe is ~150 ms per round trip; 50 previews from Tokyo take 12 seconds">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Distance <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">every trip costs time</tspan></text>
+<rect x="48" y="86" width="1104" height="340" rx="10" fill="#171A20" stroke="#262B34" stroke-width="1.2"/>
+<polygon points="114.2,160.8 313.0,140.4 357.1,181.2 290.9,235.6 224.6,262.8 158.4,228.8" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="290.9,276.4 379.2,283.2 412.3,330.8 335.0,385.2 279.8,344.4" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="522.7,154.0 655.2,140.4 688.3,194.8 577.9,208.4 522.7,181.2" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="533.8,222.0 666.2,222.0 710.4,283.2 633.1,344.4 555.8,296.8" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="688.3,147.2 997.4,147.2 1063.7,215.2 953.3,269.6 798.7,256.0 710.4,201.6" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="909.1,310.4 1041.6,310.4 1052.6,358.0 931.2,364.8" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<circle cx="265" cy="205" r="8" fill="#F5B731" stroke="#141619" stroke-width="2"/>
+<text x="265" y="189" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#F1F5F9">New York (Origin)</text>
+<circle cx="555" cy="175" r="8" fill="#38BDF8" stroke="#141619" stroke-width="2"/>
+<text x="555" y="159" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#F1F5F9">London</text>
+<circle cx="995" cy="225" r="8" fill="#FB7185" stroke="#141619" stroke-width="2"/>
+<text x="995" y="209" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#F1F5F9">Tokyo</text>
+<path d="M265,205 Q410.0,135.0 555,175" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="5 4"/>
+<rect x="355.0" y="126.0" width="110.0" height="26.0" rx="7" fill="#191C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="410.0" y="139.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" dominant-baseline="central">~150 ms RTT</text>
+<path d="M265,205 Q630.0,120.0 995,225" fill="none" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="6 4"/>
+<rect x="650.0" y="98.0" width="200.0" height="28.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="750.0" y="112.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB7185" dominant-baseline="central">50 previews × ocean trip</text>
+<circle cx="995" cy="345" r="42" fill="#171A20" stroke="#2D333F" stroke-width="2"/>
+<circle cx="995" cy="345" r="36" fill="none" stroke="#282D38" stroke-width="5"/>
+<circle cx="995" cy="345" r="36" fill="none" stroke="#FB7185" stroke-width="5" stroke-dasharray="208.1 226.2" stroke-linecap="round" transform="rotate(135 995 345)"/>
+<text x="995" y="345" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#F1F5F9" dominant-baseline="central">12 s</text>
+<text x="995" y="402" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F5B731" dominant-baseline="central">Tokyo page load</text>
+<rect x="48" y="456" width="740" height="148" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="68" y="488" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#0F172A">Approximate timing for various operations on a typical PC:</text>
+<text x="68" y="520" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#334155">read 1 MB sequentially from disk        20,000,000 ns (20 ms)</text>
+<rect x="64" y="532" width="706" height="28" rx="4" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+<text x="68" y="551" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#92400E">send packet US to Europe and back      150 ms = 150,000,000 ns</text>
+<text x="68" y="586" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#64748B">Peter Norvig · Teach Yourself Programming in Ten Years</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="The four places your work lives in Git: Working Tree, Staging Area, Local Commits (.git), and GitHub remote">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Where your work goes <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">four places + commands that move snapshots vs read-only inspection</tspan></text>
+<rect x="48" y="88" width="760" height="370" rx="10" fill="#181C22" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="62" y="108" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2DD4BF" dominant-baseline="central">your laptop · offline works 100%</text>
+<rect x="74" y="144" width="206" height="220" rx="10" fill="#141619" stroke="#FB7185" stroke-width="1.5"/>
+<text x="88" y="164" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">working tree</text>
+<text x="177" y="240" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9"><tspan x="177" dy="0">files you actually edit</tspan><tspan x="177" dy="15.36">(red = modified/untracked)</tspan></text>
+<rect x="326" y="144" width="206" height="220" rx="10" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="340" y="164" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">staging area</text>
+<text x="429" y="240" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9"><tspan x="429" dy="0">the snapshot tray</tspan><tspan x="429" dy="15.36">(green = staged ready)</tspan></text>
+<rect x="578" y="144" width="206" height="220" rx="10" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="592" y="164" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">commits (.git)</text>
+<text x="681" y="240" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9"><tspan x="681" dy="0">immutable history graph</tspan><tspan x="681" dy="15.36">+ branch / HEAD pins</tspan></text>
+<line x1="280" y1="254" x2="326" y2="254" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<text x="303" y="224" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731">add</text>
+<line x1="532" y1="254" x2="578" y2="254" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<text x="555" y="224" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80">commit</text>
+<rect x="94.0" y="396.0" width="668.0" height="40.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="428.0" y="416.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" dominant-baseline="central">Read-only inspection commands (change NOTHING):   git status   ·   git log   ·   git branch</text>
+<rect x="882" y="88" width="270" height="370" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="896" y="108" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">remote · GitHub (origin)</text>
+<text x="1017" y="210" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="20" font-weight="700" fill="#F1F5F9" dominant-baseline="central">GitHub Cloud</text>
+<text x="1017" y="252" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#94A3B8"><tspan x="1017" dy="0">shared team commits,</tspan><tspan x="1017" dy="16.0">branches, diffs &amp; PRs</tspan></text>
+<rect x="918.0" y="396.0" width="198.0" height="40.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="1017.0" y="416.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" dominant-baseline="central">git remote add origin</text>
+<line x1="808" y1="196" x2="882" y2="196" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<text x="845" y="174" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5B731">push</text>
+<line x1="882" y1="266" x2="808" y2="266" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+<text x="845" y="244" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">pull</text>
+<line x1="882" y1="336" x2="808" y2="336" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<text x="845" y="314" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80">clone</text>
+<text x="600" y="520" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F5B731" dominant-baseline="central">Every Git command does one of two things: moves snapshots between these 4 places, or moves a branch / HEAD label.</text>
+</svg>

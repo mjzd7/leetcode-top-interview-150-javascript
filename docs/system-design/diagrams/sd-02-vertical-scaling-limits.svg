@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Three limits of vertical scaling: exponential cost, hardware ceiling, and single point of failure">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Scale up <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">a bigger machine hits three limits</tspan></text>
+<rect x="48" y="86" width="365" height="240" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h345 a10,10 0 0 1 10,10 v24 h-365 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="135.60000000000002" y="91" width="189.79999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="139.60000000000002" y1="92" x2="321.4" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="230.5" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">server · pseudocode</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F1F5F9">GET /restaurants: ...</tspan></text>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<rect x="50" y="172.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="172.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F5B731">POST /votes:</tspan></text>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  save </tspan><tspan fill="#94A3B8">the vote in </tspan><tspan fill="#2DD4BF">database</tspan></text>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">  reply </tspan><tspan fill="#4ADE80">200 OK</tspan></text>
+<text x="72" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="253" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<text x="72" y="276" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="276" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F1F5F9">GET /results: ...</tspan></text>
+<rect x="440.0" y="148.0" width="128.0" height="30.0" rx="7" fill="#1D222B" stroke="#323844" stroke-width="1.5"/>
+<text x="504.0" y="163.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F1F5F9" dominant-baseline="central">100,000 users</text>
+<circle cx="498" cy="316" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M490,329 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="526" cy="295" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M518,308 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="474" cy="301" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M466,314 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="507" cy="265" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M499,278 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="473" cy="324" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M465,337 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="465" cy="277" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M457,290 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="500" cy="278" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M492,291 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="503" cy="346" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M495,359 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="468" cy="342" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M460,355 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="472" cy="280" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M464,293 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="498" cy="282" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M490,295 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="491" cy="317" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M483,330 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="473" cy="341" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M465,354 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="516" cy="281" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M508,294 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="471" cy="267" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M463,280 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="486" cy="304" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M478,317 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="496" cy="308" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M488,321 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="504" cy="275" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M496,288 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="516" cy="274" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M508,287 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="466" cy="305" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M458,318 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="504" cy="312" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M496,325 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="531" cy="347" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M523,360 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="532" cy="343" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M524,356 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="543" cy="345" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M535,358 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="496" cy="338" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M488,351 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="471" cy="326" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M463,339 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="511" cy="289" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M503,302 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="508" cy="282" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M500,295 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="544" cy="265" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M536,278 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="495" cy="326" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M487,339 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="543" cy="317" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M535,330 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="501" cy="289" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M493,302 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="517" cy="312" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M509,325 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="512" cy="281" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M504,294 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="538" cy="321" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M530,334 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="534" cy="274" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M526,287 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="535" cy="312" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M527,325 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="471" cy="328" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M463,341 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="542" cy="266" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M534,279 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="543" cy="332" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M535,345 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="544" cy="329" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M536,342 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="500" cy="303" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M492,316 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="502" cy="284" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M494,297 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="487" cy="264" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M479,277 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="543" cy="298" r="5.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M535,311 a8,7 0 0 1 16,0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+<text x="504" y="369" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">users</text>
+<line x1="650" y1="140" x2="835" y2="140" stroke="#FB7185" stroke-width="2.5"/>
+<line x1="656" y1="140" x2="666" y2="120" stroke="#FB7185" stroke-width="1.4"/>
+<line x1="672" y1="140" x2="682" y2="120" stroke="#FB7185" stroke-width="1.4"/>
+<line x1="688" y1="140" x2="698" y2="120" stroke="#FB7185" stroke-width="1.4"/>
+<line x1="704" y1="140" x2="714" y2="120" stroke="#FB7185" stroke-width="1.4"/>
+<line x1="720" y1="140" x2="730" y2="120" stroke="#FB7185" stroke-width="1.4"/>
+<line x1="736" y1="140" x2="746" y2="120" stroke="#FB7185" stroke-width="1.4"/>
+<line x1="752" y1="140" x2="762" y2="120" stroke="#FB7185" stroke-width="1.4"/>
+<line x1="768" y1="140" x2="778" y2="120" stroke="#FB7185" stroke-width="1.4"/>
+<line x1="784" y1="140" x2="794" y2="120" stroke="#FB7185" stroke-width="1.4"/>
+<line x1="800" y1="140" x2="810" y2="120" stroke="#FB7185" stroke-width="1.4"/>
+<line x1="816" y1="140" x2="826" y2="120" stroke="#FB7185" stroke-width="1.4"/>
+<rect x="598.0" y="126.0" width="26.0" height="26.0" rx="13" fill="#1D222B" stroke="#F1F5F9" stroke-width="1.5"/>
+<text x="611.0" y="139.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9" dominant-baseline="central">2</text>
+<text x="565" y="144" text-anchor="end" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="500" fill="#F1F5F9">ceiling</text>
+<rect x="668" y="175" width="156" height="195" rx="7" fill="#181B21" stroke="#F1F5F9" stroke-width="1.8"/>
+<circle cx="815" cy="184" r="2.5" fill="#FB7185"/>
+<rect x="674" y="191.0" width="144" height="53.666666666666664" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="682" cy="217.83333333333334" r="1.6" fill="#FB7185"/>
+<circle cx="689" cy="217.83333333333334" r="1.6" fill="#FB7185"/>
+<circle cx="696" cy="217.83333333333334" r="1.6" fill="#FB7185"/>
+<circle cx="703" cy="217.83333333333334" r="1.6" fill="#FB7185"/>
+<line x1="805" y1="195.0" x2="805" y2="240.66666666666666" stroke="#475569" stroke-width="1.2"/>
+<line x1="809" y1="195.0" x2="809" y2="240.66666666666666" stroke="#475569" stroke-width="1.2"/>
+<line x1="813" y1="195.0" x2="813" y2="240.66666666666666" stroke="#475569" stroke-width="1.2"/>
+<rect x="674" y="248.66666666666666" width="144" height="53.666666666666664" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="682" cy="275.5" r="1.6" fill="#FB7185"/>
+<circle cx="689" cy="275.5" r="1.6" fill="#FB7185"/>
+<circle cx="696" cy="275.5" r="1.6" fill="#FB7185"/>
+<circle cx="703" cy="275.5" r="1.6" fill="#FB7185"/>
+<line x1="805" y1="252.66666666666666" x2="805" y2="298.3333333333333" stroke="#475569" stroke-width="1.2"/>
+<line x1="809" y1="252.66666666666666" x2="809" y2="298.3333333333333" stroke="#475569" stroke-width="1.2"/>
+<line x1="813" y1="252.66666666666666" x2="813" y2="298.3333333333333" stroke="#475569" stroke-width="1.2"/>
+<rect x="674" y="306.3333333333333" width="144" height="53.666666666666664" rx="3" fill="#1E222A" stroke="#323846" stroke-width="1"/>
+<circle cx="682" cy="333.16666666666663" r="1.6" fill="#FB7185"/>
+<circle cx="689" cy="333.16666666666663" r="1.6" fill="#FB7185"/>
+<circle cx="696" cy="333.16666666666663" r="1.6" fill="#FB7185"/>
+<circle cx="703" cy="333.16666666666663" r="1.6" fill="#FB7185"/>
+<line x1="805" y1="310.3333333333333" x2="805" y2="356.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="809" y1="310.3333333333333" x2="809" y2="356.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="813" y1="310.3333333333333" x2="813" y2="356.0" stroke="#475569" stroke-width="1.2"/>
+<line x1="684" y1="195" x2="808" y2="354" stroke="#FB7185" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="808" y1="195" x2="684" y2="354" stroke="#FB7185" stroke-width="3.5" stroke-linecap="round"/>
+<text x="746.0" y="386" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">server</text>
+<rect x="716.0" y="405.0" width="26.0" height="26.0" rx="13" fill="#1D222B" stroke="#F1F5F9" stroke-width="1.5"/>
+<text x="729.0" y="418.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9" dominant-baseline="central">3</text>
+<text x="752" y="423" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#FB7185">one machine (SPOF)</text>
+<line x1="865" y1="360" x2="865" y2="150" stroke="#F5B731" stroke-width="2.4" marker-end="url(#arr-gold)"/>
+<text x="878" y="286" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F5B731">vertical scaling</text>
+<rect x="882.0" y="136.0" width="98.0" height="28.0" rx="7" fill="#1B1F27" stroke="#323844" stroke-width="1.5"/>
+<text x="931.0" y="150.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9" dominant-baseline="central">$9.68 / h</text>
+<rect x="882.0" y="174.0" width="98.0" height="28.0" rx="7" fill="#1B1F27" stroke="#323844" stroke-width="1.5"/>
+<text x="931.0" y="188.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9" dominant-baseline="central">$0.81 / h</text>
+<rect x="882.0" y="212.0" width="98.0" height="28.0" rx="7" fill="#1B1F27" stroke="#323844" stroke-width="1.5"/>
+<text x="931.0" y="226.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9" dominant-baseline="central">$0.10 / h</text>
+<text x="882" y="256" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">AWS EC2 on-demand, us-east-1</text>
+<rect x="1018.0" y="136.0" width="26.0" height="26.0" rx="13" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="1031.0" y="149.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731" dominant-baseline="central">1</text>
+<text x="1054" y="154" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#F5B731">cost</text>
+<path d="M995,301 v68 a43.0,11 0 0 0 86,0 v-68" fill="#181C23" stroke="#F1F5F9" stroke-width="1.8"/>
+<ellipse cx="1038.0" cy="301" rx="43.0" ry="11" fill="#222731" stroke="#F1F5F9" stroke-width="1.8"/>
+<path d="M995,327.8 a43.0,8.25 0 0 0 86,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M995,353.0 a43.0,8.25 0 0 0 86,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="1011" y1="316" x2="1037" y2="316" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1011" y1="336" x2="1047" y2="336" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1011" y1="356" x2="1033" y2="356" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1038.0" y="396" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">database</text>
+<line x1="560" y1="295" x2="668" y2="295" stroke="#F5B731" stroke-width="1.8"/>
+<circle cx="596.0" cy="295.0" r="3.2" fill="#F5B731"/>
+<circle cx="632.0" cy="295.0" r="3.2" fill="#F5B731"/>
+<line x1="824" y1="295" x2="995" y2="330" stroke="#2DD4BF" stroke-width="1.8"/>
+<text x="435" y="520" text-anchor="end" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#94A3B8" dominant-baseline="central" text-decoration="line-through">8.0 s</text>
+<circle cx="485" cy="520" r="40" fill="#171A20" stroke="#2D333F" stroke-width="2"/>
+<circle cx="485" cy="520" r="34" fill="none" stroke="#282D38" stroke-width="5"/>
+<circle cx="485" cy="520" r="34" fill="none" stroke="#4ADE80" stroke-width="5" stroke-dasharray="74.8 213.6" stroke-linecap="round" transform="rotate(135 485 520)"/>
+<text x="485" y="520" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#F1F5F9" dominant-baseline="central">200 ms</text>
+<text x="485" y="575" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F5B731" dominant-baseline="central">latency</text>
+<circle cx="600" cy="520" r="40" fill="#171A20" stroke="#2D333F" stroke-width="2"/>
+<circle cx="600" cy="520" r="34" fill="none" stroke="#282D38" stroke-width="5"/>
+<circle cx="600" cy="520" r="34" fill="none" stroke="#FB923C" stroke-width="5" stroke-dasharray="153.8 213.6" stroke-linecap="round" transform="rotate(135 600 520)"/>
+<line x1="600" y1="476" x2="600" y2="490" stroke="#FB7185" stroke-width="2"/>
+<text x="610" y="472" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#FB7185" dominant-baseline="central">limit</text>
+<text x="600" y="520" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#F1F5F9" dominant-baseline="central">500 / s</text>
+<text x="600" y="575" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F5B731" dominant-baseline="central">throughput</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Clock skew across phones (Ben 12:00:10 vs Amy 12:00:08) causes Amy&#x27;s &#x27;thanks!&#x27; to sort before Ben&#x27;s &#x27;paid you back!&#x27;">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Clock skew <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">wall clocks cannot order distributed events</tspan></text>
+<circle cx="160" cy="158" r="42" fill="#181C22" stroke="#38BDF8" stroke-width="2.2"/>
+<text x="160" y="158" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8" dominant-baseline="central">12:00:10</text>
+<text x="160" y="218" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Ben&#x27;s phone</text>
+<circle cx="360" cy="158" r="42" fill="#181C22" stroke="#FB7185" stroke-width="2.2"/>
+<text x="360" y="158" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#FB7185" dominant-baseline="central">12:00:08</text>
+<text x="360" y="218" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Amy&#x27;s phone (3s slow)</text>
+<circle cx="560" cy="158" r="42" fill="#181C22" stroke="#4ADE80" stroke-width="2.2"/>
+<text x="560" y="158" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">12:00:11</text>
+<text x="560" y="218" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">a server</text>
+<text x="360" y="260" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F5B731" dominant-baseline="central">↔  clock skew (different machines drift apart)</text>
+<rect x="680" y="96" width="472" height="210" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="694" y="116" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">merged chat · sorted by wall-clock timestamp (WRONG!)</text>
+<rect x="709.8" y="152.0" width="412.3" height="42.0" rx="7" fill="#141619" stroke="#FB7185" stroke-width="1.5"/>
+<text x="916.0" y="173.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">12:00:08  Amy:  thanks!              (effect first?!)</text>
+<rect x="710.0" y="208.0" width="412.0" height="42.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="916.0" y="229.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9" dominant-baseline="central">12:00:10  Ben:  paid you back!       (cause second!)</text>
+<text x="916" y="278" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8" dominant-baseline="central">Cause happened BEFORE effect, yet timestamps inverted them!</text>
+<rect x="48" y="355" width="1104" height="216" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="80" y="405" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="19" font-weight="700" fill="#0F172A">Time, Clocks, and the Ordering of Events in a Distributed System</text>
+<text x="80" y="442" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#475569">Leslie Lamport · Communications of the ACM, July 1978</text>
+<rect x="78" y="468" width="1044" height="66" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="96" y="492" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#92400E" dominant-baseline="central">Key Insight: We do not need synchronized physical wall clocks — we need causal order (happens-before: A → B).</text>
+<text x="96" y="518" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#78350F" dominant-baseline="central">Answer: A logical counter (Lamport clock) for causality, and Vector Clocks to detect independent concurrent edits.</text>
+</svg>

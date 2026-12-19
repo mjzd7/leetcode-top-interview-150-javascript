@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Network partition splits 3 servers in New York (majority, stays available) from 2 in London (no majority, refuses reads &amp; writes)">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Network partition <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">New York (3/5) vs London (2/5)</tspan></text>
+<rect x="48" y="86" width="480" height="440" rx="10" fill="#18211C" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="62" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">New York · 3 of 5 servers (MAJORITY)</text>
+<path d="M274.0,143 L272.0,132 L281.0,138 L286.0,130 L291.0,138 L300.0,132 L298.0,143 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M248,159 v58 a38.0,11 0 0 0 76,0 v-58" fill="#181C23" stroke="#4ADE80" stroke-width="1.8"/>
+<ellipse cx="286.0" cy="159" rx="38.0" ry="11" fill="#222731" stroke="#4ADE80" stroke-width="1.8"/>
+<path d="M248,181.6 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M248,204.0 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="264" y1="174" x2="290" y2="174" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="264" y1="194" x2="300" y2="194" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="264" y1="214" x2="286" y2="214" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="286.0" y="244" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">leader (term 5)</text>
+<path d="M120,311 v54 a36.0,11 0 0 0 72,0 v-54" fill="#181C23" stroke="#4ADE80" stroke-width="1.8"/>
+<ellipse cx="156.0" cy="311" rx="36.0" ry="11" fill="#222731" stroke="#4ADE80" stroke-width="1.8"/>
+<path d="M120,331.92 a36.0,8.25 0 0 0 72,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M120,353.2 a36.0,8.25 0 0 0 72,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="136" y1="326" x2="162" y2="326" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="136" y1="346" x2="172" y2="346" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="136" y1="366" x2="158" y2="366" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="156.0" y="392" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">follower 2</text>
+<path d="M380,311 v54 a36.0,11 0 0 0 72,0 v-54" fill="#181C23" stroke="#4ADE80" stroke-width="1.8"/>
+<ellipse cx="416.0" cy="311" rx="36.0" ry="11" fill="#222731" stroke="#4ADE80" stroke-width="1.8"/>
+<path d="M380,331.92 a36.0,8.25 0 0 0 72,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M380,353.2 a36.0,8.25 0 0 0 72,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="396" y1="326" x2="422" y2="326" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="396" y1="346" x2="432" y2="346" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="396" y1="366" x2="418" y2="366" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="416.0" y="392" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">follower 3</text>
+<line x1="248" y1="196" x2="156" y2="300" stroke="#4ADE80" stroke-width="1.8"/>
+<line x1="324" y1="196" x2="416" y2="300" stroke="#4ADE80" stroke-width="1.8"/>
+<rect x="116.0" y="438.0" width="344.0" height="38.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="288.0" y="457.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">✓ keeps leader · commits payments &amp; reads</text>
+<path d="M600,86 L588,210 L612,240 L588,370 L612,400 L596,540" fill="none" stroke="#FB7185" stroke-width="3.5" stroke-dasharray="8 5"/>
+<rect x="533.0" y="548.0" width="133.9" height="28.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="600.0" y="562.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185" dominant-baseline="central">network partition</text>
+<rect x="672" y="86" width="480" height="440" rx="10" fill="#1F1619" stroke="#FB7185" stroke-width="1.5"/>
+<text x="686" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">London · 2 of 5 servers (NO MAJORITY)</text>
+<path d="M755,231 v56 a37.0,11 0 0 0 74,0 v-56" fill="#181C23" stroke="#FB7185" stroke-width="1.8"/>
+<ellipse cx="792.0" cy="231" rx="37.0" ry="11" fill="#222731" stroke="#FB7185" stroke-width="1.8"/>
+<path d="M755,252.76 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M755,274.6 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="771" y1="246" x2="797" y2="246" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="771" y1="266" x2="807" y2="266" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="771" y1="286" x2="793" y2="286" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="792.0" y="314" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">follower 4 (1/5)</text>
+<path d="M975,231 v56 a37.0,11 0 0 0 74,0 v-56" fill="#181C23" stroke="#FB7185" stroke-width="1.8"/>
+<ellipse cx="1012.0" cy="231" rx="37.0" ry="11" fill="#222731" stroke="#FB7185" stroke-width="1.8"/>
+<path d="M975,252.76 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M975,274.6 a37.0,8.25 0 0 0 74,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="991" y1="246" x2="1017" y2="246" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="991" y1="266" x2="1027" y2="266" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="991" y1="286" x2="1013" y2="286" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1012.0" y="314" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">follower 5 (2/5)</text>
+<circle cx="800" cy="372" r="11" fill="#FDE68A" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="790" y="384" width="20" height="22" rx="6" fill="#A78BFA"/>
+<line x1="795" y1="406" x2="795" y2="422" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<line x1="805" y1="406" x2="805" y2="422" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<text x="822" y="370" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="20" font-weight="700" fill="#FB7185" dominant-baseline="central">?</text>
+<text x="800" y="438" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Amy in London</text>
+<rect x="865.0" y="370.0" width="220.0" height="40.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="975.0" y="390.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB7185" dominant-baseline="central">✗ &quot;please try again later&quot;</text>
+<text x="912" y="464" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8" dominant-baseline="central">cannot elect, commit, or read (needs 3/5)</text>
+</svg>

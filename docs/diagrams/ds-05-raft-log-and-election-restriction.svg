@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Raft log and election restriction guarantee every new leader holds every committed entry (3+3 &gt; 5 overlap, like Paxos)">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Raft log &amp; Paxos <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">election restriction guarantees committed entries survive</tspan></text>
+<rect x="48" y="86" width="660" height="360" rx="10" fill="#181C22" stroke="#323844" stroke-width="1.5"/>
+<text x="62" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">cluster logs · entry 7 committed on 3 of 5 servers</text>
+<text x="68" y="148" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">S1 (crashed)</text>
+<rect x="210.0" y="133.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="235.0" y="148.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#1</text>
+<rect x="268.0" y="133.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="293.0" y="148.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#2</text>
+<rect x="326.0" y="133.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="351.0" y="148.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#3</text>
+<rect x="384.0" y="133.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="409.0" y="148.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#4</text>
+<rect x="442.0" y="133.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="467.0" y="148.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#5</text>
+<rect x="500.0" y="133.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="525.0" y="148.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#6</text>
+<rect x="558.0" y="133.0" width="50.0" height="30.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="583.0" y="148.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">#7</text>
+<text x="645" y="148" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="500" fill="#FB7185" dominant-baseline="central">✕</text>
+<text x="68" y="206" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80" dominant-baseline="central">S2 (survivor)</text>
+<rect x="210.0" y="191.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="235.0" y="206.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#1</text>
+<rect x="268.0" y="191.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="293.0" y="206.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#2</text>
+<rect x="326.0" y="191.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="351.0" y="206.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#3</text>
+<rect x="384.0" y="191.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="409.0" y="206.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#4</text>
+<rect x="442.0" y="191.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="467.0" y="206.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#5</text>
+<rect x="500.0" y="191.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="525.0" y="206.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#6</text>
+<rect x="558.0" y="191.0" width="50.0" height="30.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="583.0" y="206.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">#7</text>
+<text x="68" y="264" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80" dominant-baseline="central">S3 (survivor)</text>
+<rect x="210.0" y="249.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="235.0" y="264.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#1</text>
+<rect x="268.0" y="249.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="293.0" y="264.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#2</text>
+<rect x="326.0" y="249.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="351.0" y="264.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#3</text>
+<rect x="384.0" y="249.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="409.0" y="264.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#4</text>
+<rect x="442.0" y="249.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="467.0" y="264.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#5</text>
+<rect x="500.0" y="249.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="525.0" y="264.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#6</text>
+<rect x="558.0" y="249.0" width="50.0" height="30.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="583.0" y="264.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">#7</text>
+<text x="68" y="322" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB923C" dominant-baseline="central">S4 (behind)</text>
+<rect x="210.0" y="307.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="235.0" y="322.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#1</text>
+<rect x="268.0" y="307.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="293.0" y="322.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#2</text>
+<rect x="326.0" y="307.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="351.0" y="322.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#3</text>
+<rect x="384.0" y="307.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="409.0" y="322.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#4</text>
+<rect x="442.0" y="307.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="467.0" y="322.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#5</text>
+<rect x="500.0" y="307.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="525.0" y="322.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#6</text>
+<text x="68" y="380" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB923C" dominant-baseline="central">S5 (behind)</text>
+<rect x="210.0" y="365.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="235.0" y="380.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#1</text>
+<rect x="268.0" y="365.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="293.0" y="380.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#2</text>
+<rect x="326.0" y="365.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="351.0" y="380.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#3</text>
+<rect x="384.0" y="365.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="409.0" y="380.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#4</text>
+<rect x="442.0" y="365.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="467.0" y="380.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#5</text>
+<rect x="500.0" y="365.0" width="50.0" height="30.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="525.0" y="380.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">#6</text>
+<rect x="734" y="86" width="418" height="224" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="748" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">election restriction rule</text>
+<text x="754" y="142" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9"><tspan x="754" dy="0">A server REFUSES to vote for any</tspan><tspan x="754" dy="16.64">candidate whose log is behind its own.</tspan></text>
+<rect x="754.0" y="210.0" width="378.0" height="34.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="943.0" y="227.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5B731" dominant-baseline="central">3 with entry #7 + 3 voter majority = 6 &gt; 5</text>
+<text x="754" y="272" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">→ winner ALWAYS has entry #7!</text>
+<rect x="734" y="330" width="418" height="116" rx="10" fill="#181C22" stroke="#60A5FA" stroke-width="1.5"/>
+<text x="748" y="350" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">Paxos &amp; Raft equivalence</text>
+<text x="754" y="378" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Both rest on majority overlap:</text>
+<text x="754" y="410" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#94A3B8" dominant-baseline="central">Paxos proposer learns #7 from intersecting quorum.</text>
+<rect x="48" y="468" width="540" height="120" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="70" y="502" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#0F172A">In Search of an Understandable Consensus Algorithm</text>
+<text x="70" y="530" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">Diego Ongaro &amp; John Ousterhout (Stanford, 2014)</text>
+<text x="70" y="558" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#047857">User study: 33 of 43 students scored higher on Raft than Paxos.</text>
+<rect x="612" y="468" width="540" height="120" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="634" y="502" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#0F172A">Paxos Made Simple</text>
+<text x="634" y="530" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">Leslie Lamport (2001)</text>
+<text x="634" y="558" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#92400E">&quot;The Paxos algorithm, when presented in plain English, is very simple.&quot;</text>
+</svg>

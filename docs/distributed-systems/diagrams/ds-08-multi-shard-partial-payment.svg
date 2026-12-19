@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Sharded Raft clusters scale noon payments, but a cross-shard payment fails halfway when Shard 1 debits Ben and Shard 2 rejects Amy">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">One payment, two shards <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">why cross-shard changes need coordination</tspan></text>
+<circle cx="110" cy="212" r="11" fill="#FDE68A" stroke="#1E293B" stroke-width="1.4"/>
+<path d="M99,209 a11,9 0 0 1 22,0 z" fill="#FB923C"/>
+<rect x="100" y="224" width="20" height="22" rx="6" fill="#4ADE80"/>
+<line x1="105" y1="246" x2="105" y2="262" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<line x1="115" y1="246" x2="115" y2="262" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+<text x="110" y="278" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Ben ($28)</text>
+<rect x="200" y="135" width="114" height="196" rx="16" fill="#111317" stroke="#F1F5F9" stroke-width="2"/>
+<rect x="207" y="146" width="100" height="174" rx="11" fill="#191C22" stroke="#2D333F" stroke-width="1"/>
+<text x="257.0" y="163" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="700" fill="#F5B731" dominant-baseline="central">Evens</text>
+<rect x="213.9" y="179.0" width="86.2" height="28.0" rx="7" fill="#21252E" stroke="#323844" stroke-width="1.5"/>
+<text x="257.0" y="193.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">Amy   $100</text>
+<rect x="214.0" y="213.0" width="86.0" height="28.0" rx="7" fill="#21252E" stroke="#323844" stroke-width="1.5"/>
+<text x="257.0" y="227.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">Ben   $28</text>
+<rect x="210" y="249" width="94" height="36" rx="10" fill="#16191F" stroke="#60A5FA" stroke-width="1.5"/>
+<text x="257.0" y="267" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="500" fill="#38BDF8" dominant-baseline="central">pay $12</text>
+<rect x="218.0" y="293.0" width="78.0" height="22.0" rx="7" fill="#3B2313" stroke="#FB923C" stroke-width="1.5"/>
+<text x="257.0" y="304.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">Pay</text>
+<rect x="344.0" y="212.0" width="110.0" height="34.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="399.0" y="229.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#F5B731" dominant-baseline="central">$12  →</text>
+<rect x="480" y="108" width="300" height="330" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="494" y="128" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">shard 1 · own Raft group (Ben)</text>
+<path d="M618.0,160 L616.0,149 L625.0,155 L630.0,147 L635.0,155 L644.0,149 L642.0,160 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M592,176 v58 a38.0,11 0 0 0 76,0 v-58" fill="#181C23" stroke="#4ADE80" stroke-width="1.8"/>
+<ellipse cx="630.0" cy="176" rx="38.0" ry="11" fill="#222731" stroke="#4ADE80" stroke-width="1.8"/>
+<path d="M592,198.6 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M592,221.0 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="608" y1="191" x2="634" y2="191" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="608" y1="211" x2="644" y2="211" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="608" y1="231" x2="630" y2="231" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="630.0" y="261" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">shard 1 leader</text>
+<rect x="518.0" y="294.0" width="224.0" height="34.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="630.0" y="311.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">Ben: $28 → $16  ✓</text>
+<text x="630" y="376" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#F5B731" dominant-baseline="central">money already taken!</text>
+<rect x="832" y="108" width="320" height="330" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="846" y="128" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">shard 2 · own Raft group (Amy)</text>
+<path d="M980.0,160 L978.0,149 L987.0,155 L992.0,147 L997.0,155 L1006.0,149 L1004.0,160 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M954,176 v58 a38.0,11 0 0 0 76,0 v-58" fill="#181C23" stroke="#FB7185" stroke-width="1.8"/>
+<ellipse cx="992.0" cy="176" rx="38.0" ry="11" fill="#222731" stroke="#FB7185" stroke-width="1.8"/>
+<path d="M954,198.6 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M954,221.0 a38.0,8.25 0 0 0 76,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="970" y1="191" x2="996" y2="191" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="970" y1="211" x2="1006" y2="211" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="970" y1="231" x2="992" y2="231" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="992.0" y="261" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">shard 2 leader</text>
+<rect x="864.0" y="294.0" width="256.0" height="34.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="992.0" y="311.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">NO · Amy on security hold ✕</text>
+<text x="992" y="376" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#FB7185" dominant-baseline="central">retry won&#x27;t fix a business rejection!</text>
+<rect x="140" y="476" width="920" height="108" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="600" y="512" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="15" font-weight="700" fill="#FB7185" dominant-baseline="central">Half-completed payment: Ben is $12 poorer ($16) and Amy received $0.</text>
+<text x="600" y="548" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Two classic solutions: Two-Phase Commit (agree first, lock) vs Saga (step by step, undo on failure).</text>
+</svg>

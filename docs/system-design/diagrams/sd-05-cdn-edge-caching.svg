@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="CDN edge servers cache static photos and scripts near Tokyo (12s down to 1s), while live counts still go to origin servers">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">CDN <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">copies next to the users · identical files only</tspan></text>
+<rect x="48" y="86" width="365" height="224" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h345 a10,10 0 0 1 10,10 v24 h-365 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="143.8" y="91" width="173.39999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="147.8" y1="92" x2="313.2" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="230.5" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">edge · pseudocode</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F1F5F9">GET (url): </tspan><tspan fill="#64748B"># .../pizza_7.jpg</tspan></text>
+<rect x="50" y="149.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="149.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">  if </tspan><tspan fill="#4ADE80">url in copies:</tspan><tspan fill="#4ADE80"> # hit!</tspan></text>
+<rect x="50" y="172.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="172.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">    reply </tspan><tspan fill="#4ADE80">copy</tspan></text>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  copy = </tspan><tspan fill="#F5B731">origin.get(url)</tspan><tspan fill="#64748B"> # New York</tspan></text>
+<rect x="50" y="218.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="218.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">  keep </tspan><tspan fill="#F5B731">copy</tspan></text>
+<text x="72" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="253" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">  reply </tspan><tspan fill="#F1F5F9">copy</tspan></text>
+<rect x="436" y="86" width="716" height="310" rx="10" fill="#171A20" stroke="#262B34" stroke-width="1.2"/>
+<polygon points="479.0,154.2 607.8,135.6 636.5,172.8 593.5,222.4 550.6,247.2 507.6,216.2" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="593.5,259.6 650.8,265.8 672.3,309.2 622.2,358.8 586.4,321.6" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="743.9,148.0 829.8,135.6 851.3,185.2 779.7,197.6 743.9,172.8" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="751.0,210.0 837.0,210.0 865.6,265.8 815.5,321.6 765.4,278.2" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="851.3,141.8 1051.8,141.8 1094.7,203.8 1023.1,253.4 922.9,241.0 865.6,191.4" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<polygon points="994.5,290.6 1080.4,290.6 1087.6,334.0 1008.8,340.2" fill="#1F242D" stroke="#2D3442" stroke-width="1"/>
+<circle cx="560" cy="188" r="7" fill="#F5B731"/>
+<text x="560" y="174" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F5B731">New York (Origin)</text>
+<rect x="1023" y="176" width="44" height="44" rx="8" fill="#182230" stroke="#38BDF8" stroke-width="2"/>
+<text x="1045" y="203" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8">EDGE</text>
+<text x="1009" y="170" text-anchor="end" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#38BDF8">Tokyo edge</text>
+<path d="M560,188 Q790.5,138.0 1021,198" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="800" y="128" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F5B731">1st request only (cache miss)</text>
+<g transform="translate(1020.00,407.13) scale(0.8667)"><rect x="0" y="0" width="120" height="212" rx="18" fill="#111317" stroke="#F1F5F9" stroke-width="2.2"/><rect x="7" y="12" width="106" height="188" rx="12" fill="#191C22" stroke="#2D333F" stroke-width="1"/><rect x="44" y="17" width="32" height="3.5" rx="2" fill="#3F4756"/><circle cx="20" cy="36" r="6.5" fill="none" stroke="#FB923C" stroke-width="1.5"/><path d="M20,29.5 L20,42.5 M14.5,33 L25.5,39 M25.5,33 L14.5,39" stroke="#FB923C" stroke-width="1"/><text x="30" y="36" dominant-baseline="central" font-family="'Georgia', 'Times New Roman', serif" font-size="8.6" font-weight="600" fill="#F1F5F9">Lunch Roulette</text><rect x="16" y="52" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="28" cy="63" r="5" fill="#F5B731" opacity="0.85"/><rect x="46" y="52" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="58" cy="63" r="5" fill="#FB923C" opacity="0.85"/><rect x="76" y="52" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="88" cy="63" r="5" fill="#F5B731" opacity="0.85"/><rect x="16" y="80" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="28" cy="91" r="5" fill="#FB923C" opacity="0.85"/><rect x="46" y="80" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="58" cy="91" r="5" fill="#F5B731" opacity="0.85"/><rect x="76" y="80" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="88" cy="91" r="5" fill="#FB923C" opacity="0.85"/><rect x="16" y="108" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="28" cy="119" r="5" fill="#F5B731" opacity="0.85"/><rect x="46" y="108" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="58" cy="119" r="5" fill="#FB923C" opacity="0.85"/><rect x="76" y="108" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="88" cy="119" r="5" fill="#F5B731" opacity="0.85"/><rect x="16" y="136" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="28" cy="147" r="5" fill="#FB923C" opacity="0.85"/><rect x="46" y="136" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="58" cy="147" r="5" fill="#F5B731" opacity="0.85"/><rect x="76" y="136" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="88" cy="147" r="5" fill="#FB923C" opacity="0.85"/><rect x="16" y="164" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="28" cy="175" r="5" fill="#F5B731" opacity="0.85"/><rect x="46" y="164" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="58" cy="175" r="5" fill="#FB923C" opacity="0.85"/><rect x="76" y="164" width="24" height="22" rx="3" fill="#252A34" stroke="#363D4C" stroke-width="1"/><circle cx="88" cy="175" r="5" fill="#F5B731" opacity="0.85"/></g>
+<text x="1072.0" y="607.8666666666667" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Tokyo user</text>
+<line x1="1045" y1="224" x2="1072" y2="405" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<circle cx="1054.0" cy="284.3" r="3.2" fill="#4ADE80"/>
+<circle cx="1063.0" cy="344.7" r="3.2" fill="#4ADE80"/>
+<text x="848" y="495" text-anchor="end" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#94A3B8" dominant-baseline="central" text-decoration="line-through">12 s</text>
+<circle cx="900" cy="495" r="42" fill="#171A20" stroke="#2D333F" stroke-width="2"/>
+<circle cx="900" cy="495" r="36" fill="none" stroke="#282D38" stroke-width="5"/>
+<circle cx="900" cy="495" r="36" fill="none" stroke="#4ADE80" stroke-width="5" stroke-dasharray="40.7 226.2" stroke-linecap="round" transform="rotate(135 900 495)"/>
+<text x="900" y="495" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-weight="700" fill="#F1F5F9" dominant-baseline="central">1 s</text>
+<text x="900" y="552" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F5B731" dominant-baseline="central">Tokyo load</text>
+<rect x="48" y="340" width="365" height="232" rx="10" fill="#191C22" stroke="#60A5FA" stroke-width="1.5"/>
+<text x="62" y="360" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">Tokyo edge · what can be copied?</text>
+<text x="64" y="404" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9">the photo (5 MB / 100 KB)</text>
+<rect x="302.0" y="386.0" width="96.0" height="26.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="350.0" y="399.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">kept ✓</text>
+<text x="64" y="446" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9">page script (JS / CSS)</text>
+<rect x="302.0" y="428.0" width="96.0" height="26.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="350.0" y="441.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">kept ✓</text>
+<text x="64" y="488" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9">live vote count (247)</text>
+<rect x="302.0" y="470.0" width="96.0" height="26.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="350.0" y="483.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185" dominant-baseline="central">no copy ✗</text>
+<text x="64" y="530" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9">personal user profile</text>
+<rect x="302.0" y="512.0" width="96.0" height="26.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="350.0" y="525.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185" dominant-baseline="central">no copy ✗</text>
+<rect x="450" y="428" width="370" height="144" rx="10" fill="#191C22" stroke="#323844" stroke-width="1.5"/>
+<text x="464" y="448" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">Rule of thumb</text>
+<text x="468" y="476" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#4ADE80">• Identical for everyone → serve from CDN edge</text>
+<text x="468" y="506" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F5B731">• Changes every second or personal → origin servers</text>
+<text x="468" y="538" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#38BDF8">Result: Tokyo loads in ~1 s instead of 12 s</text>
+</svg>

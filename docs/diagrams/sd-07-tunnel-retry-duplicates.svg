@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Ben in a train tunnel retries 3 times after response loss, saving 4 pizza rows; three failure modes look identical to the phone">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">The tunnel &amp; Three failures <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">one vote, four rows</tspan></text>
+<rect x="48" y="86" width="350" height="240" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h330 a10,10 0 0 1 10,10 v24 h-350 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="128.10000000000002" y="91" width="189.79999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="132.10000000000002" y1="92" x2="313.9" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="223.0" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">server · pseudocode</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F5B731">POST /votes (ticket):</tspan></text>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  user = </tspan><tspan fill="#38BDF8">sessions[ticket]</tspan></text>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  shard = </tspan><tspan fill="#60A5FA">shards[group % 4]</tspan></text>
+<rect x="50" y="195.5" width="346" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="195.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  save </tspan><tspan fill="#94A3B8">the vote in </tspan><tspan fill="#2DD4BF">shard</tspan></text>
+<rect x="50" y="218.5" width="346" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="218.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">  reply </tspan><tspan fill="#4ADE80">200 OK</tspan></text>
+<rect x="425" y="86" width="320" height="120" rx="10" fill="#191C22" stroke="#323844" stroke-width="1.5"/>
+<text x="442" y="114" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#F5B731">3 indistinguishable failures:</text>
+<text x="442" y="140" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">1  request never arrived</text>
+<text x="442" y="162" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#94A3B8">2  server crashed halfway</text>
+<text x="442" y="184" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731">3  saved, but answer lost in tunnel!</text>
+<g transform="translate(436.83,232.00) scale(0.9528)"><rect x="0" y="0" width="120" height="212" rx="18" fill="#111317" stroke="#FB7185" stroke-width="2.2"/><rect x="7" y="12" width="106" height="188" rx="12" fill="#191C22" stroke="#2D333F" stroke-width="1"/><rect x="44" y="17" width="32" height="3.5" rx="2" fill="#3F4756"/><circle cx="20" cy="36" r="6.5" fill="none" stroke="#FB923C" stroke-width="1.5"/><path d="M20,29.5 L20,42.5 M14.5,33 L25.5,39 M25.5,33 L14.5,39" stroke="#FB923C" stroke-width="1"/><text x="30" y="36" dominant-baseline="central" font-family="'Georgia', 'Times New Roman', serif" font-size="8.6" font-weight="600" fill="#F1F5F9">Lunch Roulette</text><rect x="14" y="52" width="92" height="58" rx="8" fill="#21252E" stroke="#303642" stroke-width="1"/><polygon points="24,72 41,72 32,91" fill="#F5B731" stroke="#FB923C" stroke-width="1.2"/><text x="50" y="74" dominant-baseline="central" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="700" fill="#F1F5F9">Pizza</text><text x="50" y="90" dominant-baseline="central" font-family="'Georgia', 'Times New Roman', serif" font-size="10" fill="#94A3B8">Palace</text><rect x="14" y="118" width="92" height="28" rx="6" fill="#432312" stroke="#FB923C" stroke-width="1.4"/><text x="60" y="132" dominant-baseline="central" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="600" fill="#F1F5F9">Vote</text><rect x="16" y="156" width="88" height="24" rx="6" fill="#33141C" stroke="#FB7185" stroke-width="1.3"/><text x="60" y="168" dominant-baseline="central" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FB7185">! error</text></g>
+<text x="494.0" y="451.0" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Ben retries 4×</text>
+<rect x="566.0" y="300.0" width="74.0" height="28.0" rx="7" fill="#251A1E" stroke="#FB7185" stroke-width="1.5"/>
+<text x="603.0" y="314.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185" dominant-baseline="central">tunnel</text>
+<polygon points="702.8,318.0 702.8,342.0 682.0,354.0 661.2,342.0 661.2,318.0 682.0,306.0" fill="#191C24" stroke="#F1F5F9" stroke-width="1.8"/>
+<path d="M670,330 h14 M680,330 q4,-9 13,-9 M680,330 q4,9 13,9" fill="none" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="696,321 691,318 691,324" fill="#A78BFA"/>
+<polygon points="696,330 691,327 691,333" fill="#A78BFA"/>
+<polygon points="696,339 691,336 691,342" fill="#A78BFA"/>
+<text x="682" y="370" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">LB</text>
+<line x1="552" y1="330" x2="658" y2="330" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<circle cx="587.3" cy="330.0" r="3.2" fill="#F5B731"/>
+<circle cx="622.7" cy="330.0" r="3.2" fill="#F5B731"/>
+<line x1="658" y1="344" x2="552" y2="344" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="4 3"/>
+<rect x="790.0" y="86.0" width="66.0" height="24.0" rx="7" fill="#192128" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="823.0" y="98.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2DD4BF" dominant-baseline="central">votes</text>
+<rect x="784" y="110" width="366" height="200" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="804" y="134" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#2DD4BF">user</text>
+<text x="880" y="134" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#2DD4BF">group</text>
+<text x="956" y="134" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#2DD4BF">round</text>
+<text x="1038" y="134" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#2DD4BF">restaurant</text>
+<line x1="794" y1="144" x2="1140" y2="144" stroke="#2DD4BF" stroke-width="1"/>
+<rect x="794" y="156" width="346" height="25" rx="4" fill="rgba(251,113,133,0.10)"/>
+<text x="804" y="174" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">ben</text>
+<text x="886" y="174" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">42</text>
+<text x="964" y="174" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">9</text>
+<text x="1042" y="174" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#FB7185">pizza</text>
+<rect x="794" y="188" width="346" height="25" rx="4" fill="rgba(251,113,133,0.10)"/>
+<text x="804" y="206" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">ben</text>
+<text x="886" y="206" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">42</text>
+<text x="964" y="206" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">9</text>
+<text x="1042" y="206" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#FB7185">pizza</text>
+<rect x="794" y="220" width="346" height="25" rx="4" fill="rgba(251,113,133,0.10)"/>
+<text x="804" y="238" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">ben</text>
+<text x="886" y="238" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">42</text>
+<text x="964" y="238" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">9</text>
+<text x="1042" y="238" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#FB7185">pizza</text>
+<rect x="794" y="252" width="346" height="25" rx="4" fill="rgba(251,113,133,0.10)"/>
+<text x="804" y="270" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">ben</text>
+<text x="886" y="270" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">42</text>
+<text x="964" y="270" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#F1F5F9">9</text>
+<text x="1042" y="270" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#FB7185">pizza</text>
+<path d="M924,359 v70 a44.0,11 0 0 0 88,0 v-70" fill="#181C23" stroke="#A78BFA" stroke-width="1.8"/>
+<ellipse cx="968.0" cy="359" rx="44.0" ry="11" fill="#222731" stroke="#A78BFA" stroke-width="1.8"/>
+<path d="M924,386.64 a44.0,8.25 0 0 0 88,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M924,412.4 a44.0,8.25 0 0 0 88,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="940" y1="374" x2="966" y2="374" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="940" y1="394" x2="976" y2="394" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="940" y1="414" x2="962" y2="414" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+<text x="968.0" y="456" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">shard 2</text>
+<line x1="706" y1="330" x2="924" y2="392" stroke="#2DD4BF" stroke-width="1.8"/>
+<circle cx="778.7" cy="350.7" r="3.2" fill="#2DD4BF"/>
+<circle cx="851.3" cy="371.3" r="3.2" fill="#2DD4BF"/>
+<text x="968" y="488" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="18" font-weight="700" fill="#FB7185">4 rows for 1 vote!</text>
+</svg>

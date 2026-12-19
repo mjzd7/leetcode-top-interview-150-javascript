@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Consistent hashing ring with virtual nodes assigns each group clockwise and moves only ~20% when adding a 5th shard">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Consistent hashing <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">a ring of shards</tspan></text>
+<rect x="48" y="86" width="365" height="315" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h345 a10,10 0 0 1 10,10 v24 h-365 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="135.60000000000002" y="91" width="189.79999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="139.60000000000002" y1="92" x2="321.4" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="230.5" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">server · pseudocode</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F5B731">POST /votes (ticket):</tspan></text>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  user = </tspan><tspan fill="#38BDF8">sessions[ticket]</tspan></text>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" text-decoration="line-through"><tspan fill="#64748B">  shard = </tspan><tspan fill="#64748B">shards[group % 4]</tspan></text>
+<rect x="50" y="195.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="195.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  shard = </tspan><tspan fill="#F5B731">ring.next(hash(group))</tspan></text>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">  if </tspan><tspan fill="#F1F5F9">group is 6: ...</tspan></text>
+<text x="72" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="253" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  save </tspan><tspan fill="#94A3B8">the vote in </tspan><tspan fill="#2DD4BF">shard</tspan></text>
+<text x="72" y="276" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="276" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">  reply </tspan><tspan fill="#4ADE80">200 OK</tspan></text>
+<circle cx="640" cy="330" r="165" fill="none" stroke="#475569" stroke-width="2.5"/>
+<text x="640" y="335" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="16" font-weight="700" fill="#F5B731">consistent hashing</text>
+<path d="M734.6,194.8 A165,165 0 0 1 782.9,247.5" fill="none" stroke="#2DD4BF" stroke-width="5" opacity="0.78"/>
+<circle cx="782.9" cy="247.5" r="7" fill="#141619" stroke="#2DD4BF" stroke-width="3"/>
+<path d="M782.9,247.5 A165,165 0 0 1 799.4,372.7" fill="none" stroke="#A78BFA" stroke-width="5" opacity="0.78"/>
+<circle cx="799.4" cy="372.7" r="7" fill="#141619" stroke="#A78BFA" stroke-width="3"/>
+<path d="M799.4,372.7 A165,165 0 0 1 734.6,465.2" fill="none" stroke="#F5B731" stroke-width="5" opacity="0.78"/>
+<circle cx="734.6" cy="465.2" r="7" fill="#141619" stroke="#F5B731" stroke-width="3"/>
+<path d="M734.6,465.2 A165,165 0 0 1 625.6,494.4" fill="none" stroke="#FB7185" stroke-width="5" opacity="0.78"/>
+<circle cx="625.6" cy="494.4" r="7" fill="#141619" stroke="#FB7185" stroke-width="3"/>
+<path d="M625.6,494.4 A165,165 0 0 1 523.3,446.7" fill="none" stroke="#60A5FA" stroke-width="5" opacity="0.78"/>
+<circle cx="523.3" cy="446.7" r="7" fill="#141619" stroke="#60A5FA" stroke-width="3"/>
+<path d="M523.3,446.7 A165,165 0 0 1 475.6,344.4" fill="none" stroke="#2DD4BF" stroke-width="5" opacity="0.78"/>
+<circle cx="475.6" cy="344.4" r="7" fill="#141619" stroke="#2DD4BF" stroke-width="3"/>
+<path d="M475.6,344.4 A165,165 0 0 1 497.1,247.5" fill="none" stroke="#F5B731" stroke-width="5" opacity="0.78"/>
+<circle cx="497.1" cy="247.5" r="7" fill="#141619" stroke="#F5B731" stroke-width="3"/>
+<path d="M497.1,247.5 A165,165 0 0 1 570.3,180.5" fill="none" stroke="#A78BFA" stroke-width="5" opacity="0.78"/>
+<circle cx="570.3" cy="180.5" r="7" fill="#141619" stroke="#A78BFA" stroke-width="3"/>
+<path d="M570.3,180.5 A165,165 0 0 1 682.7,170.6" fill="none" stroke="#60A5FA" stroke-width="5" opacity="0.78"/>
+<circle cx="682.7" cy="170.6" r="7" fill="#141619" stroke="#60A5FA" stroke-width="3"/>
+<path d="M682.7,170.6 A165,165 0 0 1 734.6,194.8" fill="none" stroke="#FB7185" stroke-width="5" opacity="0.78"/>
+<circle cx="734.6" cy="194.8" r="7" fill="#141619" stroke="#FB7185" stroke-width="3"/>
+<circle cx="803.4" cy="307.0" r="8" fill="#F5B731" stroke="#141619" stroke-width="2"/>
+<text x="640" y="300" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F5B731">group 42 → shard 2 (clockwise)</text>
+<rect x="872.0" y="108.0" width="86.0" height="32.0" rx="7" fill="#191C22" stroke="#323844" stroke-width="1.5"/>
+<text x="915.0" y="124.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9" dominant-baseline="central">group 42</text>
+<line x1="958" y1="124" x2="996" y2="124" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#arr-muted)"/>
+<rect x="996.0" y="104.0" width="52.0" height="40.0" rx="7" fill="#191C22" stroke="#F1F5F9" stroke-width="1.5"/>
+<text x="1022.0" y="124.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">hash</text>
+<line x1="1048" y1="124" x2="1086" y2="124" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#arr-muted)"/>
+<text x="1110" y="129" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8">spot</text>
+<rect x="890" y="225" width="250" height="225" rx="10" fill="#191C22" stroke="#323844" stroke-width="1.5"/>
+<text x="904" y="245" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8" dominant-baseline="central">each shard&#x27;s share (virtual nodes)</text>
+<text x="906" y="281" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#2DD4BF">shard 0</text>
+<rect x="968" y="268" width="150" height="16" rx="4" fill="#252A34"/>
+<rect x="968" y="268" width="112" height="16" rx="4" fill="#2DD4BF" opacity="0.85"/>
+<text x="906" y="315" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#60A5FA">shard 1</text>
+<rect x="968" y="302" width="150" height="16" rx="4" fill="#252A34"/>
+<rect x="968" y="302" width="112" height="16" rx="4" fill="#60A5FA" opacity="0.85"/>
+<text x="906" y="349" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#A78BFA">shard 2</text>
+<rect x="968" y="336" width="150" height="16" rx="4" fill="#252A34"/>
+<rect x="968" y="336" width="112" height="16" rx="4" fill="#A78BFA" opacity="0.85"/>
+<text x="906" y="383" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#FB7185">shard 3</text>
+<rect x="968" y="370" width="150" height="16" rx="4" fill="#252A34"/>
+<rect x="968" y="370" width="112" height="16" rx="4" fill="#FB7185" opacity="0.85"/>
+<text x="906" y="417" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F5B731">shard 4</text>
+<rect x="968" y="404" width="150" height="16" rx="4" fill="#252A34"/>
+<rect x="968" y="404" width="112" height="16" rx="4" fill="#F5B731" opacity="0.85"/>
+<text x="1015" y="515" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="22" font-weight="700" fill="#4ADE80">≈ 20% moved</text>
+<text x="1015" y="544" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#94A3B8">(1 / 5 instead of 80%)</text>
+<text x="600" y="622" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F5B731">Key takeaway: replicas copy the data (reads &amp; failover) · shards split the data (writes &amp; storage)</text>
+</svg>

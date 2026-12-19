@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Why unit tests pass while the browser button dies: renaming generateExcuse to showExcuse breaks index.html onclick without breaking getExcuse unit tests">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">When bugs get past tests <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">unit tests check isolated functions, not DOM button wiring</tspan></text>
+<rect x="48" y="86" width="520" height="128" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h500 a10,10 0 0 1 10,10 v24 h-520 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="168.0" y="91" width="280.0" height="29" rx="5" fill="#181B20"/>
+<line x1="172.0" y1="92" x2="444.0" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="308.0" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">index.html · forgot to rename!</text>
+<rect x="50" y="126.5" width="516" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="126.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">&lt;button </tspan><tspan fill="#FB7185">onclick=&quot;generateExcuse()&quot;</tspan><tspan fill="#F1F5F9">&gt;</tspan></text>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">  // Console: ReferenceError: generateExcuse is not defined</tspan></text>
+<rect x="48" y="238" width="520" height="160" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,248 a10,10 0 0 1 10,-10 h500 a10,10 0 0 1 10,10 v24 h-520 z" fill="#22262E"/>
+<circle cx="64" cy="255" r="4.5" fill="#475569"/>
+<circle cx="78" cy="255" r="4.5" fill="#475569"/>
+<circle cx="92" cy="255" r="4.5" fill="#475569"/>
+<rect x="176.20000000000002" y="243" width="263.59999999999997" height="29" rx="5" fill="#181B20"/>
+<line x1="180.20000000000002" y1="244" x2="435.79999999999995" y2="244" stroke="#F5B731" stroke-width="2"/>
+<text x="308.0" y="258" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">excuse.js · renamed function</text>
+<text x="72" y="290.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="290.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">function getExcuse(index) { ... }</tspan><tspan fill="#64748B">  # still works</tspan></text>
+<text x="72" y="312.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="312.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<rect x="50" y="323.0" width="516" height="22.0" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="323.0" width="3.5" height="22.0" fill="#F5B731"/>
+<text x="72" y="334.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="334.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">function </tspan><tspan fill="#F5B731">showExcuse()</tspan><tspan fill="#F1F5F9"> {  </tspan><tspan fill="#64748B"># renamed from generateExcuse!</tspan></text>
+<text x="72" y="356.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="356.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">  document.getElementById(&quot;excuse&quot;).innerText = ...</tspan></text>
+<text x="72" y="378.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="378.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">}</tspan></text>
+<rect x="48" y="422" width="520" height="150" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,432 a10,10 0 0 1 10,-10 h500 a10,10 0 0 1 10,10 v24 h-520 z" fill="#22262E"/>
+<circle cx="64" cy="439" r="4.5" fill="#475569"/>
+<circle cx="78" cy="439" r="4.5" fill="#475569"/>
+<circle cx="92" cy="439" r="4.5" fill="#475569"/>
+<rect x="168.0" y="427" width="280.0" height="29" rx="5" fill="#181B20"/>
+<line x1="172.0" y1="428" x2="444.0" y2="428" stroke="#F5B731" stroke-width="2"/>
+<text x="308.0" y="442" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">excuse.test.js · STILL GREEN ✓</text>
+<text x="72" y="474" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="474" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">test(&quot;returns the first excuse&quot;, () =&gt; {</tspan></text>
+<text x="72" y="497" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="497" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">  assert.strictEqual(getExcuse(0), &quot;My cat...&quot;);</tspan></text>
+<text x="72" y="520" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="520" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#64748B">});  // Never opens index.html or clicks the button!</tspan></text>
+<rect x="604" y="86" width="548" height="224" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="618" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">what happened in production</text>
+<rect x="634.0" y="148.0" width="120.0" height="40.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="694.0" y="168.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">✓ test</text>
+<line x1="754" y1="168" x2="816" y2="168" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<rect x="816.0" y="148.0" width="120.0" height="40.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="876.0" y="168.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">✓ deploy</text>
+<line x1="936" y1="168" x2="996" y2="168" stroke="#FB7185" stroke-width="1.8" marker-end="url(#arr-red)"/>
+<rect x="996.0" y="140.0" width="128.0" height="56.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="1060.0" y="160.985" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB7185" dominant-baseline="central"><tspan x="1060.0" dy="0">dead button</tspan><tspan x="1060.0" dy="14.72">for all users ✗</tspan></text>
+<text x="878" y="250" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Pipeline did its job, yet the test suite had a blind spot.</text>
+<rect x="604" y="340" width="548" height="232" rx="10" fill="#18211C" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="618" y="360" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">how to catch browser UI wiring bugs · End-to-End (E2E) test</text>
+<text x="628" y="398" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">1. Open real page in headless browser (e.g. Playwright)</text>
+<text x="628" y="434" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">2. Click actual &lt;button&gt;Generate Excuse&lt;/button&gt;</text>
+<text x="628" y="470" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#4ADE80" dominant-baseline="central">3. Assert #excuse text changes cleanly (zero console errors)</text>
+<rect x="601.6" y="504.0" width="552.8" height="38.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="878.0" y="523.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5B731" dominant-baseline="central">Even with unit + E2E tests, unknown bugs still escape → need fast ROLLBACK!</text>
+</svg>

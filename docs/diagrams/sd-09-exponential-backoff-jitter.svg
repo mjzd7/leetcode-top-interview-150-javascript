@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Exponential backoff (1s, 2s, 4s) with random jitter spreads retries across time, capped at 4 attempts on safe operations">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Backoff &amp; Jitter <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">wait longer each time + randomness</tspan></text>
+<rect x="48" y="86" width="365" height="295" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h345 a10,10 0 0 1 10,10 v24 h-365 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="135.60000000000002" y="91" width="189.79999999999998" height="29" rx="5" fill="#181B20"/>
+<line x1="139.60000000000002" y1="92" x2="321.4" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="230.5" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">server · pseudocode</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F5B731">GET /page:</tspan></text>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  call </tspan><tspan fill="#F1F5F9">restaurant service</tspan></text>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">    give up </tspan><tspan fill="#60A5FA">after 1 s</tspan></text>
+<rect x="50" y="195.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="195.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">    on failure: </tspan><tspan fill="#F5B731">wait 1, 2, 4 s</tspan></text>
+<rect x="50" y="218.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="218.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">      + </tspan><tspan fill="#F5B731">jitter</tspan><tspan fill="#94A3B8">, at most 4 tries</tspan></text>
+<text x="72" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="253" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">  reply </tspan><tspan fill="#F1F5F9">the page with links</tspan></text>
+<text x="72" y="276" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="276" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<text x="72" y="299" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">8</text>
+<text x="82" y="299" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F1F5F9">POST /votes:</tspan></text>
+<text x="72" y="322" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">9</text>
+<text x="82" y="322" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#38BDF8">  key seen? </tspan><tspan fill="#4ADE80">reply first answer</tspan></text>
+<text x="72" y="345" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">10</text>
+<text x="82" y="345" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  save </tspan><tspan fill="#2DD4BF">the vote</tspan></text>
+<rect x="448" y="86" width="702" height="178" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="472" y="122" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="19" font-weight="700" fill="#0F172A">Jitter</text>
+<text x="472" y="152" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#334155">If all failed calls back off to the same time, they cause contention again.</text>
+<rect x="468" y="166" width="662" height="46" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="480" y="188" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#92400E">Jitter adds some amount of randomness to the backoff to spread the retries</text>
+<text x="480" y="206" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#92400E">around in time.</text>
+<text x="472" y="244" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#64748B">Amazon Builders&#x27; Library · &quot;Timeouts, retries, and backoff with jitter&quot;</text>
+<rect x="900" y="286" width="118" height="124" rx="10" fill="#191C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="914" y="306" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#64748B" dominant-baseline="central">no jitter</text>
+<line x1="918" y1="396" x2="918" y2="334" stroke="#FB7185" stroke-width="3"/>
+<line x1="954" y1="396" x2="954" y2="334" stroke="#FB7185" stroke-width="3"/>
+<line x1="990" y1="396" x2="990" y2="334" stroke="#FB7185" stroke-width="3"/>
+<rect x="1032" y="286" width="118" height="124" rx="10" fill="#191C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="1046" y="306" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">with jitter</text>
+<line x1="1046" y1="396" x2="1046" y2="372" stroke="#4ADE80" stroke-width="2.5"/>
+<line x1="1060" y1="396" x2="1060" y2="358" stroke="#4ADE80" stroke-width="2.5"/>
+<line x1="1074" y1="396" x2="1074" y2="378" stroke="#4ADE80" stroke-width="2.5"/>
+<line x1="1088" y1="396" x2="1088" y2="352" stroke="#4ADE80" stroke-width="2.5"/>
+<line x1="1102" y1="396" x2="1102" y2="368" stroke="#4ADE80" stroke-width="2.5"/>
+<line x1="1116" y1="396" x2="1116" y2="362" stroke="#4ADE80" stroke-width="2.5"/>
+<line x1="1130" y1="396" x2="1130" y2="376" stroke="#4ADE80" stroke-width="2.5"/>
+<text x="468" y="496" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#FB7185">try</text>
+<line x1="498" y1="492" x2="862" y2="492" stroke="#94A3B8" stroke-width="1.6"/>
+<path d="M500,492 Q530.0,450.0 560,492" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="4 3"/>
+<text x="530.0" y="452" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#38BDF8">wait 1 s</text>
+<circle cx="500" cy="492" r="5" fill="#FB7185"/>
+<path d="M560,492 Q602.5,434.0 645,492" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="4 3"/>
+<text x="602.5" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#38BDF8">wait 2 s</text>
+<circle cx="560" cy="492" r="5" fill="#60A5FA"/>
+<path d="M645,492 Q742.5,418.0 840,492" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="4 3"/>
+<text x="742.5" y="436" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#38BDF8">wait 4 s</text>
+<circle cx="645" cy="492" r="5" fill="#60A5FA"/>
+<circle cx="840" cy="492" r="5" fill="#4ADE80"/>
+<text x="500" y="514" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#94A3B8">0 s</text>
+<text x="840" y="514" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#94A3B8">8 s</text>
+<text x="670" y="558" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#F5B731">exponential backoff + jitter  (total max wait = 1 + 2 + 4 = 7 s + 4×1 s = 11 s)</text>
+</svg>

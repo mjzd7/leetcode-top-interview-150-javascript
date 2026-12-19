@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Majority quorum (2 of 3) writes plus leader reads achieve strong consistency; any two pairs of 3 share a replica with the committed write">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Majorities <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">any two overlap (quorum intersection)</tspan></text>
+<rect x="48" y="86" width="365" height="250" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h345 a10,10 0 0 1 10,10 v24 h-365 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="111.00000000000001" y="91" width="238.99999999999997" height="29" rx="5" fill="#181B20"/>
+<line x1="115.00000000000001" y1="92" x2="346.0" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="230.5" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">replication · quorum rule</text>
+<text x="72" y="138" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#F5B731">write(change): </tspan><tspan fill="#64748B"># leader</tspan></text>
+<text x="72" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="161" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  save </tspan><tspan fill="#F1F5F9">change locally</tspan></text>
+<text x="72" y="184" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="184" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  send </tspan><tspan fill="#F1F5F9">change to followers</tspan></text>
+<rect x="50" y="195.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="195.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="207" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="207" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">  wait </tspan><tspan fill="#4ADE80">until 2 of 3 saved</tspan></text>
+<text x="72" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="230" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#A78BFA">  say </tspan><tspan fill="#4ADE80">&quot;done&quot;</tspan></text>
+<text x="72" y="253" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="253" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<text x="72" y="276" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="276" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">on </tspan><tspan fill="#38BDF8">read(): </tspan><tspan fill="#64748B"># leader only</tspan></text>
+<rect x="50" y="287.5" width="361" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="287.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="299" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">8</text>
+<text x="82" y="299" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">  answer </tspan><tspan fill="#2DD4BF">from leader&#x27;s copy</tspan></text>
+<path d="M683.0,123 L681.0,112 L690.0,118 L695.0,110 L700.0,118 L709.0,112 L707.0,123 z" fill="none" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M656,139 v60 a39.0,11 0 0 0 78,0 v-60" fill="#181C23" stroke="#FB7185" stroke-width="1.8"/>
+<ellipse cx="695.0" cy="139" rx="39.0" ry="11" fill="#222731" stroke="#FB7185" stroke-width="1.8"/>
+<path d="M656,162.44 a39.0,8.25 0 0 0 78,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M656,185.4 a39.0,8.25 0 0 0 78,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="672" y1="154" x2="698" y2="154" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="672" y1="174" x2="708" y2="174" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="672" y1="194" x2="694" y2="194" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="674" y1="148" x2="716" y2="196" stroke="#FB7185" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="716" y1="148" x2="674" y2="196" stroke="#FB7185" stroke-width="3.5" stroke-linecap="round"/>
+<text x="695.0" y="226" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">leader (crashes)</text>
+<path d="M512,351 v60 a39.0,11 0 0 0 78,0 v-60" fill="#181C23" stroke="#4ADE80" stroke-width="1.8"/>
+<ellipse cx="551.0" cy="351" rx="39.0" ry="11" fill="#222731" stroke="#4ADE80" stroke-width="1.8"/>
+<path d="M512,374.44 a39.0,8.25 0 0 0 78,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M512,397.4 a39.0,8.25 0 0 0 78,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="528" y1="366" x2="554" y2="366" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="528" y1="386" x2="564" y2="386" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="528" y1="406" x2="550" y2="406" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="551.0" y="438" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">follower 1 (-$12 ✓)</text>
+<path d="M810,351 v60 a39.0,11 0 0 0 78,0 v-60" fill="#181C23" stroke="#F5B731" stroke-width="1.8"/>
+<ellipse cx="849.0" cy="351" rx="39.0" ry="11" fill="#222731" stroke="#F5B731" stroke-width="1.8"/>
+<path d="M810,374.44 a39.0,8.25 0 0 0 78,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<path d="M810,397.4 a39.0,8.25 0 0 0 78,0" fill="none" stroke="#333A48" stroke-width="1.2"/>
+<line x1="826" y1="366" x2="852" y2="366" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="826" y1="386" x2="862" y2="386" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="826" y1="406" x2="848" y2="406" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+<text x="849.0" y="438" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">follower 2 (behind)</text>
+<line x1="656" y1="175" x2="555" y2="340" stroke="#4ADE80" stroke-width="5" opacity="0.55"/>
+<rect x="436.0" y="212.0" width="156.0" height="30.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="514.0" y="227.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">write quorum: 2 of 3</text>
+<line x1="590" y1="382" x2="810" y2="382" stroke="#38BDF8" stroke-width="5" opacity="0.55"/>
+<rect x="608.0" y="444.0" width="186.0" height="30.0" rx="7" fill="#192128" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="701.0" y="459.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" dominant-baseline="central">survivors: 2 of 3</text>
+<rect x="930" y="120" width="224" height="320" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="944" y="140" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">Why it works</text>
+<text x="948" y="174" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#F1F5F9">3 pairs out of 3 nodes:</text>
+<text x="948" y="210" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#38BDF8"><tspan x="948" dy="0">• {L, F1}</tspan><tspan x="948" dy="16.0">• {L, F2}</tspan><tspan x="948" dy="16.0">• {F1, F2}</tspan></text>
+<text x="948" y="302" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#4ADE80"><tspan x="948" dy="0">Every majority pair</tspan><tspan x="948" dy="15.36">shares ≥ 1 node with</tspan><tspan x="948" dy="15.36">{L, F1}!</tspan></text>
+<text x="948" y="386" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#FB7185"><tspan x="948" dy="0">Open risk: what if F2</tspan><tspan x="948" dy="14.72">(behind!) wins election?</tspan></text>
+<text x="600" y="568" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#F5B731" dominant-baseline="central">Majority quorum (2/3) + leader reads = strong consistency without waiting for the slowest node.</text>
+</svg>

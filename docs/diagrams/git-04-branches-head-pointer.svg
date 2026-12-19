@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="What a Git branch and HEAD really are: lightweight commit pointers isolating unfinished login work without breaking main">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Branches &amp; HEAD <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">a branch is just a movable pointer — HEAD is your &#x27;you are here&#x27; pin</tspan></text>
+<rect x="48" y="86" width="510" height="180" rx="10" fill="#1F1519" stroke="#FB7185" stroke-width="1.5"/>
+<text x="62" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">why not commit unfinished login.html onto main?</text>
+<text x="68" y="150" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9"><tspan x="68" dy="0">Multi-day features need save points — BUT pushing half-built</tspan><tspan x="68" dy="16.0">login.html to main breaks everyone&#x27;s working app on pull!</tspan></text>
+<rect x="68.0" y="212.0" width="470.0" height="32.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="303.0" y="228.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80" dominant-baseline="central">Fix: isolate work on its own branch → main stays clean ✓</text>
+<rect x="48" y="286" width="510" height="278" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,296 a10,10 0 0 1 10,-10 h490 a10,10 0 0 1 10,10 v24 h-510 z" fill="#22262E"/>
+<circle cx="64" cy="303" r="4.5" fill="#475569"/>
+<circle cx="78" cy="303" r="4.5" fill="#475569"/>
+<circle cx="92" cy="303" r="4.5" fill="#475569"/>
+<rect x="224.5" y="291" width="157.0" height="29" rx="5" fill="#181B20"/>
+<line x1="228.5" y1="292" x2="377.5" y2="292" stroke="#F5B731" stroke-width="2"/>
+<text x="303.0" y="306" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">branch commands</text>
+<text x="72" y="338" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.999438990182327" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="338" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8"><tspan fill="#94A3B8">$ git branch</tspan><tspan fill="#64748B">                    # list branches (* = current)</tspan></text>
+<rect x="50" y="349.5" width="506" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="349.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="361" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.999438990182327" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="361" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8"><tspan fill="#A78BFA">$ git switch -c feature/login</tspan><tspan fill="#64748B">    # create + switch (old: checkout -b)</tspan></text>
+<rect x="50" y="372.5" width="506" height="23" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="372.5" width="3.5" height="23" fill="#F5B731"/>
+<text x="72" y="384" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.999438990182327" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="384" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8"><tspan fill="#4ADE80">$ git add login.html &amp;&amp; git commit -m &quot;Add login page&quot;</tspan></text>
+<text x="72" y="407" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.999438990182327" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="407" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" fill="#F1F5F9"></text>
+<text x="72" y="430" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.999438990182327" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="430" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8"><tspan fill="#64748B"># Result: feature/login advances forward;</tspan></text>
+<text x="72" y="453" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.999438990182327" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="453" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8"><tspan fill="#38BDF8">#         main stays untouched on Add README!</tspan></text>
+<rect x="590" y="86" width="562" height="478" rx="10" fill="#181C22" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="604" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#A78BFA" dominant-baseline="central">what moves when you commit on feature/login</text>
+<circle cx="640" cy="350" r="14" fill="#141619" stroke="#323844" stroke-width="2"/>
+<line x1="654" y1="350" x2="706" y2="350" stroke="#323844" stroke-width="2"/>
+<circle cx="720" cy="350" r="14" fill="#141619" stroke="#323844" stroke-width="2"/>
+<line x1="734" y1="350" x2="786" y2="350" stroke="#323844" stroke-width="2"/>
+<circle cx="800" cy="350" r="14" fill="#141619" stroke="#323844" stroke-width="2"/>
+<line x1="814" y1="350" x2="866" y2="350" stroke="#323844" stroke-width="2"/>
+<circle cx="880" cy="350" r="14" fill="#141619" stroke="#323844" stroke-width="2"/>
+<rect x="809.6" y="392.0" width="140.8" height="30.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="880.0" y="407.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" dominant-baseline="central">main · origin/main</text>
+<path d="M894,344 Q957.0,258.0 1020,232" fill="none" stroke="#A78BFA" stroke-width="1.8"/>
+<circle cx="1020" cy="232" r="18" fill="#141619" stroke="#A78BFA" stroke-width="3"/>
+<text x="1020" y="274" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Add login page</text>
+<rect x="946.0" y="174.0" width="148.0" height="30.0" rx="7" fill="#141619" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="1020.0" y="189.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA" dominant-baseline="central">feature/login</text>
+<rect x="972.0" y="126.0" width="96.0" height="28.0" rx="7" fill="#332810" stroke="#F5B731" stroke-width="1.5"/>
+<text x="1020.0" y="140.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5B731" dominant-baseline="central">HEAD ↓</text>
+<text x="871" y="496" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F5B731"><tspan x="871" dy="0">HEAD → active branch → latest commit.</tspan><tspan x="871" dy="16.64">Only the branch under HEAD advances on commit!</tspan></text>
+</svg>

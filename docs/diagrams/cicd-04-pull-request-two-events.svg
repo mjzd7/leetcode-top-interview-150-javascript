@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Triggering workflow on both push and pull_request events while gating deploy with if: github.event_name == &#x27;push&#x27; so PRs test safely without deploying">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">on: pull_request <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">two events: test on PR (before merge) and test+deploy on push (after merge)</tspan></text>
+<rect x="48" y="86" width="515" height="290" rx="10" fill="#181B20" stroke="#323844" stroke-width="1.5"/>
+<path d="M48,96 a10,10 0 0 1 10,-10 h495 a10,10 0 0 1 10,10 v24 h-515 z" fill="#22262E"/>
+<circle cx="64" cy="103" r="4.5" fill="#475569"/>
+<circle cx="78" cy="103" r="4.5" fill="#475569"/>
+<circle cx="92" cy="103" r="4.5" fill="#475569"/>
+<rect x="145.0" y="91" width="321.0" height="29" rx="5" fill="#181B20"/>
+<line x1="149.0" y1="92" x2="462.0" y2="92" stroke="#F5B731" stroke-width="2"/>
+<text x="305.5" y="106" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9" dominant-baseline="central">ci.yml · two triggers + event guard</text>
+<text x="72" y="138.0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">1</text>
+<text x="82" y="138.0" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#38BDF8">on:</tspan></text>
+<text x="72" y="159.8181818181818" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">2</text>
+<text x="82" y="159.8181818181818" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#38BDF8">  push:</tspan></text>
+<text x="72" y="181.63636363636363" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">3</text>
+<text x="82" y="181.63636363636363" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">    branches: [main]</tspan></text>
+<rect x="50" y="192.54545454545453" width="511" height="21.818181818181817" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="192.54545454545453" width="3.5" height="21.818181818181817" fill="#F5B731"/>
+<text x="72" y="203.45454545454544" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">4</text>
+<text x="82" y="203.45454545454544" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">  pull_request:</tspan><tspan fill="#64748B">          # Run on PRs!</tspan></text>
+<text x="72" y="225.27272727272725" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">5</text>
+<text x="82" y="225.27272727272725" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F1F5F9">    branches: [main]</tspan></text>
+<text x="72" y="247.09090909090907" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">6</text>
+<text x="82" y="247.09090909090907" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2" fill="#F1F5F9"></text>
+<text x="72" y="268.9090909090909" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">7</text>
+<text x="82" y="268.9090909090909" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#94A3B8">jobs:</tspan></text>
+<text x="72" y="290.72727272727275" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">8</text>
+<text x="82" y="290.72727272727275" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">  test: ...</tspan></text>
+<text x="72" y="312.5454545454545" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">9</text>
+<text x="82" y="312.5454545454545" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#F5B731">  deploy:</tspan></text>
+<text x="72" y="334.3636363636364" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">10</text>
+<text x="82" y="334.3636363636364" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#4ADE80">    needs: test</tspan></text>
+<rect x="50" y="345.2727272727272" width="511" height="21.818181818181817" fill="rgba(245,183,49,0.14)"/>
+<rect x="50" y="345.2727272727272" width="3.5" height="21.818181818181817" fill="#F5B731"/>
+<text x="72" y="356.18181818181813" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.399999999999999" font-weight="500" fill="#64748B" dominant-baseline="central">11</text>
+<text x="82" y="356.18181818181813" dominant-baseline="central" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.2"><tspan fill="#FB7185">    if: </tspan><tspan fill="#FB7185">github.event_name == &#x27;push&#x27;</tspan></text>
+<rect x="48" y="404" width="515" height="164" rx="10" fill="#181C22" stroke="#FB923C" stroke-width="1.5"/>
+<text x="62" y="424" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB923C" dominant-baseline="central">why the &#x27;if:&#x27; line on deploy matters</text>
+<text x="68" y="464" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#F1F5F9" dominant-baseline="central">Without if: github.event_name == &#x27;push&#x27;, a PR would try to deploy</text>
+<text x="68" y="496" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#FB7185" dominant-baseline="central">Ben&#x27;s unmerged branch BEFORE anyone reviewed or merged it!</text>
+<text x="68" y="532" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#4ADE80" dominant-baseline="central">→ PRs run test only. Merges to main trigger push → test + deploy.</text>
+<rect x="596" y="86" width="556" height="224" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="610" y="106" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">event 1 · pull_request (Ben&#x27;s branch waiting to merge)</text>
+<rect x="630.0" y="152.0" width="130.0" height="44.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="695.0" y="174.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">✓ test</text>
+<line x1="760" y1="174" x2="830" y2="174" stroke="#323844" stroke-width="1.8" stroke-dasharray="4 3"/>
+<rect x="830.0" y="152.0" width="240.0" height="44.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="950.0" y="174.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#94A3B8" dominant-baseline="central">⊘ deploy (if != &#x27;push&#x27;)</text>
+<text x="874" y="250" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#38BDF8" dominant-baseline="central">Tests run BEFORE reaching main; live site untouched.</text>
+<rect x="596" y="344" width="556" height="224" rx="10" fill="#18211C" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="610" y="364" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">event 2 · push to main (after PR merges)</text>
+<rect x="630.0" y="410.0" width="130.0" height="44.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="695.0" y="432.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4ADE80" dominant-baseline="central">✓ test</text>
+<line x1="760" y1="432" x2="830" y2="432" stroke="#4ADE80" stroke-width="1.8" marker-end="url(#arr-green)"/>
+<rect x="830.0" y="410.0" width="240.0" height="44.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="950.0" y="432.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#4ADE80" dominant-baseline="central">🚀 deploy (event == &#x27;push&#x27;)</text>
+<text x="874" y="508" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="12.5" font-weight="500" fill="#4ADE80" dominant-baseline="central">Merged change runs full pipeline and updates GitHub Pages!</text>
+</svg>
