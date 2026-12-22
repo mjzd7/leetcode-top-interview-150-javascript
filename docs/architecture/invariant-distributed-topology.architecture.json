@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Invariant Distributed Topology & Runtime Reality",
+    "output": "docs/architecture/invariant-distributed-topology.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/mjzd7/leetcode-top-interview-150-javascript.git",
+      "revision": "c884b5c4775b387c75f79a5654d430fcfaab6d27"
+    },
+    "views": [
+      {
+        "id": "live_paths",
+        "label": "Live Request Paths",
+        "focus": ["browser_client", "vercel_edge", "api_auth", "api_judge", "api_chat", "github_oauth", "upstash_kv", "openai_primary", "tavily_api"],
+        "note": "Production traffic through invariant.mohitdagar.in to stateless functions and live external APIs."
+      },
+      {
+        "id": "static_fallback",
+        "label": "GitHub Pages Static Host",
+        "focus": ["browser_client", "gh_pages"],
+        "note": "GitHub Pages serves ./docs only; /api/* returns 404 and client falls back to localStorage."
+      },
+      {
+        "id": "runtime_gaps",
+        "label": "Unwired & In-Memory Gaps",
+        "focus": ["api_judge", "judge_rate_state", "api_chat", "semantic_cache", "tracing_sink", "llm_gateway", "groq_fallback", "dryrun_events", "upstash_kv"],
+        "note": "Process-local Maps, unwired llm-gateway.mjs with HALF_OPEN bug, stdout-only tracing, and unused KV helpers."
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "browser_client",
+      "type": "frontend",
+      "label": "Browser Client",
+      "sublabel": "portal + chat + dryrun",
+      "tag": "LIVE",
+      "pos": [25, 195],
+      "size": [165, 68],
+      "sources": [
+        { "path": "docs/index.html", "line": 3049, "end_line": 3156, "label": "auth/judge fetch + 404 fallback" },
+        { "path": "docs/chat-widget.js", "line": 1788, "end_line": 1812, "label": "POST /api/chat + 404 handling" },
+        { "path": "docs/dryrun/index.js", "line": 282, "end_line": 298, "label": "localStorage dryrun-events" }
+      ]
+    },
+    {
+      "id": "gh_pages",
+      "type": "cloud",
+      "label": "GitHub Pages",
+      "sublabel": "./docs static · /api/* 404",
+      "tag": "STATIC 404",
+      "pos": [25, 450],
+      "size": [165, 68],
+      "sources": [
+        { "path": ".github/workflows/deploy.yml", "line": 94, "end_line": 116, "label": "CI build + ./docs Pages deploy" }
+      ]
+    },
+    {
+      "id": "vercel_edge",
+      "type": "cloud",
+      "label": "Vercel Production",
+      "sublabel": "invariant.mohitdagar.in",
+      "tag": "LIVE",
+      "pos": [295, 195],
+      "size": [175, 68],
+      "sources": [
+        { "path": "vercel.json", "line": 1, "end_line": 40, "label": "docs/ output + /api CORS" }
+      ]
+    },
+    {
+      "id": "api_auth",
+      "type": "security",
+      "label": "/api/auth/*",
+      "sublabel": "login · callback · me · logout",
+      "tag": "LIVE",
+      "pos": [600, 65],
+      "size": [185, 66],
+      "sources": [
+        { "path": "api/auth/callback.mjs", "line": 21, "end_line": 89, "label": "OAuth exchange + sid cookie" },
+        { "path": "api/auth/me.mjs", "line": 20, "end_line": 45, "label": "session + readProgress" },
+        { "path": "api/_lib/session.mjs", "line": 52, "end_line": 93, "label": "HS256 + SESSION_EPOCH" }
+      ]
+    },
+    {
+      "id": "api_judge",
+      "type": "backend",
+      "label": "POST /api/judge/run",
+      "sublabel": "QuickJS 3s · 100KB cap",
+      "tag": "LIVE",
+      "pos": [600, 195],
+      "size": [185, 68],
+      "sources": [
+        { "path": "api/judge/run.mjs", "line": 53, "end_line": 137, "label": "QuickJS sandbox + recordPass" },
+        { "path": "api/_lib/problems.mjs", "line": 19, "end_line": 58, "label": "catalog + judge/tests loader" }
+      ]
+    },
+    {
+      "id": "judge_rate_state",
+      "type": "security",
+      "label": "judge rateState",
+      "sublabel": "process-local 20/60s Map",
+      "tag": "IN-MEMORY",
+      "pos": [600, 315],
+      "size": [185, 62],
+      "sources": [
+        { "path": "api/judge/run.mjs", "line": 9, "end_line": 24, "label": "process-local 20/60s rateState Map" }
+      ]
+    },
+    {
+      "id": "api_chat",
+      "type": "backend",
+      "label": "POST /api/chat",
+      "sublabel": "60s SSE · RAG + tools",
+      "tag": "LIVE",
+      "pos": [600, 448],
+      "size": [190, 100],
+      "sources": [
+        { "path": "api/chat.mjs", "line": 281, "end_line": 353, "label": "origin check + KV rate limits" },
+        { "path": "api/chat.mjs", "line": 484, "end_line": 550, "label": "streamTurn direct OpenAI client" },
+        { "path": "api/_lib/chat-security.mjs", "line": 296, "end_line": 423, "label": "Upstash sliding window + memory" }
+      ]
+    },
+    {
+      "id": "semantic_cache",
+      "type": "database",
+      "label": "semantic-cache.mjs",
+      "sublabel": "Map + hardcoded corpusHash",
+      "tag": "IN-MEMORY",
+      "pos": [520, 655],
+      "size": [185, 66],
+      "sources": [
+        { "path": "api/_lib/cache/semantic-cache.mjs", "line": 54, "end_line": 87, "label": "process-local scopeStore Map" },
+        { "path": "api/chat.mjs", "line": 374, "end_line": 383, "label": "corpusHash invariant-150-v3" }
+      ]
+    },
+    {
+      "id": "tracing_sink",
+      "type": "messagebus",
+      "label": "tracing.mjs",
+      "sublabel": "stdout JSON · no Langfuse HTTP",
+      "tag": "STDOUT ONLY",
+      "pos": [725, 655],
+      "size": [185, 66],
+      "sources": [
+        { "path": "api/_lib/telemetry/tracing.mjs", "line": 116, "end_line": 142, "label": "stdout JSON + noop remote sink" },
+        { "path": "api/chat.mjs", "line": 870, "end_line": 890, "label": "flushTrace on turn end" }
+      ]
+    },
+    {
+      "id": "llm_gateway",
+      "type": "backend",
+      "label": "llm-gateway.mjs",
+      "sublabel": "HALF_OPEN stampede · dead",
+      "tag": "UNWIRED",
+      "pos": [930, 655],
+      "size": [185, 66],
+      "sources": [
+        { "path": "api/_lib/gateway/llm-gateway.mjs", "line": 29, "end_line": 46, "label": "HALF_OPEN stampede bug" },
+        { "path": "api/_lib/gateway/llm-gateway.mjs", "line": 120, "end_line": 164, "label": "Groq fallback pool definition" },
+        { "path": "api/chat.mjs", "line": 38, "end_line": 45, "label": "imported; unused in streamTurn" }
+      ]
+    },
+    {
+      "id": "github_oauth",
+      "type": "external",
+      "label": "GitHub OAuth",
+      "sublabel": "read:user · token discarded",
+      "tag": "LIVE",
+      "pos": [1230, 65],
+      "size": [185, 66],
+      "sources": [
+        { "path": "api/auth/login.mjs", "line": 32, "end_line": 43, "label": "authorize redirect" },
+        { "path": "api/auth/callback.mjs", "line": 42, "end_line": 75, "label": "access_token + /user" }
+      ]
+    },
+    {
+      "id": "upstash_kv",
+      "type": "database",
+      "label": "Upstash REST KV",
+      "sublabel": "5s timeout · ratelimit + progress",
+      "tag": "LIVE",
+      "pos": [1230, 194],
+      "size": [185, 70],
+      "sources": [
+        { "path": "api/_lib/kv.mjs", "line": 20, "end_line": 73, "label": "REST KV 5s timeout + progress" },
+        { "path": "api/_lib/chat-security.mjs", "line": 332, "end_line": 356, "label": "Upstash slidingWindow ratelimit" }
+      ]
+    },
+    {
+      "id": "dryrun_events",
+      "type": "database",
+      "label": "dryrun-events",
+      "sublabel": "kv.mjs helpers · 0 callers",
+      "tag": "UNUSED KV",
+      "pos": [1540, 196],
+      "size": [175, 66],
+      "sources": [
+        { "path": "api/_lib/kv.mjs", "line": 86, "end_line": 123, "label": "unused dryrun-events KV helpers" }
+      ]
+    },
+    {
+      "id": "openai_primary",
+      "type": "external",
+      "label": "OpenAI Primary",
+      "sublabel": "gpt-4o-mini · key pool",
+      "tag": "LIVE",
+      "pos": [1230, 465],
+      "size": [185, 66],
+      "sources": [
+        { "path": "api/chat.mjs", "line": 194, "end_line": 208, "label": "direct OpenAI client pool" }
+      ]
+    },
+    {
+      "id": "tavily_api",
+      "type": "external",
+      "label": "Tavily Web API",
+      "sublabel": "web_search + fetch_page (8s)",
+      "tag": "LIVE",
+      "pos": [1230, 335],
+      "size": [185, 66],
+      "sources": [
+        { "path": "api/_lib/chat-web.mjs", "line": 25, "end_line": 106, "label": "Tavily 8s timeout + SSRF guard" }
+      ]
+    },
+    {
+      "id": "groq_fallback",
+      "type": "external",
+      "label": "Groq Fallback",
+      "sublabel": "llama-3.3-70b-versatile",
+      "tag": "UNWIRED",
+      "pos": [930, 795],
+      "size": [185, 66],
+      "sources": [
+        { "path": "api/_lib/gateway/llm-gateway.mjs", "line": 120, "end_line": 129, "label": "Groq OpenAI-compat fallback" }
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Vercel Production (invariant.mohitdagar.in)",
+      "wraps": [
+        "vercel_edge",
+        "api_auth",
+        "api_judge",
+        "judge_rate_state",
+        "api_chat",
+        "semantic_cache",
+        "tracing_sink",
+        "llm_gateway"
+      ],
+      "pad": 28
+    },
+    {
+      "kind": "security-group",
+      "label": "Stateless Serverless Functions (/api/*)",
+      "wraps": [
+        "api_auth",
+        "api_judge",
+        "judge_rate_state",
+        "api_chat",
+        "semantic_cache",
+        "tracing_sink",
+        "llm_gateway"
+      ],
+      "pad": 14
+    }
+  ],
+  "connections": [
+    {
+      "from": "browser_client",
+      "to": "vercel_edge",
+      "label": "HTTPS + CORS",
+      "variant": "emphasis"
+    },
+    {
+      "from": "browser_client",
+      "to": "gh_pages",
+      "label": "static 404 fallback",
+      "variant": "dashed"
+    },
+    {
+      "from": "vercel_edge",
+      "to": "api_auth",
+      "label": "OAuth + sid",
+      "variant": "security",
+      "fromSide": "top",
+      "toSide": "left",
+      "via": [[382.5, 98]]
+    },
+    {
+      "from": "vercel_edge",
+      "to": "api_judge",
+      "label": "POST + sid",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "from": "vercel_edge",
+      "to": "api_chat",
+      "label": "SSE POST",
+      "variant": "emphasis",
+      "fromSide": "bottom",
+      "toSide": "left",
+      "via": [[382.5, 498]]
+    },
+    {
+      "from": "api_auth",
+      "to": "github_oauth",
+      "label": "OAuth code + /user",
+      "variant": "security"
+    },
+    {
+      "from": "api_auth",
+      "to": "upstash_kv",
+      "label": "readProgress"
+    },
+    {
+      "from": "api_judge",
+      "to": "upstash_kv",
+      "label": "recordPass"
+    },
+    {
+      "from": "api_judge",
+      "to": "judge_rate_state",
+      "label": "checkRateLimit"
+    },
+    {
+      "from": "api_chat",
+      "to": "upstash_kv",
+      "label": "slidingWindow",
+      "variant": "security",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "from": "api_chat",
+      "to": "openai_primary",
+      "label": "SSE streamTurn",
+      "variant": "emphasis",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "from": "api_chat",
+      "to": "tavily_api",
+      "label": "web tools",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [[1218, 498], [1218, 368]]
+    },
+    {
+      "from": "api_chat",
+      "to": "semantic_cache",
+      "label": "lookup / store",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "api_chat",
+      "to": "tracing_sink",
+      "label": "flushTrace (200ms)",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "api_chat",
+      "to": "llm_gateway",
+      "label": "import only (dead)",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "llm_gateway",
+      "to": "groq_fallback",
+      "label": "never reached",
+      "variant": "dashed"
+    },
+    {
+      "from": "dryrun_events",
+      "to": "upstash_kv",
+      "label": "0 route callers",
+      "variant": "dashed",
+      "fromSide": "left",
+      "toSide": "right"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Dual-Hosting Split",
+      "items": [
+        "Vercel (invariant.mohitdagar.in) serves docs/ plus stateless /api/* functions",
+        "GitHub Pages serves ./docs only; /api/* 404s degrade to localStorage and logged-out UI",
+        "No /api/progress route exists: progress rides on GET /api/auth/me and POST /api/judge/run"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "Unwired & In-Memory Gaps",
+      "items": [
+        "llm-gateway.mjs is UNWIRED: streamTurn() uses local providerClient(); HALF_OPEN allows concurrent probes",
+        "semantic-cache.mjs and judge rateState (20/60s) use process-local Maps reset on cold starts",
+        "dryrun-events helpers in kv.mjs have 0 route callers; tracing.mjs logs JSON to stdout without Langfuse HTTP"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Live External Controls",
+      "items": [
+        "Upstash REST KV uses 5s AbortController timeout for progress and sliding-window chat rate limits",
+        "GitHub OAuth exchanges code server-side, discards token, and mints epoch-pinned HS256 sid cookie",
+        "Tavily web_search/fetch_page enforce 8s timeout plus private/loopback/CGNAT SSRF URL blocking"
+      ]
+    }
+  ]
+}

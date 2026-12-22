@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Invariant Evolution Roadmap (P0 → P1 → P2 Target State)",
+    "output": "docs/architecture/invariant-evolution-roadmap.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/mjzd7/leetcode-top-interview-150-javascript.git",
+      "revision": "c884b5c4775b387c75f79a5654d430fcfaab6d27"
+    },
+    "views": [
+      {
+        "id": "edge_client_target",
+        "label": "Edge & Client Target",
+        "focus": ["edge_csp_mermaid", "sharded_bundle", "dryrun_prediction_ui"],
+        "note": "Enforcing CSP, pinned Tailwind, strict article Mermaid, sharded >5 MiB modules, and deduped V12 Prediction UI."
+      },
+      {
+        "id": "p0_api_resilience",
+        "label": "P0 Hardened API & KV",
+        "focus": ["hardened_session", "wired_llm_gateway", "kv_semantic_cache", "kv_judge_runtime", "llm_providers", "upstash_kv"],
+        "note": "Wired gateway with canary fix + jitter backoff, KV semantic cache with real corpusHash, KV Judge limiter, Secure clear cookies."
+      },
+      {
+        "id": "p0_p1_observability_ci",
+        "label": "P0/P1 Observability & CI",
+        "focus": ["unified_cicd", "tracing_langfuse", "edge_csp_mermaid", "wired_llm_gateway"],
+        "note": "Langfuse HTTP sink with populated trace fields, Four Golden Signals p99 SLOs, and unified CI + verify gates."
+      },
+      {
+        "id": "p2_scale_out",
+        "label": "P2 Scale-Out (10× → 100×)",
+        "focus": ["async_queue_dlq", "postgres_pgvector", "judge_150_preview", "object_storage_cdn", "sharded_bundle", "dryrun_prediction_ui"],
+        "note": "Async queue + DLQ, Postgres tombstones + pgvector/BM25, 150-problem Judge + preview OAuth, and 35.21 MiB trace offload."
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "edge_csp_mermaid",
+      "type": "security",
+      "label": "Enforcing CSP & Mermaid",
+      "sublabel": "pinned Tailwind · strict mode",
+      "tag": "P0 TARGET",
+      "pos": [40, 60],
+      "size": [215, 72],
+      "sources": [
+        { "path": "vercel.json", "line": 33, "end_line": 39, "label": "Report-Only CSP target header" },
+        { "path": "docs/index.html", "line": 17, "end_line": 17, "label": "unpinned cdn.tailwindcss.com" },
+        { "path": "docs/index.html", "line": 2785, "end_line": 2806, "label": "article Mermaid loose vs strict" }
+      ]
+    },
+    {
+      "id": "sharded_bundle",
+      "type": "frontend",
+      "label": "Sharded Curriculum Data",
+      "sublabel": "docs/data/<module>.json >5 MiB",
+      "tag": "P2 TARGET",
+      "pos": [375, 60],
+      "size": [215, 72],
+      "sources": [
+        { "path": "docs/index.html", "line": 1929, "end_line": 1934, "label": "monolithic curriculum-data.js" },
+        { "path": "scripts/build-site.mjs", "line": 180, "end_line": 183, "label": "single curriculum-data.js emit" }
+      ]
+    },
+    {
+      "id": "dryrun_prediction_ui",
+      "type": "frontend",
+      "label": "Dry-Run & V12 Prediction",
+      "sublabel": "deduped player · dryrun-events",
+      "tag": "P1/P2 TARGET",
+      "pos": [710, 60],
+      "size": [215, 72],
+      "sources": [
+        { "path": "docs/dryrun/render.js", "line": 45, "end_line": 49, "label": "buildPresetPlayer duplication" },
+        { "path": "docs/dryrun/index.js", "line": 282, "end_line": 303, "label": "localStorage lt150:dryrun-events" }
+      ]
+    },
+    {
+      "id": "hardened_session",
+      "type": "security",
+      "label": "Auth & Secure Cookies",
+      "sublabel": "Secure clear · HMAC epoch",
+      "tag": "P0 TARGET",
+      "pos": [40, 240],
+      "size": [215, 72],
+      "sources": [
+        { "path": "api/_lib/session.mjs", "line": 172, "end_line": 210, "label": "clear cookies omit Secure" },
+        { "path": "api/_lib/session.mjs", "line": 128, "end_line": 147, "label": "PUBLIC_ORIGIN OAuth base" }
+      ]
+    },
+    {
+      "id": "wired_llm_gateway",
+      "type": "backend",
+      "label": "Wired LLM Gateway",
+      "sublabel": "canary fix · cooldown · jitter",
+      "tag": "P0 TARGET",
+      "pos": [375, 240],
+      "size": [215, 72],
+      "sources": [
+        { "path": "api/chat.mjs", "line": 38, "end_line": 45, "label": "gateway imported, unwired" },
+        { "path": "api/_lib/gateway/llm-gateway.mjs", "line": 29, "end_line": 46, "label": "HALF_OPEN canary stampede bug" },
+        { "path": "api/_lib/gateway/llm-gateway.mjs", "line": 134, "end_line": 164, "label": "keyIndex + Groq fallback" }
+      ]
+    },
+    {
+      "id": "kv_semantic_cache",
+      "type": "database",
+      "label": "KV Semantic Cache",
+      "sublabel": "real corpusHash · ctx hash",
+      "tag": "P0 TARGET",
+      "pos": [710, 240],
+      "size": [215, 72],
+      "sources": [
+        { "path": "api/chat.mjs", "line": 374, "end_line": 382, "label": "hardcoded invariant-150-v3" },
+        { "path": "api/_lib/cache/semantic-cache.mjs", "line": 54, "end_line": 74, "label": "in-memory Map + ctxSample" },
+        { "path": "scripts/build-site.mjs", "line": 224, "end_line": 232, "label": "guide-index.json corpusHash" }
+      ]
+    },
+    {
+      "id": "kv_judge_runtime",
+      "type": "backend",
+      "label": "Hardened Judge API",
+      "sublabel": "KV limiter · maxDuration",
+      "tag": "P0 TARGET",
+      "pos": [1045, 240],
+      "size": [215, 72],
+      "sources": [
+        { "path": "api/judge/run.mjs", "line": 9, "end_line": 24, "label": "in-memory 20/60s rateState" },
+        { "path": "api/judge/run.mjs", "line": 53, "end_line": 89, "label": "no maxDuration · 5 pilot slugs" }
+      ]
+    },
+    {
+      "id": "unified_cicd",
+      "type": "cloud",
+      "label": "Unified CI & Verify",
+      "sublabel": "test:ai · eval · gen-traces · csp",
+      "tag": "P0/P1 TARGET",
+      "pos": [40, 420],
+      "size": [215, 72],
+      "sources": [
+        { "path": ".github/workflows/deploy.yml", "line": 59, "end_line": 102, "label": "single job missing test:ai/eval" },
+        { "path": "package.json", "line": 27, "end_line": 31, "label": "verify vs test:ai/eval/csp drift" }
+      ]
+    },
+    {
+      "id": "tracing_langfuse",
+      "type": "cloud",
+      "label": "Langfuse Sink & SLOs",
+      "sublabel": "full trace fields · p99 signals",
+      "tag": "P0/P1 TARGET",
+      "pos": [375, 420],
+      "size": [215, 72],
+      "sources": [
+        { "path": "api/chat.mjs", "line": 870, "end_line": 890, "label": "unpopulated createTraceRecord" },
+        { "path": "api/_lib/telemetry/tracing.mjs", "line": 116, "end_line": 142, "label": "Langfuse check, no HTTP sink" }
+      ]
+    },
+    {
+      "id": "llm_providers",
+      "type": "external",
+      "label": "OpenAI + Groq Fallback",
+      "sublabel": "per-key 401/403/429 cooldown",
+      "tag": "P0 TARGET",
+      "pos": [710, 420],
+      "size": [215, 72],
+      "sources": [
+        { "path": "api/_lib/gateway/llm-gateway.mjs", "line": 108, "end_line": 129, "label": "OpenAI pool + Groq config" }
+      ]
+    },
+    {
+      "id": "upstash_kv",
+      "type": "database",
+      "label": "Upstash Redis KV",
+      "sublabel": "cache · limits · dryrun-events",
+      "tag": "P0 SHARED",
+      "pos": [1045, 420],
+      "size": [215, 72],
+      "sources": [
+        { "path": "api/_lib/kv.mjs", "line": 20, "end_line": 73, "label": "5s timeout + progress KV" },
+        { "path": "api/_lib/kv.mjs", "line": 94, "end_line": 123, "label": "unused dryrun-events helpers" }
+      ]
+    },
+    {
+      "id": "async_queue_dlq",
+      "type": "messagebus",
+      "label": "Async Queue + DLQ",
+      "sublabel": "Inngest / QStash · builds/evals",
+      "tag": "P2 SCALE",
+      "pos": [40, 600],
+      "size": [215, 72],
+      "sources": [
+        { "path": "package.json", "line": 10, "end_line": 28, "label": "sync gen:traces and eval:chat" },
+        { "path": "api/judge/run.mjs", "line": 91, "end_line": 136, "label": "sync QuickJS inside request" }
+      ]
+    },
+    {
+      "id": "postgres_pgvector",
+      "type": "database",
+      "label": "Postgres & pgvector/BM25",
+      "sublabel": "tombstones · versions · hybrid",
+      "tag": "P2 SCALE",
+      "pos": [375, 600],
+      "size": [215, 72],
+      "sources": [
+        { "path": "api/_lib/kv.mjs", "line": 66, "end_line": 73, "label": "set-union race without tombstones" },
+        { "path": "scripts/build-site.mjs", "line": 201, "end_line": 240, "label": "in-process guide-index.json" }
+      ]
+    },
+    {
+      "id": "judge_150_preview",
+      "type": "backend",
+      "label": "Judge 150 & Preview Auth",
+      "sublabel": "5 → 150 specs · preview OAuth",
+      "tag": "P2 SCALE",
+      "pos": [710, 600],
+      "size": [215, 72],
+      "sources": [
+        { "path": "api/_lib/problems.mjs", "line": 19, "end_line": 54, "label": "5 judge/tests vs 150 catalog" },
+        { "path": "api/_lib/session.mjs", "line": 128, "end_line": 147, "label": "PUBLIC_ORIGIN preview OAuth" }
+      ]
+    },
+    {
+      "id": "object_storage_cdn",
+      "type": "cloud",
+      "label": "Object Storage + CDN",
+      "sublabel": "35.21 MiB traces offload",
+      "tag": "P2 SCALE",
+      "pos": [1045, 600],
+      "size": [215, 72],
+      "sources": [
+        { "path": "scripts/build-site.mjs", "line": 251, "end_line": 259, "label": "publishDocTraces vs full goldens" }
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Edge & Client Target (P0 / P1 / P2)",
+      "wraps": ["edge_csp_mermaid", "sharded_bundle", "dryrun_prediction_ui"],
+      "pad": 16
+    },
+    {
+      "kind": "security-group",
+      "label": "P0 Hardened Stateless API & Resilience",
+      "wraps": ["hardened_session", "wired_llm_gateway", "kv_semantic_cache", "kv_judge_runtime"],
+      "pad": 16
+    },
+    {
+      "kind": "region",
+      "label": "P0/P1 Observability & CI/CD Gates",
+      "wraps": ["unified_cicd", "tracing_langfuse"],
+      "pad": 16
+    },
+    {
+      "kind": "region",
+      "label": "P2 Scale-Out Data & Async Plane (10× → 100×)",
+      "wraps": ["async_queue_dlq", "postgres_pgvector", "judge_150_preview", "object_storage_cdn"],
+      "pad": 16
+    }
+  ],
+  "connections": [
+    { "from": "edge_csp_mermaid", "to": "sharded_bundle", "label": "strict CSP", "variant": "security" },
+    { "from": "sharded_bundle", "to": "dryrun_prediction_ui", "label": "lazy shards", "variant": "default" },
+    { "from": "edge_csp_mermaid", "to": "hardened_session", "label": "Secure auth", "variant": "security" },
+    { "from": "sharded_bundle", "to": "wired_llm_gateway", "label": "POST /api/chat", "variant": "emphasis" },
+    {
+      "from": "dryrun_prediction_ui",
+      "to": "kv_judge_runtime",
+      "label": "dryrun-events",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "via": [[817.5, 186], [1152.5, 186]]
+    },
+    { "from": "hardened_session", "to": "wired_llm_gateway", "label": "HMAC sid", "variant": "security" },
+    { "from": "wired_llm_gateway", "to": "kv_semantic_cache", "label": "scopeKey KV", "variant": "emphasis" },
+    { "from": "wired_llm_gateway", "to": "tracing_langfuse", "label": "flushTrace", "variant": "emphasis" },
+    {
+      "from": "wired_llm_gateway",
+      "to": "llm_providers",
+      "label": "401/429 failover",
+      "variant": "emphasis",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "kv_semantic_cache",
+      "to": "upstash_kv",
+      "label": "KV store",
+      "variant": "default",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "kv_judge_runtime",
+      "to": "upstash_kv",
+      "label": "KV rate + events",
+      "variant": "security"
+    },
+    {
+      "from": "unified_cicd",
+      "to": "edge_csp_mermaid",
+      "label": "csp:hash gate",
+      "variant": "security",
+      "fromSide": "left",
+      "toSide": "left",
+      "via": [[10, 456], [10, 96]]
+    },
+    { "from": "unified_cicd", "to": "tracing_langfuse", "label": "eval:chat + SLO", "variant": "default" },
+    { "from": "unified_cicd", "to": "async_queue_dlq", "label": "enqueue jobs", "variant": "dashed" },
+    { "from": "async_queue_dlq", "to": "postgres_pgvector", "label": "index + state", "variant": "emphasis" },
+    { "from": "postgres_pgvector", "to": "judge_150_preview", "label": "tombstones", "variant": "emphasis" },
+    {
+      "from": "async_queue_dlq",
+      "to": "object_storage_cdn",
+      "label": "offload traces",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "bottom",
+      "via": [[147.5, 712], [1152.5, 712]]
+    },
+    {
+      "from": "object_storage_cdn",
+      "to": "dryrun_prediction_ui",
+      "label": "CDN trace fetch",
+      "variant": "dashed",
+      "fromSide": "right",
+      "toSide": "right",
+      "via": [[1295, 636], [1295, 96]]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "rose",
+      "title": "P0 Security, Gateway & Cache Hardening",
+      "items": [
+        "Wire llm-gateway.mjs into streamTurn(): fix HALF_OPEN single-canary stampede, add per-key 401/403/429 cooldown, exponential backoff + jitter, and Groq fallback",
+        "Back semantic-cache.mjs with Upstash KV, pass guide-index.json corpusHash instead of 'invariant-150-v3', and replace ctxSample prefix truncation with normalized SHA-256 context hashing",
+        "Move Judge rateState Map to Upstash KV, export maxDuration on api/judge/run.mjs, add Secure to clearSessionCookieHeader / clearOauthStateCookieHeader, enforce CSP, pin Tailwind, and set article Mermaid securityLevel: 'strict'"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "P0/P1 Observability, Hygiene & CI/CD Parity",
+      "items": [
+        "Implement Langfuse HTTP sink inside tracing.mjs (200ms bound), populate ttftMs, rag, outputGuard, fallbackUsed, and circuitState in createTraceRecord(), and alert on Four Golden Signals p99 SLOs",
+        "Unify .github/workflows/deploy.yml and npm run verify to run test:ai, eval:chat, test:gen-traces, and csp:hash drift checks in gated stages",
+        "Deduplicate buildPresetPlayer between docs/dryrun/render.js and index.js, and reconcile stale 175/159 guide counts to 217"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "P2 Scale-Out Plane (10× → 100×)",
+      "items": [
+        "Shard curriculum-data.js into docs/data/<module>.json at the >5 MiB bundle inflection point and offload 35.21 MiB execution traces (docs/traces/) to Object Storage + CDN",
+        "Introduce Async Queue + DLQ (Inngest / Upstash QStash) for trace builds, eval:chat batches, and async Judge runs",
+        "Migrate progress sync from set-union KV to Postgres/Supabase with tombstones/versions + pgvector/BM25, expand Judge from 5 → 150 problems with preview OAuth support, and ship V12 Prediction UI wired to dryrun-events"
+      ]
+    }
+  ]
+}

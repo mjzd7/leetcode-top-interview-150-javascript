@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Invariant end-to-end topology: browser portal to Vercel serverless API and GitHub Pages static host, Upstash KV, OpenAI, Groq, Tavily, GitHub OAuth, with live versus unwired badges on llm-gateway, semantic-cache, judge rateState and dryrun-events">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Invariant · end-to-end topology <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">portal → Vercel /api/* + GitHub Pages → externals</tspan></text>
+<rect x="48" y="92" width="250" height="252" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="62" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">Browser · vanilla DOM portal</text>
+<rect x="64.0" y="136.0" width="218.0" height="34.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="173.0" y="153.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">index.html  214,412 B</text>
+<rect x="58.3" y="180.0" width="229.4" height="34.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="173.0" y="197.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">curriculum-data.js  3,586,698 B</text>
+<rect x="64.0" y="224.0" width="218.0" height="34.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="173.0" y="241.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">chat-widget.js  130,890 B</text>
+<rect x="64.0" y="268.0" width="218.0" height="34.0" rx="7" fill="#141619" stroke="#323844" stroke-width="1.5"/>
+<text x="173.0" y="285.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F1F5F9" dominant-baseline="central">cursor.js  19,734 B</text>
+<rect x="330" y="92" width="430" height="252" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="344" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">Vercel serverless · /api/*</text>
+<rect x="346.0" y="136.0" width="398.0" height="34.0" rx="7" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="545.0" y="153.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central">/api/chat  —  60 s · 52 s budget · SSE</text>
+<rect x="346.0" y="180.0" width="398.0" height="34.0" rx="7" fill="#141619" stroke="#FB7185" stroke-width="1.5"/>
+<text x="545.0" y="197.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185" dominant-baseline="central">/api/judge/run  —  QuickJS · 3000 ms deadline</text>
+<rect x="346.0" y="224.0" width="398.0" height="34.0" rx="7" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="545.0" y="241.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">/api/auth/*  —  4 routes · HMAC sid cookie</text>
+<rect x="346.0" y="268.0" width="398.0" height="34.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="545.0" y="285.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" dominant-baseline="central">/api/_lib/*  —  RAG · sandbox · session · KV</text>
+<rect x="792" y="92" width="360" height="252" rx="10" fill="#181C22" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="806" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#A78BFA" dominant-baseline="central">Managed externals</text>
+<rect x="806.0" y="136.0" width="332.0" height="32.0" rx="7" fill="#141619" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="972.0" y="152.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF" dominant-baseline="central">Upstash REST KV · 5 s timeout</text>
+<rect x="806.0" y="178.0" width="332.0" height="32.0" rx="7" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="972.0" y="194.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5B731" dominant-baseline="central">OpenAI · primary model</text>
+<rect x="806.0" y="220.0" width="332.0" height="32.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="972.0" y="236.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" dominant-baseline="central">Groq · llama-3.3-70b</text>
+<rect x="806.0" y="262.0" width="332.0" height="32.0" rx="7" fill="#141619" stroke="#FB923C" stroke-width="1.5"/>
+<text x="972.0" y="278.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FB923C" dominant-baseline="central">Tavily · web search / fetch</text>
+<rect x="806.0" y="304.0" width="332.0" height="32.0" rx="7" fill="#141619" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="972.0" y="320.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">GitHub OAuth · 4 routes</text>
+<line x1="298" y1="210" x2="330" y2="210" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<line x1="760" y1="210" x2="792" y2="210" stroke="#A78BFA" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+<rect x="48" y="370" width="712" height="106" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="62" y="390" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">GitHub Pages · ./docs — read-only static host</text>
+<text x="66" y="428" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9">Same-origin /api/* degrades gracefully; guides and diagrams still read.</text>
+<text x="66" y="454" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#94A3B8">Preview deployments need PUBLIC_ORIGIN or a second OAuth app.</text>
+<rect x="792" y="370" width="360" height="106" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="806" y="390" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">Vercel · invariant.mohitdagar.in</text>
+<text x="810" y="428" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="12" font-weight="500" fill="#F1F5F9">Full functionality: chat, judge, auth, KV.</text>
+<text x="810" y="454" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#94A3B8">buildCommand: npm run build:deploy</text>
+<rect x="48" y="500" width="266" height="140" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="62" y="520" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">llm-gateway.mjs</text>
+<rect x="106.0" y="524.0" width="150.0" height="30.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="181.0" y="539.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">UNWIRED</text>
+<text x="62" y="582" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8"><tspan x="62" dy="0">imported, never called</tspan><tspan x="62" dy="14.08">inside streamTurn()</tspan></text>
+<rect x="330" y="500" width="266" height="140" rx="10" fill="#181C22" stroke="#FB923C" stroke-width="1.5"/>
+<text x="344" y="520" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB923C" dominant-baseline="central">semantic-cache.mjs</text>
+<rect x="388.0" y="524.0" width="150.0" height="30.0" rx="7" fill="#3A2410" stroke="#FB923C" stroke-width="1.5"/>
+<text x="463.0" y="539.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB923C" dominant-baseline="central">IN-MEMORY</text>
+<text x="344" y="582" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8"><tspan x="344" dy="0">Map, not shared across</tspan><tspan x="344" dy="14.08">instances; corpusHash</tspan></text>
+<rect x="612" y="500" width="266" height="140" rx="10" fill="#181C22" stroke="#FB923C" stroke-width="1.5"/>
+<text x="626" y="520" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB923C" dominant-baseline="central">judge rateState</text>
+<rect x="670.0" y="524.0" width="150.0" height="30.0" rx="7" fill="#3A2410" stroke="#FB923C" stroke-width="1.5"/>
+<text x="745.0" y="539.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB923C" dominant-baseline="central">IN-MEMORY</text>
+<text x="626" y="582" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8"><tspan x="626" dy="0">process-local Map —</tspan><tspan x="626" dy="14.08">multi-instance bypass</tspan></text>
+<rect x="894" y="500" width="266" height="140" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="908" y="520" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">dryrun-events</text>
+<rect x="952.0" y="524.0" width="150.0" height="30.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="1027.0" y="539.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#FB7185" dominant-baseline="central">UNUSED</text>
+<text x="908" y="582" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8"><tspan x="908" dy="0">written to KV but</tspan><tspan x="908" dy="14.08">no API route reads it</tspan></text>
+</svg>

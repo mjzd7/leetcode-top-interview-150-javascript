@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Stateless HMAC-SHA256 session cookie and SESSION_EPOCH instant global kill-switch: login start, callback, sid cookie, verification pipeline, and gaps">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Stateless Auth &amp; SESSION_EPOCH <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">HMAC sid · zero DB · instant kill-switch</tspan></text>
+<rect x="48" y="92" width="258" height="186" rx="10" fill="#181C22" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="62" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2DD4BF" dominant-baseline="central">1 · Login start</text>
+<text x="62" y="132" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#F5B731">api/auth/login.mjs</text>
+<text x="62" y="160" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">randomToken(16) -&gt; state</text>
+<text x="62" y="181" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">oauth_state cookie:</text>
+<text x="62" y="202" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">  HttpOnly · SameSite=Lax</text>
+<text x="62" y="223" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">  Max-Age=600 (+Secure prod)</text>
+<text x="62" y="244" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">redirect_uri = appBaseUrl(req)</text>
+<text x="62" y="265" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">github.com/login/oauth/...</text>
+<line x1="308" y1="185" x2="376" y2="185" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+<rect x="330" y="92" width="258" height="186" rx="10" fill="#181C22" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="344" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2DD4BF" dominant-baseline="central">2 · Callback</text>
+<text x="344" y="132" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#F5B731">api/auth/callback.mjs</text>
+<text x="344" y="160" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">state === oauth_state cookie</text>
+<text x="344" y="181" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">else -&gt; /?login_error=invalid_state</text>
+<text x="344" y="202" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">POST github access_token</text>
+<text x="344" y="223" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">fetch /user -&gt; id + login</text>
+<text x="344" y="244" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">GitHub token DISCARDED at once</text>
+<text x="344" y="265" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">mint sid -&gt; 302 redirect home</text>
+<line x1="590" y1="185" x2="658" y2="185" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+<rect x="612" y="92" width="258" height="186" rx="10" fill="#181C22" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="626" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2DD4BF" dominant-baseline="central">3 · sid cookie</text>
+<text x="626" y="132" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#F5B731">api/_lib/session.mjs</text>
+<text x="626" y="160" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">base64url(payload).base64url(sig)</text>
+<text x="626" y="181" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">payload: githubId, login,</text>
+<text x="626" y="202" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">  epoch, iat, exp (30 days)</text>
+<text x="626" y="223" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">HMAC-SHA256(SESSION_SECRET)</text>
+<text x="626" y="244" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">HttpOnly · Path=/ · SameSite=Lax</text>
+<text x="626" y="265" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">+ Secure in prod / COOKIE_SECURE=1</text>
+<line x1="872" y1="185" x2="940" y2="185" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+<rect x="894" y="92" width="258" height="186" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="908" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">4 · Every request</text>
+<text x="908" y="132" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#F5B731">getSession(req)</text>
+<text x="908" y="160" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">no SESSION_SECRET -&gt; null</text>
+<text x="908" y="181" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">  fail closed</text>
+<text x="908" y="202" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">timingSafeEqual(sig, expected)</text>
+<text x="908" y="223" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">sig length checked first</text>
+<text x="908" y="244" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">exp * 1000 &gt; Date.now()</text>
+<text x="908" y="265" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#F1F5F9">payload.epoch === sessionEpoch()</text>
+<rect x="48" y="292" width="700" height="182" rx="10" fill="#181C22" stroke="#20242C" stroke-width="1.5"/>
+<text x="62" y="312" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">Per-request verification pipeline · zero network</text>
+<rect x="68.0" y="336.0" width="152.0" height="34.0" rx="7" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="144.0" y="353.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" dominant-baseline="central">1  parse cookie</text>
+<rect x="236.0" y="336.0" width="152.0" height="34.0" rx="7" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="312.0" y="353.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5B731" dominant-baseline="central">2  timingSafeEqual</text>
+<rect x="404.0" y="336.0" width="152.0" height="34.0" rx="7" fill="#141619" stroke="#FB923C" stroke-width="1.5"/>
+<text x="480.0" y="353.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB923C" dominant-baseline="central">3  exp check</text>
+<rect x="572.0" y="336.0" width="152.0" height="34.0" rx="7" fill="#141619" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="648.0" y="353.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA" dominant-baseline="central">4  epoch match</text>
+<text x="68" y="406" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F1F5F9">sid = base64url(payload) . base64url(HMAC_SHA256(payload, SESSION_SECRET))</text>
+<text x="68" y="432" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#94A3B8">payload = { githubId, login, epoch, iat, exp }</text>
+<text x="68" y="456" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">Bad signature, malformed payload, expired, or retired epoch returns null.</text>
+<rect x="772" y="292" width="380" height="182" rx="10" fill="#181C22" stroke="#FB7185" stroke-width="1.5"/>
+<text x="786" y="312" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB7185" dominant-baseline="central">SESSION_EPOCH · zero-DB kill-switch</text>
+<rect x="790.0" y="332.0" width="344.0" height="32.0" rx="7" fill="#122B1E" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="962.0" y="348.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4ADE80" dominant-baseline="central">epoch 1 -&gt; every token verifies</text>
+<text x="962" y="386" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B731">operator bumps 1 -&gt; 2</text>
+<rect x="790.0" y="400.0" width="344.0" height="32.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="962.0" y="416.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FB7185" dominant-baseline="central">epoch 1 tokens -&gt; all rejected</text>
+<text x="962" y="456" text-anchor="middle" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#94A3B8">read per call; non-integer / &lt;1 env falls back to 1</text>
+<rect x="48" y="492" width="1104" height="132" rx="10" fill="#181C22" stroke="#FB923C" stroke-width="1.5"/>
+<text x="62" y="512" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB923C" dominant-baseline="central">Verified gaps &amp; honest notes (api/_lib/session.mjs)</text>
+<text x="68" y="550" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F9">• clearSessionCookieHeader() / clearOauthStateCookieHeader() omit Secure — they should reuse the same cookieSecure() rule as the setting path.</text>
+<text x="68" y="578" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F9">• Preview deployments: api/auth/login.mjs logs auth.login_preview_origin when VERCEL_ENV=preview &amp;&amp; !PUBLIC_ORIGIN; set PUBLIC_ORIGIN or a second GitHub OAuth App.</text>
+<text x="68" y="606" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F9">• api/auth/me.mjs answers HTTP 200 {authenticated:false} for browser probes (sec-fetch-mode or x-soft-auth:1); plain clients still receive 401.</text>
+</svg>

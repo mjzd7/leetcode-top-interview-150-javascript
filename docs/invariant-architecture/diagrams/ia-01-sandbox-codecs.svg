@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="QuickJS WASM sandbox with a 16 MiB memory limit, five codecs json tree list ops graph and six equivalence comparators used by the judge">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">QuickJS sandbox · codecs &amp; comparators <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">5 codecs · 6 comparators · 3 verify modes</tspan></text>
+<rect x="48" y="92" width="292" height="196" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="62" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">Input</text>
+<text x="64" y="148" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9">authored solution JS</text>
+<text x="64" y="184" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11.5" font-weight="500" fill="#94A3B8">6 baked-in polyfills:</text>
+<text x="64" y="222" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#2DD4BF"><tspan x="64" dy="0">ListNode · TreeNode</tspan><tspan x="64" dy="14.08">PriorityQueue · FastQueue</tspan><tspan x="64" dy="14.08">DisjointSetUnion · Trie</tspan></text>
+<rect x="368" y="92" width="440" height="196" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="382" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">QuickJS WASM · isolated</text>
+<text x="386" y="148" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F5B731">16 MiB memory · 3000 ms deadline</text>
+<text x="386" y="184" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F1F5F9">100,000 log-char cap</text>
+<text x="386" y="222" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8"><tspan x="386" dy="0">__VERDICT__ channel escapes</tspan><tspan x="386" dy="14.08">log truncation; shouldInterrupt</tspan><tspan x="386" dy="14.08">AfterDeadline halts runaway code</tspan></text>
+<line x1="340" y1="190" x2="368" y2="190" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+<rect x="836" y="92" width="316" height="196" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="850" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">6 comparators</text>
+<text x="852" y="146" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#4ADE80"><tspan x="852" dy="0">exact · order-insensitive</tspan><tspan x="852" dy="14.08">multiset · shape-only</tspan><tspan x="852" dy="14.08">int-with-tolerance (1e-9)</tspan><tspan x="852" dy="14.08">ops-terminal-state-and-outputs</tspan></text>
+<text x="852" y="258" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">verdict, not string match</text>
+<line x1="808" y1="190" x2="836" y2="190" stroke="#F5B731" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+<text x="48" y="322" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="13" font-weight="700" fill="#F5B731">5 codecs · Function.prototype.toString() lifting · 150 guides covered</text>
+<rect x="48" y="344" width="206" height="84" rx="10" fill="#141619" stroke="#F5B731" stroke-width="1.5"/>
+<text x="62" y="364" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">json</text>
+<text x="151" y="394" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">101 guides</text>
+<rect x="270" y="344" width="206" height="84" rx="10" fill="#141619" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="284" y="364" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">tree</text>
+<text x="373" y="394" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">20 guides</text>
+<rect x="492" y="344" width="206" height="84" rx="10" fill="#141619" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="506" y="364" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2DD4BF" dominant-baseline="central">list</text>
+<text x="595" y="394" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">13 guides</text>
+<rect x="714" y="344" width="206" height="84" rx="10" fill="#141619" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="728" y="364" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#A78BFA" dominant-baseline="central">graph</text>
+<text x="817" y="394" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">9 guides</text>
+<rect x="936" y="344" width="206" height="84" rx="10" fill="#141619" stroke="#FB923C" stroke-width="1.5"/>
+<text x="950" y="364" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB923C" dominant-baseline="central">ops</text>
+<text x="1039" y="394" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F5F9" dominant-baseline="central">7 guides</text>
+<rect x="48" y="452" width="1104" height="190" rx="10" fill="#181C22" stroke="#60A5FA" stroke-width="1.5"/>
+<text x="62" y="472" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#60A5FA" dominant-baseline="central">Lossless wire serializer + three verify modes</text>
+<text x="66" y="508" text-anchor="start" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F1F5F9">undefined · NaN · ±Infinity · -0 · BigInt · Map / Set · typed arrays · {__ref: N} cycles</text>
+<text x="66" y="548" text-anchor="start" font-family="'Georgia', 'Times New Roman', serif" font-size="11" font-weight="500" fill="#94A3B8">Modes: official pilot PROBLEMS · custom testCases (__fnCandidates / regex eval + __deepEqual) · standalone script</text>
+<rect x="66.0" y="586.0" width="1068.0" height="38.0" rx="7" fill="#33141C" stroke="#FB7185" stroke-width="1.5"/>
+<text x="600.0" y="605.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB7185" dominant-baseline="central">Judge today: GitHub OAuth + 5 pilot problems; run.mjs has no maxDuration export</text>
+</svg>

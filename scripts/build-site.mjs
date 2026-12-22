@@ -29,6 +29,7 @@ const GUIDE_DIRS = [
   { dir: 'docs/distributed-systems', category: 'DISTRIBUTED SYSTEMS', pattern: 'First-Principles Distributed Systems' },
   { dir: 'docs/ci-cd', category: 'CI/CD', pattern: 'Continuous Integration & Deployment' },
   { dir: 'docs/git', category: 'GIT', pattern: 'Git & GitHub Internals' },
+  { dir: 'docs/invariant-architecture', category: 'INVARIANT ARCHITECTURE', pattern: 'Invariant Architecture & Evolution' },
   { dir: 'Advanced Algorithms', category: 'ADVANCED ALGORITHMS', pattern: 'Harvard CS 224 · Advanced Algorithms' },
 ];
 // Portal-internal files inside the guide dirs (never curriculum items).
@@ -127,7 +128,8 @@ const CATEGORY_ORDER = {
   'DISTRIBUTED SYSTEMS': 7,
   'CI/CD': 8,
   'GIT': 9,
-  'ADVANCED ALGORITHMS': 10,
+  'INVARIANT ARCHITECTURE': 10,
+  'ADVANCED ALGORITHMS': 11,
 };
 const orderKey = (name) => (name in CATEGORY_ORDER ? CATEGORY_ORDER[name] : 5);
 curriculum.sort((a, b) => orderKey(a.category) - orderKey(b.category));
@@ -140,6 +142,7 @@ for (const sourceRoot of [
   path.join(DOCS_DIR, 'distributed-systems'),
   path.join(DOCS_DIR, 'ci-cd'),
   path.join(DOCS_DIR, 'git'),
+  path.join(DOCS_DIR, 'invariant-architecture'),
 ]) {
   for (const assetSubdir of ['diagrams', 'video-assets']) {
     const srcAssetDir = path.join(sourceRoot, assetSubdir);

@@ -1,0 +1,288 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Invariant CI/CD, Verification & Drift Pipeline",
+    "quality_profile": "showcase",
+    "output": "docs/architecture/invariant-cicd-git-pipeline.html",
+    "repository": {
+      "url": "https://github.com/mjzd7/leetcode-top-interview-150-javascript.git",
+      "revision": "c884b5c4775b387c75f79a5654d430fcfaab6d27"
+    }
+  },
+  "lanes": [
+    { "id": "local", "label": "Local Dev & npm run verify" },
+    { "id": "ci", "label": "GitHub Actions deploy.yml (30m)" },
+    { "id": "drift", "label": "Blind Spots & Gate Drift", "variant": "exception" },
+    { "id": "vercel", "label": "Vercel Build & Rollback" }
+  ],
+  "phases": [
+    { "id": "trigger", "label": "Trigger & Local", "fromCol": 0, "toCol": 1 },
+    { "id": "gates", "label": "Validation & Traces", "fromCol": 2, "toCol": 3, "variant": "emphasis" },
+    { "id": "release", "label": "Bundle, E2E & Deploy", "fromCol": 4, "toCol": 5, "variant": "dashed" }
+  ],
+  "groups": [
+    { "id": "local_loop", "label": "Local-only verify drift", "lane": "local", "fromCol": 0, "toCol": 1 },
+    { "id": "ci_job", "label": "Single build-and-deploy job", "lane": "ci", "fromCol": 1, "toCol": 5, "variant": "emphasis" },
+    { "id": "vercel_flow", "label": "Parallel Vercel prod + recovery", "lane": "vercel", "fromCol": 0, "toCol": 5, "variant": "dashed" }
+  ],
+  "mainPath": ["git_event", "ci_validate", "ci_tests", "ci_traces", "ci_e2e", "gh_pages"],
+  "semanticChecks": {
+    "allowedRoots": ["local_dev"],
+    "allowedTerminals": ["verify_only_9", "gh_pages", "skip_docs", "omitted_evals", "csp_drift", "rollback"],
+    "requiredEdges": [
+      { "from": "local_dev", "to": "git_event" },
+      { "from": "git_event", "to": "vercel_hook" },
+      { "from": "ci_e2e", "to": "gh_pages" }
+    ],
+    "requiredPaths": [
+      { "from": "git_event", "to": "gh_pages" },
+      { "from": "vercel_hook", "to": "rollback" }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "local_dev",
+      "lane": "local",
+      "col": 0,
+      "type": "backend",
+      "label": "npm run verify",
+      "sublabel": "19-step local gate",
+      "tag": "manual pre-push",
+      "width": 124,
+      "sources": [
+        { "path": "package.json", "line": 31, "label": "verify script" }
+      ]
+    },
+    {
+      "id": "verify_only_9",
+      "lane": "local",
+      "col": 1,
+      "type": "messagebus",
+      "label": "9 Verify-Only",
+      "sublabel": "envelope·codecs·dryrun",
+      "tag": "omitted in deploy.yml",
+      "width": 124,
+      "sources": [
+        { "path": "package.json", "line": 13, "end_line": 15, "label": "serialize/validate/envelope" },
+        { "path": "package.json", "line": 36, "end_line": 41, "label": "codecs through dryrun-render" }
+      ]
+    },
+    {
+      "id": "git_event",
+      "lane": "ci",
+      "col": 0,
+      "type": "external",
+      "label": "Push / PR",
+      "sublabel": "main · PR · dispatch",
+      "tag": "triggers CI + Vercel",
+      "width": 116,
+      "sources": [
+        { "path": ".github/workflows/deploy.yml", "line": 3, "end_line": 9, "label": "workflow triggers" }
+      ]
+    },
+    {
+      "id": "ci_validate",
+      "lane": "ci",
+      "col": 1,
+      "type": "cloud",
+      "label": "delta + validate",
+      "sublabel": "npm ci · 0.18.2 · sg",
+      "tag": "timeout 30m",
+      "width": 132,
+      "sources": [
+        { "path": ".github/workflows/deploy.yml", "line": 20, "end_line": 60, "label": "setup, delta, validate" },
+        { "path": "scripts/validate-guide.mjs", "line": 65, "end_line": 80, "label": "sg scan guard" }
+      ]
+    },
+    {
+      "id": "ci_tests",
+      "lane": "ci",
+      "col": 2,
+      "type": "backend",
+      "label": "Unit + Audit",
+      "sublabel": "test·judge·chat·fonts",
+      "tag": "audit:check · blocks",
+      "width": 132,
+      "sources": [
+        { "path": ".github/workflows/deploy.yml", "line": 62, "end_line": 80, "label": "test through audit:check" },
+        { "path": "scripts/test-runner.mjs", "line": 1969, "end_line": 1975, "label": "implicit gen-blocks" }
+      ]
+    },
+    {
+      "id": "ci_traces",
+      "lane": "ci",
+      "col": 3,
+      "type": "messagebus",
+      "label": "Traces & Sandbox",
+      "sublabel": "gen·test:trace·runner",
+      "tag": "QuickJS ~190s CI-only",
+      "width": 132,
+      "sources": [
+        { "path": ".github/workflows/deploy.yml", "line": 82, "end_line": 92, "label": "trace generation & runner" },
+        { "path": "package.json", "line": 34, "end_line": 35, "label": "test:trace & test:trace-runner" }
+      ]
+    },
+    {
+      "id": "ci_e2e",
+      "lane": "ci",
+      "col": 4,
+      "type": "frontend",
+      "label": "Build + E2E",
+      "sublabel": "build · 10 specs",
+      "tag": "chromium headless",
+      "width": 124,
+      "sources": [
+        { "path": ".github/workflows/deploy.yml", "line": 94, "end_line": 101, "label": "build & playwright test" },
+        { "path": "package.json", "line": 9, "label": "build script" }
+      ]
+    },
+    {
+      "id": "gh_pages",
+      "lane": "ci",
+      "col": 5,
+      "type": "cloud",
+      "label": "Pages Deploy",
+      "sublabel": "./docs · deploy-pages",
+      "tag": "if: event == push",
+      "width": 124,
+      "sources": [
+        { "path": ".github/workflows/deploy.yml", "line": 103, "end_line": 116, "label": "push-gated Pages deploy" }
+      ]
+    },
+    {
+      "id": "skip_docs",
+      "lane": "drift",
+      "col": 1,
+      "type": "security",
+      "label": "SKIP_DIRS docs/",
+      "sublabel": "validate + audit skip",
+      "tag": "portal unvalidated",
+      "width": 128,
+      "sources": [
+        { "path": "scripts/validate-guide.mjs", "line": 233, "label": "validate SKIP_DIRS" },
+        { "path": "scripts/audit-curriculum.mjs", "line": 36, "label": "audit SKIP_DIRS" }
+      ]
+    },
+    {
+      "id": "omitted_evals",
+      "lane": "drift",
+      "col": 2,
+      "type": "security",
+      "label": "Omitted AI/Eval",
+      "sublabel": "test:ai(5)·eval:chat(30)",
+      "tag": "+ test:gen-traces",
+      "width": 132,
+      "sources": [
+        { "path": "package.json", "line": 19, "label": "test:gen-traces" },
+        { "path": "package.json", "line": 27, "end_line": 28, "label": "test:ai & eval:chat" },
+        { "path": "scripts/eval-chat.mjs", "line": 19, "end_line": 30, "label": "30-case eval harness" }
+      ]
+    },
+    {
+      "id": "csp_drift",
+      "lane": "drift",
+      "col": 4,
+      "type": "security",
+      "label": "CSP Hash Drift",
+      "sublabel": "csp:hash vs vercel.json",
+      "tag": "not gated in CI/verify",
+      "width": 128,
+      "sources": [
+        { "path": "scripts/refresh-csp-hash.mjs", "line": 15, "end_line": 32, "label": "CSP hash check" },
+        { "path": "package.json", "line": 30, "label": "csp:hash script" }
+      ]
+    },
+    {
+      "id": "vercel_hook",
+      "lane": "vercel",
+      "col": 0,
+      "type": "external",
+      "label": "Vercel Webhook",
+      "sublabel": "parallel push main",
+      "tag": "vercel.json",
+      "width": 120,
+      "sources": [
+        { "path": "vercel.json", "line": 1, "end_line": 6, "label": "Vercel build config" }
+      ]
+    },
+    {
+      "id": "vercel_build",
+      "lane": "vercel",
+      "col": 2,
+      "type": "backend",
+      "label": "build:deploy",
+      "sublabel": "blocks·traces·build",
+      "tag": "skips test suites",
+      "width": 124,
+      "sources": [
+        { "path": "package.json", "line": 10, "label": "build:deploy command" },
+        { "path": "vercel.json", "line": 4, "label": "buildCommand" }
+      ]
+    },
+    {
+      "id": "vercel_host",
+      "lane": "vercel",
+      "col": 3,
+      "type": "cloud",
+      "label": "Vercel Prod",
+      "sublabel": "docs/ + api/chat.mjs",
+      "tag": "CSP-Report-Only",
+      "width": 124,
+      "sources": [
+        { "path": "vercel.json", "line": 5, "end_line": 11, "label": "docs/ + api/chat.mjs" },
+        { "path": "vercel.json", "line": 33, "end_line": 38, "label": "CSP-Report-Only header" }
+      ]
+    },
+    {
+      "id": "rollback",
+      "lane": "vercel",
+      "col": 5,
+      "type": "messagebus",
+      "label": "Rollback",
+      "sublabel": "git revert | Vercel",
+      "tag": "restores prod",
+      "width": 116,
+      "sources": [
+        { "path": ".github/workflows/deploy.yml", "line": 4, "end_line": 5, "label": "revert push triggers deploy" },
+        { "path": "vercel.json", "line": 4, "end_line": 5, "label": "immutable output dir" }
+      ]
+    }
+  ],
+  "edges": [
+    { "id": "verify-extra", "from": "local_dev", "to": "verify_only_9", "label": "9 extra", "variant": "dashed" },
+    { "id": "local-to-git", "from": "local_dev", "to": "git_event", "label": "push/PR", "variant": "emphasis", "fromSide": "bottom", "toSide": "top", "route": "straight" },
+    { "id": "git-to-ci", "from": "git_event", "to": "ci_validate", "label": "CI job", "variant": "emphasis" },
+    { "id": "ci-step-tests", "from": "ci_validate", "to": "ci_tests", "variant": "emphasis" },
+    { "id": "ci-step-traces", "from": "ci_tests", "to": "ci_traces", "variant": "emphasis" },
+    { "id": "ci-step-e2e", "from": "ci_traces", "to": "ci_e2e", "variant": "emphasis" },
+    { "id": "ci-step-pages", "from": "ci_e2e", "to": "gh_pages", "label": "push", "variant": "emphasis" },
+    { "id": "git-to-vercel", "from": "git_event", "to": "vercel_hook", "label": "push main", "role": "branch", "variant": "default", "fromSide": "left", "toSide": "left", "channelX": 24, "labelAt": [37, 309] },
+    { "id": "vercel-to-build", "from": "vercel_hook", "to": "vercel_build", "label": "buildCommand", "variant": "default" },
+    { "id": "vercel-to-prod", "from": "vercel_build", "to": "vercel_host", "label": "docs/+api/", "variant": "default" },
+    { "id": "validate-skips-docs", "from": "ci_validate", "to": "skip_docs", "label": "skips docs/", "variant": "security", "role": "error", "fromSide": "bottom", "toSide": "top", "route": "straight" },
+    { "id": "tests-omit-ai", "from": "ci_tests", "to": "omitted_evals", "label": "unwired", "variant": "security", "role": "error", "fromSide": "bottom", "toSide": "top", "route": "straight" },
+    { "id": "e2e-misses-csp", "from": "ci_e2e", "to": "csp_drift", "label": "unverified", "variant": "security", "role": "error", "fromSide": "bottom", "toSide": "top", "route": "straight" },
+    { "id": "vercel-to-csp", "from": "vercel_host", "to": "csp_drift", "label": "pins hashes", "variant": "security", "role": "branch" },
+    { "id": "vercel-rollback", "from": "vercel_host", "to": "rollback", "label": "rollback", "variant": "dashed", "role": "error" },
+    { "id": "pages-revert", "from": "gh_pages", "to": "rollback", "label": "git revert", "variant": "dashed", "role": "error" }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "CI Steps & 9-Script Verify Drift",
+      "items": [
+        "deploy.yml (timeout 30m): delta 0.18.2 -> validate (sg) -> test (blocks.json) -> test:judge -> test:chat -> test:fonts -> audit:check -> gen:traces -> test:trace -> test:trace-runner (CI-only, ~190s) -> build -> Playwright 10 specs -> Pages (push only)",
+        "verify-only (9): test:envelope, test:serialize, test:validate, test:codecs, test:instrument, test:cases, test:doc-traces, test:dryrun-player, test:dryrun-render"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "Blind Spots Omitted From Both",
+      "items": [
+        "test:ai (5 suites), eval:chat (30 cases), test:gen-traces, and csp:hash drift gate never run automatically",
+        "SKIP_DIRS excludes docs/ from validate-guide.mjs and audit-curriculum.mjs; Vercel runs build:deploy (gen:blocks && gen:traces && build) without tests"
+      ]
+    }
+  ]
+}

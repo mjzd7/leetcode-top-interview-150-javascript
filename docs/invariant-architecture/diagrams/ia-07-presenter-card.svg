@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="One-screen presenter architecture card for Invariant: 150 problems across 3 levels, 217 indexed guides, static portal, hybrid RAG chat, QuickJS judge, zero-database auth, dual hosting and honest gaps">
+<defs>
+<marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F5B731"/></marker><marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2DD4BF"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#60A5FA"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4ADE80"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#FB7185"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A78BFA"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="675" rx="14" fill="#141619" stroke="#232832" stroke-width="2"/>
+<text x="48" y="48" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#F1F5F9">Invariant in One Screen <tspan fill="#64748B" font-weight="400">·</tspan> <tspan fill="#94A3B8" font-weight="400">presenter architecture card</tspan></text>
+<rect x="48" y="92" width="352" height="214" rx="10" fill="#181C22" stroke="#F5B731" stroke-width="1.5"/>
+<text x="62" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">Content · 150 problems x 3 levels</text>
+<text x="66" y="144" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">150 problems × L1 brute → L2 → L3 canonical</text>
+<text x="66" y="170" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">217 indexed guides · 2,061 sections</text>
+<text x="66" y="196" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">catalog/problems.json = 150 specs</text>
+<text x="66" y="222" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">dry-run tables + V8 gotchas + follow-ups</text>
+<text x="66" y="248" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">docs/curriculum-data.js = 3,586,698 B</text>
+<text x="66" y="274" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">guide-index.json = 3,575,607 B</text>
+<rect x="424" y="92" width="352" height="214" rx="10" fill="#181C22" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="438" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#38BDF8" dominant-baseline="central">Web portal · static vanilla JS</text>
+<text x="442" y="144" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">docs/index.html + theme.css + chat-widget.js</text>
+<text x="442" y="170" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">Dark Lime / Light Indigo · WCAG AA</text>
+<text x="442" y="196" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">marked → DOMPurify → Prism → KaTeX → Mermaid</text>
+<text x="442" y="222" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">self-hosted fonts via scripts/build-fonts.mjs</text>
+<text x="442" y="248" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">240 Hz spring cursor · 56px header inset</text>
+<text x="442" y="274" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">5 composer modes · Shift+Enter list continue</text>
+<rect x="800" y="92" width="352" height="214" rx="10" fill="#181C22" stroke="#4ADE80" stroke-width="1.5"/>
+<text x="814" y="112" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4ADE80" dominant-baseline="central">Chat · /api/chat serverless</text>
+<text x="818" y="144" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">maxDuration 60s · 52s budget · 10s heartbeat</text>
+<text x="818" y="170" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">BM25 k1 1.2 b 0.75 + 128-dim RRF k 20 w .85</text>
+<text x="818" y="196" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">4 tools: search_guides · verify_js_code ·</text>
+<text x="818" y="222" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">web_search · fetch_page (SSRF filter, 8s)</text>
+<text x="818" y="248" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">output guard → DOMPurify → Mermaid strict</text>
+<text x="818" y="274" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">limits: 5/min · 300/day IP · 20/min user</text>
+<rect x="48" y="322" width="352" height="214" rx="10" fill="#181C22" stroke="#A78BFA" stroke-width="1.5"/>
+<text x="62" y="342" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#A78BFA" dominant-baseline="central">Judge · QuickJS WASM</text>
+<text x="66" y="374" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">16 MiB memory · 3s route / 1.5s tool deadline</text>
+<text x="66" y="400" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">100,000-char logs · __VERDICT__ channel</text>
+<text x="66" y="426" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">5 codecs · 6 comparators · tolerance 1e-9</text>
+<text x="66" y="452" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">5 pilot problems · GitHub OAuth required</text>
+<text x="66" y="478" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">450 blocks (150 × L1–L3) traced offline</text>
+<text x="66" y="504" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">gap: in-memory limiter · no maxDuration</text>
+<rect x="424" y="322" width="352" height="214" rx="10" fill="#181C22" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="438" y="342" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2DD4BF" dominant-baseline="central">Identity &amp; state · zero-DB auth</text>
+<text x="442" y="374" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">GitHub OAuth → HMAC-SHA256 sid (30 days)</text>
+<text x="442" y="400" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">SESSION_EPOCH = instant global revocation</text>
+<text x="442" y="426" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">Upstash KV: user:&lt;id&gt;:progress set-union</text>
+<text x="442" y="452" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">localStorage lt150-done-v1 ↔ KV merge</text>
+<text x="442" y="478" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">dryrun-events (EVENT_KEEP=500) unwired</text>
+<text x="442" y="504" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">gap: clear-cookie headers omit Secure</text>
+<rect x="800" y="322" width="352" height="214" rx="10" fill="#181C22" stroke="#FB923C" stroke-width="1.5"/>
+<text x="814" y="342" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FB923C" dominant-baseline="central">Deploy &amp; verification</text>
+<text x="818" y="374" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">Vercel: build:deploy + serverless api/*</text>
+<text x="818" y="400" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">GitHub Pages: static docs/ read-only</text>
+<text x="818" y="426" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">deploy.yml: validate → test → traces → build</text>
+<text x="818" y="452" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">verify adds 9 scripts; both skip test:ai</text>
+<text x="818" y="478" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">eval:chat (30) · csp:hash · test:gen-traces</text>
+<text x="818" y="504" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#F1F5F9">stale CSP hash · Report-Only · loose Mermaid</text>
+<rect x="48" y="552" width="1104" height="86" rx="10" fill="#181C22" stroke="#323844" stroke-width="1.5"/>
+<text x="62" y="572" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F5B731" dominant-baseline="central">Presenter rhythm: problem → data flow → trade-off → gap</text>
+<text x="68" y="600" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F9">Open with 217 guides + hybrid RAG (no vector DB) → judge in QuickJS → zero-DB auth → say the honest gaps last.</text>
+<text x="68" y="622" text-anchor="start" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F9">Top 3 next fixes: wire gateway + Groq fallback · shared KV semantic cache + real corpusHash · Upstash Judge limiter.</text>
+</svg>

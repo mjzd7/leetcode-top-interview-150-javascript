@@ -692,7 +692,7 @@ test.describe('keyboard navigation in the sidebar search', () => {
       const groups = [...document.querySelectorAll('#curriculumNav .nav-group')];
       return groups.map(g => g.querySelector('.nav-cat-btn')?.dataset.cat).filter(Boolean);
     });
-    const nonQuestions = new Set(['FOUNDATIONS', 'MAANG GUIDES', 'MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN', 'DISTRIBUTED SYSTEMS', 'CI/CD', 'GIT', 'ADVANCED ALGORITHMS']);
+    const nonQuestions = new Set(['FOUNDATIONS', 'MAANG GUIDES', 'MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN', 'DISTRIBUTED SYSTEMS', 'CI/CD', 'GIT', 'INVARIANT ARCHITECTURE', 'ADVANCED ALGORITHMS']);
     const firstNonQIndex = catOrder.findIndex(cat => nonQuestions.has(cat));
     const firstQIndex = catOrder.findIndex(cat => !nonQuestions.has(cat));
     expect(firstQIndex, 'at least one question category matched').toBeGreaterThanOrEqual(0);

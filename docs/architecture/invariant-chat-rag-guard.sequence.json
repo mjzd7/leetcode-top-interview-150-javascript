@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "Invariant /api/chat, Hybrid RAG, Output Guard & Client Reveal Sequence",
+    "output": "docs/architecture/invariant-chat-rag-guard.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/mjzd7/leetcode-top-interview-150-javascript.git",
+      "revision": "c884b5c4775b387c75f79a5654d430fcfaab6d27"
+    },
+    "views": [
+      {
+        "id": "ingress-cache",
+        "label": "Ingress, Prompt & Cache",
+        "focus": ["widget", "api", "security", "cache"],
+        "note": "Origin check, 3-way Upstash/memory rate limit, 2k-token context trim, and in-memory Map cache with hardcoded corpusHash."
+      },
+      {
+        "id": "tool-rag-web",
+        "label": "LLM Pool, Tools & RAG",
+        "focus": ["api", "llm", "tools", "web"],
+        "note": "52s budget, 10s FT retry, unwired llm-gateway, <=3 rounds / <=4 calls, BM25+128d RRF, 1.5s QuickJS, and Tavily SSRF."
+      },
+      {
+        "id": "guard-reveal",
+        "label": "Output Guard & Reveal",
+        "focus": ["llm", "guard", "widget", "api", "cache"],
+        "note": "Unbuffered prose + viz-array/mermaid guard, 200 cps stableSplit reveal, strict write-gate, and stdout trace flush."
+      }
+    ]
+  },
+  "participants": [
+    {
+      "id": "widget",
+      "type": "frontend",
+      "label": "Chat Widget",
+      "sublabel": "chat-widget.js",
+      "sources": [
+        { "path": "docs/chat-widget.js", "line": 42, "end_line": 68, "label": "25s watchdog & REVEAL_CPS=200" },
+        { "path": "docs/chat-widget.js", "line": 1050, "end_line": 1111, "label": "marked -> DOMPurify -> KaTeX" },
+        { "path": "docs/chat-widget.js", "line": 1410, "end_line": 1879, "label": "stableSplit, readSse & send" }
+      ]
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "/api/chat",
+      "sublabel": "52s · 10s",
+      "sources": [
+        { "path": "api/chat.mjs", "line": 49, "end_line": 104, "label": "52s budget, 10s FT, slowRetries=1" },
+        { "path": "api/chat.mjs", "line": 281, "end_line": 416, "label": "guards, cache lookup, SSE headers" },
+        { "path": "api/chat.mjs", "line": 484, "end_line": 905, "label": "streamTurn, tool loop, trace" }
+      ]
+    },
+    {
+      "id": "security",
+      "type": "security",
+      "label": "Auth & Prompt",
+      "sublabel": "Upstash · 2k",
+      "sources": [
+        { "path": "api/_lib/chat-security.mjs", "line": 161, "end_line": 290, "label": "checkOrigin & sanitizeContext" },
+        { "path": "api/_lib/chat-security.mjs", "line": 318, "end_line": 423, "label": "3-way Upstash + memory limit" },
+        { "path": "api/_lib/chat-tokens.mjs", "line": 394, "end_line": 556, "label": "truncateRelevant & buildWindow" }
+      ]
+    },
+    {
+      "id": "cache",
+      "type": "database",
+      "label": "Mem Cache",
+      "sublabel": "Map · v3",
+      "sources": [
+        { "path": "api/_lib/cache/semantic-cache.mjs", "line": 54, "end_line": 105, "label": "scopeStore Map & write-gate" },
+        { "path": "api/_lib/cache/semantic-cache.mjs", "line": 110, "end_line": 222, "label": "lookupCache & storeCache LRU" },
+        { "path": "api/_lib/rag/embeddings.mjs", "line": 10, "end_line": 159, "label": "128-dim embed & cosine" }
+      ]
+    },
+    {
+      "id": "llm",
+      "type": "external",
+      "label": "LLM Pool",
+      "sublabel": "no gateway",
+      "sources": [
+        { "path": "api/chat.mjs", "line": 174, "end_line": 208, "label": "direct providerClient() pool" },
+        { "path": "api/chat.mjs", "line": 484, "end_line": 620, "label": "10s FT abort & slowRetries=1" },
+        { "path": "api/_lib/gateway/llm-gateway.mjs", "line": 18, "end_line": 164, "label": "unwired CircuitBreaker" }
+      ]
+    },
+    {
+      "id": "tools",
+      "type": "backend",
+      "label": "Tools & RAG",
+      "sublabel": "RRF · QJS",
+      "sources": [
+        { "path": "api/_lib/chat-tools.mjs", "line": 136, "end_line": 269, "label": "MAX_TOOL_CALLS=4 & fencing" },
+        { "path": "api/_lib/rag/hybrid-retrieval.mjs", "line": 11, "end_line": 186, "label": "BM25+128d RRF K=20, top 3" },
+        { "path": "api/_lib/sandbox.mjs", "line": 309, "end_line": 410, "label": "QuickJS WASM 1500ms / 16 MiB" }
+      ]
+    },
+    {
+      "id": "web",
+      "type": "external",
+      "label": "Tavily Web",
+      "sublabel": "SSRF · 8s",
+      "sources": [
+        { "path": "api/_lib/chat-web.mjs", "line": 42, "end_line": 97, "label": "isBlockedUrl SSRF guard" },
+        { "path": "api/_lib/chat-web.mjs", "line": 123, "end_line": 225, "label": "tavilySearch & Scrape (8s)" }
+      ]
+    },
+    {
+      "id": "guard",
+      "type": "messagebus",
+      "label": "Guard & Trace",
+      "sublabel": "SSE · log",
+      "sources": [
+        { "path": "api/_lib/chat-output-guard.mjs", "line": 4, "end_line": 182, "label": "mermaid strip & viz-array 40-cap" },
+        { "path": "api/_lib/chat-output-guard.mjs", "line": 188, "end_line": 308, "label": "createOutputGuard stream FSM" },
+        { "path": "api/_lib/telemetry/tracing.mjs", "line": 44, "end_line": 142, "label": "createTraceRecord & flushTrace" }
+      ]
+    }
+  ],
+  "segments": [
+    { "from": 146, "to": 362, "label": "1. Ingress, Prompt & Semantic Cache" },
+    { "from": 372, "to": 686, "label": "2. 52s Budget, Unwired Gateway & Tool Loop (<=3 rounds, <=4 calls)" },
+    { "from": 696, "to": 826, "label": "3. Streaming Output Guard & Client Render Pipeline" },
+    { "from": 836, "to": 924, "label": "4. Write-Gate & Telemetry" }
+  ],
+  "messages": [
+    {
+      "id": "post-chat",
+      "from": "widget",
+      "to": "api",
+      "y": 170,
+      "label": "POST /api/chat (<=40k ctx)",
+      "variant": "emphasis",
+      "note": "Arms 25s FIRST_TOKEN_TIMEOUT_MS watchdog; server enforces 256 KiB MAX_BODY_BYTES"
+    },
+    {
+      "id": "origin-ratelimit",
+      "from": "api",
+      "to": "security",
+      "y": 210,
+      "label": "checkOrigin + 3-way Upstash limit",
+      "variant": "security",
+      "note": "5/min IP, 300/24h IP, 20/min signed-in; 403/400/503/429 fail fast"
+    },
+    {
+      "id": "prompt-assemble",
+      "from": "security",
+      "to": "api",
+      "y": 250,
+      "label": "sanitize + truncateRelevant(2000)",
+      "variant": "return",
+      "note": "Fences <<<GUIDE_CONTENT>>> in system prompt; buildWindow 12k tokens / 10 msgs"
+    },
+    {
+      "id": "cache-lookup",
+      "from": "api",
+      "to": "cache",
+      "y": 290,
+      "label": "lookupCache(scopeKey, query)",
+      "variant": "default",
+      "note": "BUG: in-memory Map (no KV) + hardcoded corpusHash: 'invariant-150-v3'; cos>=0.94 + variant veto"
+    },
+    {
+      "id": "cache-result",
+      "from": "cache",
+      "to": "api",
+      "y": 332,
+      "label": "MISS (or HIT -> SSE + [DONE] + flushTrace)",
+      "variant": "return"
+    },
+    {
+      "id": "sse-headers",
+      "from": "api",
+      "to": "widget",
+      "y": 392,
+      "label": "200 text/event-stream (MISS)",
+      "variant": "emphasis"
+    },
+    {
+      "id": "llm-stream-call",
+      "from": "api",
+      "to": "llm",
+      "y": 430,
+      "label": "chat.completions.create(stream: true)",
+      "variant": "emphasis",
+      "note": "Direct providerClient() key-pool; llm-gateway CircuitBreaker & fallback unwired"
+    },
+    {
+      "id": "llm-tool-calls",
+      "from": "llm",
+      "to": "api",
+      "y": 470,
+      "label": "delta.tool_calls (10s FT / slowRetries=1)",
+      "variant": "return",
+      "note": "10s firstTokenMs timeout; emits 10s ': ping\\n\\n' SSE heartbeat while silent"
+    },
+    {
+      "id": "sse-status",
+      "from": "api",
+      "to": "widget",
+      "y": 510,
+      "label": "data: {\"status\":\"Searching...\"}",
+      "variant": "dashed",
+      "note": "Re-arms client 25s watchdog; checks rounds<=3 & >=15s toolRoundReserveMs"
+    },
+    {
+      "id": "dispatch-tool",
+      "from": "api",
+      "to": "tools",
+      "y": 550,
+      "label": "runTool() [deduped + budget<=4]",
+      "variant": "emphasis",
+      "note": "search_guides: BM25(K1=1.2,B=0.75) + 128d RRF(K=20, DENSE=0.85, floor=0.006, top 3); verify_js_code: 1500ms QuickJS"
+    },
+    {
+      "id": "web-fetch",
+      "from": "tools",
+      "to": "web",
+      "y": 594,
+      "label": "web_search / fetch_page (8s)",
+      "variant": "security",
+      "note": "isBlockedUrl SSRF guard rejects private, loopback, link-local, CGNAT & single-label hosts"
+    },
+    {
+      "id": "web-return",
+      "from": "web",
+      "to": "tools",
+      "y": 634,
+      "label": "snippets / md (or soft ok:false)",
+      "variant": "return"
+    },
+    {
+      "id": "tool-return",
+      "from": "tools",
+      "to": "api",
+      "y": 670,
+      "label": "sanitize + truncate(1500) + <<<TOOL_CONTENT>>>",
+      "variant": "return"
+    },
+    {
+      "id": "llm-final-turn",
+      "from": "api",
+      "to": "llm",
+      "y": 718,
+      "label": "final turn (tool_choice: none if capped)",
+      "variant": "emphasis"
+    },
+    {
+      "id": "guard-filter",
+      "from": "llm",
+      "to": "guard",
+      "y": 754,
+      "label": "delta.content -> createOutputGuard()",
+      "variant": "default",
+      "note": "Prose unbuffered; viz-array <=40 cells; mermaid click/callback/linkStyle href stripped"
+    },
+    {
+      "id": "sse-reveal",
+      "from": "guard",
+      "to": "widget",
+      "y": 796,
+      "label": "SSE delta + {\"truncated\":true} + [DONE]",
+      "variant": "emphasis",
+      "note": "REVEAL_CPS=200 + stableSplit() -> marked -> DOMPurify -> Prism -> KaTeX -> mermaid strict"
+    },
+    {
+      "id": "cache-store",
+      "from": "api",
+      "to": "cache",
+      "y": 858,
+      "label": "storeCache if stop & !truncated & >=20ch & 0 err & !web",
+      "variant": "dashed"
+    },
+    {
+      "id": "trace-flush",
+      "from": "api",
+      "to": "guard",
+      "y": 896,
+      "label": "createTraceRecord + flushTrace (stdout, 200ms cap)",
+      "variant": "dashed"
+    }
+  ],
+  "activations": [
+    { "participant": "widget", "from": 166, "to": 816, "type": "frontend" },
+    { "participant": "api", "from": 170, "to": 904, "type": "backend" },
+    { "participant": "security", "from": 206, "to": 256, "type": "security" },
+    { "participant": "cache", "from": 286, "to": 338, "type": "database" },
+    { "participant": "cache", "from": 854, "to": 864, "type": "database" },
+    { "participant": "llm", "from": 426, "to": 476, "type": "external" },
+    { "participant": "llm", "from": 714, "to": 760, "type": "external" },
+    { "participant": "tools", "from": 546, "to": 676, "type": "backend" },
+    { "participant": "web", "from": 590, "to": 640, "type": "external" },
+    { "participant": "guard", "from": 750, "to": 802, "type": "messagebus" },
+    { "participant": "guard", "from": 892, "to": 902, "type": "messagebus" }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "Architectural Gaps & Drift",
+      "items": [
+        "Semantic Cache uses per-instance in-memory Map (no KV) and hardcoded corpusHash: 'invariant-150-v3' in api/chat.mjs — cache is neither shared nor corpus-invalidated",
+        "api/_lib/gateway/llm-gateway.mjs implements CircuitBreaker and FALLBACK_AI_API_KEY failover, but streamTurn() calls providerClient() directly (gateway unwired)",
+        "flushTrace() writes JSON to stdout; remote sink only invokes when LANGFUSE_PUBLIC_KEY is set (200ms race)"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Budgets, Timeouts & Concurrency",
+      "items": [
+        "Server: 256 KiB body cap, 52s TOTAL_BUDGET_MS (maxDuration=60), 15s toolRoundReserveMs, 10s firstTokenMs, slowRetries=1, 10s ': ping\\n\\n' heartbeat",
+        "Tools: MAX_TOOL_ROUNDS=3, MAX_TOOL_CALLS=4, toolSignature() dedup, QuickJS WASM 1500ms / 16 MiB, Tavily 8s timeout",
+        "Client: 40k char context cap, 25s FIRST_TOKEN_TIMEOUT_MS (re-armed on status), 200 cps rAF reveal with sprint/drain"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "RAG Scoring & Output Security",
+      "items": [
+        "Prompt & Tool Fencing: sanitizeContext + truncateRelevant(2000) in <<<GUIDE_CONTENT>>>; tool outputs capped at 1500 tokens in <<<TOOL_CONTENT>>>",
+        "Hybrid RAG (tokenizer.mjs, bm25.mjs, embeddings.mjs, hybrid-retrieval.mjs): BM25 (K1=1.2, B=0.75) + 128-dim vector -> RRF (K=20, DENSE_WEIGHT=0.85, floor=0.006, top 3)",
+        "Output Guard & Render: prose unbuffered, viz-array <=40 cells, mermaid click/callback/href stripped; client runs marked -> DOMPurify -> Prism -> KaTeX -> mermaid strict"
+      ]
+    }
+  ]
+}

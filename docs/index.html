@@ -1942,7 +1942,8 @@ body[data-resizing] * { user-select: none !important; }
       'DISTRIBUTED SYSTEMS': 7,
       'CI/CD': 8,
       'GIT': 9,
-      'ADVANCED ALGORITHMS': 10,
+      'INVARIANT ARCHITECTURE': 10,
+      'ADVANCED ALGORITHMS': 11,
     };
     const catOrderKey = (cat) => (cat in CATEGORY_ORDER ? CATEGORY_ORDER[cat] : 5);
     DATA.sort((a, b) => catOrderKey(a.category) - catOrderKey(b.category));
@@ -1965,6 +1966,7 @@ body[data-resizing] * { user-select: none !important; }
       'DISTRIBUTED SYSTEMS',
       'CI/CD',
       'GIT',
+      'INVARIANT ARCHITECTURE',
       'ADVANCED ALGORITHMS'
     ]);
     function isQuestionCategory(cat) {
@@ -2029,6 +2031,7 @@ body[data-resizing] * { user-select: none !important; }
       'DISTRIBUTED SYSTEMS': '<circle cx="12" cy="5.5" r="2.3"/><circle cx="5.5" cy="17.5" r="2.3"/><circle cx="18.5" cy="17.5" r="2.3"/><path d="M10.4 7.3 7 15.6M13.6 7.3 17 15.6M7.8 17.5h8.4"/>',
       'CI/CD': '<circle cx="6.5" cy="12" r="2.5"/><circle cx="17.5" cy="12" r="2.5"/><path d="M9 12h6M13.2 9.5 15.7 12l-2.5 2.5M17.5 7V4.5M17.5 19.5V17"/>',
       'GIT': '<circle cx="7" cy="6" r="2.2"/><circle cx="7" cy="18" r="2.2"/><circle cx="17" cy="10" r="2.2"/><path d="M7 8.2v7.6M7 14c0-2.5 10-1.5 10-4"/>',
+      'INVARIANT ARCHITECTURE': '<rect x="3.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.2"/><path d="M10.5 7h3.5a3 3 0 0 1 3 3v3.5"/>',
       'ADVANCED ALGORITHMS': '<path d="M4 19L10 5l6 14M6.5 14h7M16 12h4M18 10v4"/>',
     };
     const catIcon = (cat) =>
@@ -2040,7 +2043,7 @@ body[data-resizing] * { user-select: none !important; }
        problems keep their own LeetCode number, which a reader already knows.
        The 25 non-problem rows would collide with problems 1..4 on a bare leading
        digit, so they get a letter that says which kind of guide they are. */
-    const PRIMER_CODE = { 'FOUNDATIONS': 'P', 'MAANG GUIDES': 'G', 'MODERN ENGINEER SKILLS': 'S', 'FRESHER ROADMAP': 'F', 'MID-LEVEL ROADMAP': 'M', 'SYSTEM DESIGN': 'SD', 'DISTRIBUTED SYSTEMS': 'DS', 'CI/CD': 'CI', 'GIT': 'GT', 'ADVANCED ALGORITHMS': 'A' };
+    const PRIMER_CODE = { 'FOUNDATIONS': 'P', 'MAANG GUIDES': 'G', 'MODERN ENGINEER SKILLS': 'S', 'FRESHER ROADMAP': 'F', 'MID-LEVEL ROADMAP': 'M', 'SYSTEM DESIGN': 'SD', 'DISTRIBUTED SYSTEMS': 'DS', 'CI/CD': 'CI', 'GIT': 'GT', 'INVARIANT ARCHITECTURE': 'IA', 'ADVANCED ALGORITHMS': 'A' };
     const guideCode = (entry, indexInCategory) => {
       const cat = entry.category;
       const letter = PRIMER_CODE[cat];
@@ -2175,7 +2178,7 @@ body[data-resizing] * { user-select: none !important; }
       if (box.top < navBox.top) nav.scrollTop -= navBox.top - box.top + 8;
       else if (box.bottom > navBox.bottom) nav.scrollTop += box.bottom - navBox.bottom + 8;
     }
-    const DEFAULT_COLLAPSED_CATS = ['MODERN ENGINEER SKILLS', 'MAANG GUIDES', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN', 'DISTRIBUTED SYSTEMS', 'CI/CD', 'GIT'];
+    const DEFAULT_COLLAPSED_CATS = ['MODERN ENGINEER SKILLS', 'MAANG GUIDES', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN', 'DISTRIBUTED SYSTEMS', 'CI/CD', 'GIT', 'INVARIANT ARCHITECTURE'];
     let collapsedCats = new Set(DEFAULT_COLLAPSED_CATS);
     try {
       const raw = localStorage.getItem('lt150-collapsed-cats');
@@ -2899,7 +2902,7 @@ body[data-resizing] * { user-select: none !important; }
       crumbRow.classList.add('hidden');
       crumbRow.classList.remove('flex');
       articleHead.innerHTML = '';
-      const ROADMAP_CATS = new Set(['MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN', 'DISTRIBUTED SYSTEMS', 'CI/CD', 'GIT', 'ADVANCED ALGORITHMS']);
+      const ROADMAP_CATS = new Set(['MODERN ENGINEER SKILLS', 'FRESHER ROADMAP', 'MID-LEVEL ROADMAP', 'SYSTEM DESIGN', 'DISTRIBUTED SYSTEMS', 'CI/CD', 'GIT', 'INVARIANT ARCHITECTURE', 'ADVANCED ALGORITHMS']);
       const problemTracks = DATA.filter(c => c.category !== 'FOUNDATIONS' && c.category !== 'MAANG GUIDES' && !ROADMAP_CATS.has(c.category));
       const trackCount = problemTracks.length;
       const problemCount = problemTracks.reduce((n, c) => n + c.items.length, 0);
@@ -2918,6 +2921,10 @@ body[data-resizing] * { user-select: none !important; }
         '<span class="block text-sm font-semibold text-slate-100 mt-1">' + t + '</span>' +
         '<span class="block text-[13px] text-slate-400 mt-0.5 leading-relaxed">' + d + '</span></button>';
       const feat = (t, d) => '<div data-spot class="card hoverable rounded-xl border border-[rgba(148,163,184,0.15)] bg-white/[0.02] px-4 py-3.5"><div class="text-sm font-semibold text-slate-100">' + t + '</div><div class="text-[13px] text-slate-400 mt-1 leading-relaxed">' + d + '</div></div>';
+      const archCard = (src, n, t, d) => '<button type="button" data-arch="' + src + '" data-spot class="card hoverable text-left rounded-xl border border-[rgba(56,189,248,0.25)] bg-[rgba(56,189,248,0.04)] hover:bg-[rgba(56,189,248,0.09)] px-4 py-3.5 min-h-[56px] transition-colors">' +
+        '<span class="block text-[10px] font-mono uppercase tracking-widest" style="color:var(--accent)">' + n + '</span>' +
+        '<span class="block text-sm font-semibold text-slate-100 mt-1">' + t + '</span>' +
+        '<span class="block text-[13px] text-slate-400 mt-0.5 leading-relaxed">' + d + '</span></button>';
 
       contentArea.innerHTML =
         '<div class="brand-pill inline-flex items-center gap-2 px-2.5 py-1 rounded-full border mb-3 text-[11px] font-mono" style="border-color:var(--accent-rim);background:var(--accent-soft);color:var(--accent);">' +
@@ -3018,6 +3025,13 @@ body[data-resizing] * { user-select: none !important; }
           guideCard('docs_ci-cd_index', 'CI/CD · 7 Chapters + Synthesis', 'CI/CD: From Manual Pushes to Pipelines', 'Unit tests (node --test), GitHub Actions ephemeral runners, gated deploy jobs (needs: test), PR branch protection &amp; fast git revert rollbacks.') +
           guideCard('docs_git_index', 'Git · 8 Chapters + Synthesis', 'Git &amp; GitHub: Four-Place Mental Model', 'Working tree, staging tray, .git/ commits, origin/main tracking, HEAD pointers, fast-forward vs 2-parent merges, conflict markers &amp; PR reviews.') +
         '</div>' +
+        '<h2 id="sec-invariant-architecture">Invariant Architecture &amp; Evolution</h2>' +
+        '<p>The production-system handbook: how this repo actually works end to end, every framework practice mapped to real code, and the P0/P1/P2 remediation playbook — with interactive topology views:</p>' +
+        '<div class="grid sm:grid-cols-2 gap-2.5 my-4">' +
+          guideCard('docs_invariant-architecture_index', 'Invariant Architecture · 8 Chapters + Synthesis', 'Invariant Architecture &amp; Evolution Handbook', 'One-shot master synthesis, 27-practice fit scorecard, system design &amp; distributed-systems mappings, threat model, CI/CD drift, and the remediation playbook.') +
+          archCard('architecture/invariant-distributed-topology.html', 'Interactive Views · 4 Archify Diagrams', 'Distributed Topology, CI/CD Pipeline, Chat RAG, Evolution Roadmap', 'Explore live-vs-unwired component badges, commit-to-deploy gates, the full /api/chat lifecycle, and the P0/P1/P2 target state.') +
+          archCard('ARCHITECTURE_AND_DECISIONS.html', 'Master Report · 15 ADRs', 'Architecture &amp; Decision Record (Existing)', 'The original interactive architecture report with ADR-01 through ADR-15 — unchanged and cross-linked from the new handbook.') +
+        '</div>' +
         '<h2 id="sec-adv-alg">Advanced Algorithms · Harvard CS 224</h2>' +
         '<p>Beyond comparison-based limits: graduate-level lecture notes, blackboard frame captures, flowcharts, and formal proofs from Prof. Jelani Nelson’s Harvard CS 224 course:</p>' +
         '<div class="grid sm:grid-cols-1 gap-2.5 my-4">' +
@@ -3034,6 +3048,7 @@ body[data-resizing] * { user-select: none !important; }
       if ($('homeArch')) $('homeArch').onclick = () => openArchitecture('ARCHITECTURE_AND_DECISIONS.html');
       $('homeSearch').onclick = () => openPalette();
       contentArea.querySelectorAll('[data-guide]').forEach(b => { b.onclick = () => openArticle(b.dataset.guide); });
+      contentArea.querySelectorAll('[data-arch]').forEach(b => { b.onclick = () => openArchitecture(b.dataset.arch); });
     }
 
     /* ---------- judge pilot: auth + run panel ---------- */
@@ -3432,6 +3447,11 @@ body[data-resizing] * { user-select: none !important; }
       { id: 'arch:chat', title: 'Edge AI Streaming & SSE Keepalive Sequence', category: 'SYSTEM ARCHITECTURE', difficulty: 'Architecture', type: 'arch-tab', src: 'architecture/chat-streaming.html', terms: 'archify chat streaming sse keepalive token delimiter fencing' },
       { id: 'arch:dryrun', title: 'Hermetic QuickJS AST Probing & Trace Pipeline', category: 'SYSTEM ARCHITECTURE', difficulty: 'Architecture', type: 'arch-tab', src: 'architecture/dryrun-pipeline.html', terms: 'archify dryrun pipeline wasm quickjs acorn ast envelope v1.1' },
       { id: 'arch:verify', title: 'Zero-Regression Verification Lifecycle & Gates', category: 'SYSTEM ARCHITECTURE', difficulty: 'Architecture', type: 'arch-tab', src: 'architecture/verification-lifecycle.html', terms: 'archify verification gates playwright unit tests fail-closed' },
+      { id: 'arch:ia-topology', title: 'Invariant Distributed Topology (Live vs Unwired)', category: 'INVARIANT ARCHITECTURE', difficulty: 'Architecture', type: 'arch-tab', src: 'architecture/invariant-distributed-topology.html', terms: 'archify invariant topology vercel github pages upstash circuit breaker semantic cache unwired' },
+      { id: 'arch:ia-cicd', title: 'Invariant CI/CD & Git Pipeline', category: 'INVARIANT ARCHITECTURE', difficulty: 'Architecture', type: 'arch-tab', src: 'architecture/invariant-cicd-git-pipeline.html', terms: 'archify invariant ci cd deploy.yml vercel build test drift gates pages' },
+      { id: 'arch:ia-chat', title: 'Invariant Chat RAG & Output Guard Sequence', category: 'INVARIANT ARCHITECTURE', difficulty: 'Architecture', type: 'arch-tab', src: 'architecture/invariant-chat-rag-guard.html', terms: 'archify invariant chat rag bm25 rrf tools output guard sse reveal' },
+      { id: 'arch:ia-roadmap', title: 'Invariant Evolution Roadmap (P0/P1/P2)', category: 'INVARIANT ARCHITECTURE', difficulty: 'Architecture', type: 'arch-tab', src: 'architecture/invariant-evolution-roadmap.html', terms: 'archify invariant roadmap p0 p1 p2 remediation future state kv langfuse sharding' },
+      { id: 'docs_invariant-architecture_index', title: 'Invariant Architecture & Evolution — One-Shot Master Synthesis', category: 'INVARIANT ARCHITECTURE', difficulty: 'Guide', type: 'guide', terms: 'invariant architecture handbook scorecard topology walkthrough remediation playbook interview' },
       { id: 'architecture-spec', title: 'System Architecture & 15 Technical Decisions Spec (ADR-01 - ADR-15)', category: 'SYSTEM ARCHITECTURE & DECISIONS', difficulty: 'Spec', type: 'guide', terms: 'adr decisions 15 spec architecture quickjs wasm vanilla dom' },
       { id: 'edge-cases-matrix', title: 'Algorithmic & UI Edge-Case Verification Matrix (24 Chapters)', category: 'VERIFICATION & EDGE CASES', difficulty: 'Matrix', type: 'guide', terms: 'edge cases matrix 24 chapters invariant test verification table' },
       { id: 'adr:01', title: 'ADR-01: QuickJS-Emscripten WebAssembly Sandbox vs Node/V8 Isolate', category: 'ARCHITECTURE DECISIONS', difficulty: 'ADR', type: 'guide-hash', targetId: 'architecture-spec', terms: 'adr-01 adr1 quickjs wasm hermetic sandboxing dryrun ast' },
