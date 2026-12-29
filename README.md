@@ -2,7 +2,7 @@
 
 Crack MAANG JavaScript interviews with **150 problems, each solved 3 ways** — brute force → optimized → canonical — with diagrams, dry runs, V8 gotchas, and real interview follow-ups. Every solution is executable and CI-tested.
 
-**Live manual:** https://invariant-js.vercel.app/
+**Live manual:** https://invariant.mohitdagar.in/
 
 ![150 guides](https://img.shields.io/badge/guides-150-C8FA4B) ![JavaScript](https://img.shields.io/badge/language-JavaScript_ES2024-F7DF1E) ![license](https://img.shields.io/badge/license-MIT-8B94A7)
 
