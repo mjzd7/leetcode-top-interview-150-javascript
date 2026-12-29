@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" width="840" height="210">
+  <style>
+    .bg { fill: #0f141c; }
+    .card { fill: #17202e; stroke: #2c394f; stroke-width: 1.5; }
+    .hi { fill: #132a3e; stroke: #38bdf8; stroke-width: 1.8; }
+    .ok { fill: #102a24; stroke: #34d399; stroke-width: 1.8; }
+    .bad { fill: #2d1720; stroke: #fb7185; stroke-width: 1.8; }
+    .warn { fill: #2d2310; stroke: #fbbf24; stroke-width: 1.8; }
+    .vio { fill: #211838; stroke: #a78bfa; stroke-width: 1.8; }
+    .t { fill: #e6ecf5; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif; font-size: 13px; font-weight: 700; }
+    .s { fill: #9fb0c8; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif; font-size: 11px; }
+    .m { fill: #e6ecf5; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+    .tg { fill: #34d399; } .tr { fill: #fb7185; } .ta { fill: #fbbf24; } .tb { fill: #38bdf8; } .tv { fill: #a78bfa; }
+  </style>
+<rect width="840" height="210" rx="14" class="bg"/><text x="24" y="28" class="t tb">Sharding by user_id: Single-Shard Wins vs. Scatter-Gather Pain</text>
+  <rect x="24" y="80" width="150" height="72" rx="10" class="hi"/>
+  <text x="99" y="112" text-anchor="middle" class="t">Shard Router</text>
+  <text x="99" y="132" text-anchor="middle" class="s">key = user_id</text>
+  <rect x="256" y="46" width="218" height="38" rx="7" class="ok"/><text x="365" y="70" text-anchor="middle" class="m">Shard 1: 0–10M</text>
+  <rect x="256" y="96" width="218" height="38" rx="7" class="bad"/><text x="365" y="120" text-anchor="middle" class="m">Shard 2: 10–20M (HOT)</text>
+  <rect x="256" y="146" width="218" height="38" rx="7" class="card"/><text x="365" y="170" text-anchor="middle" class="m">Shard 3: 20–30M</text>
+  <line x1="174" y1="100" x2="256" y2="65" stroke="#34d399" stroke-width="2"/>
+  <line x1="174" y1="116" x2="256" y2="115" stroke="#fb7185" stroke-width="2.5"/>
+  <line x1="174" y1="132" x2="256" y2="165" stroke="#9fb0c8" stroke-width="1.8"/>
+  <rect x="512" y="46" width="306" height="62" rx="10" class="ok"/>
+  <text x="530" y="72" class="t tg">✓ Profile Page: 1 Shard</text>
+  <text x="530" y="92" class="s">Direct lookup using user_id.</text>
+  <rect x="512" y="122" width="306" height="62" rx="10" class="bad"/>
+  <text x="530" y="148" class="t tr">✗ Trending Posts: ALL Shards</text>
+  <text x="530" y="168" class="s">Scatter-gather + merge. Cross-shard ACID ≈ impossible.</text>
+</svg>

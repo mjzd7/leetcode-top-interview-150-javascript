@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="840" height="200">
+  <style>
+    .bg { fill: #0f141c; }
+    .card { fill: #17202e; stroke: #2c394f; stroke-width: 1.5; }
+    .hi { fill: #132a3e; stroke: #38bdf8; stroke-width: 1.8; }
+    .ok { fill: #102a24; stroke: #34d399; stroke-width: 1.8; }
+    .bad { fill: #2d1720; stroke: #fb7185; stroke-width: 1.8; }
+    .warn { fill: #2d2310; stroke: #fbbf24; stroke-width: 1.8; }
+    .vio { fill: #211838; stroke: #a78bfa; stroke-width: 1.8; }
+    .t { fill: #e6ecf5; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif; font-size: 13px; font-weight: 700; }
+    .s { fill: #9fb0c8; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif; font-size: 11px; }
+    .m { fill: #e6ecf5; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+    .tg { fill: #34d399; } .tr { fill: #fb7185; } .ta { fill: #fbbf24; } .tb { fill: #38bdf8; } .tv { fill: #a78bfa; }
+  </style>
+<rect width="840" height="200" rx="14" class="bg"/><text x="24" y="28" class="t tb">Client–Server Communication: Pick the Cheapest Protocol That Works</text>
+  <rect x="20" y="46" width="254" height="136" rx="12" class="card"/>
+  <text x="147" y="72" text-anchor="middle" class="t tb">1. HTTP (Default)</text>
+  <rect x="38" y="92" width="56" height="44" rx="6" class="hi"/><text x="66" y="118" text-anchor="middle" class="s">Client</text>
+  <rect x="200" y="92" width="56" height="44" rx="6" class="hi"/><text x="228" y="118" text-anchor="middle" class="s">Server</text>
+  <line x1="94" y1="106" x2="200" y2="106" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="200" y1="124" x2="94" y2="124" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="147" y="164" text-anchor="middle" class="s">Request / Response (feeds)</text>
+
+  <rect x="293" y="46" width="254" height="136" rx="12" class="card"/>
+  <text x="420" y="72" text-anchor="middle" class="t tg">2. SSE (1-Way Push)</text>
+  <rect x="311" y="92" width="56" height="44" rx="6" class="ok"/><text x="339" y="118" text-anchor="middle" class="s">Client</text>
+  <rect x="473" y="92" width="56" height="44" rx="6" class="ok"/><text x="501" y="118" text-anchor="middle" class="s">Server</text>
+  <line x1="473" y1="104" x2="367" y2="104" stroke="#34d399" stroke-width="2"/>
+  <line x1="473" y1="116" x2="367" y2="116" stroke="#34d399" stroke-width="2"/>
+  <line x1="473" y1="128" x2="367" y2="128" stroke="#34d399" stroke-width="2"/>
+  <text x="420" y="164" text-anchor="middle" class="s">Likes, alerts, stock tickers</text>
+
+  <rect x="566" y="46" width="254" height="136" rx="12" class="card"/>
+  <text x="693" y="72" text-anchor="middle" class="t tv">3. WebSockets (2-Way)</text>
+  <rect x="584" y="92" width="56" height="44" rx="6" class="vio"/><text x="612" y="118" text-anchor="middle" class="s">Client</text>
+  <rect x="746" y="92" width="56" height="44" rx="6" class="vio"/><text x="774" y="118" text-anchor="middle" class="s">Server</text>
+  <line x1="640" y1="106" x2="746" y2="106" stroke="#a78bfa" stroke-width="2.2"/>
+  <line x1="746" y1="124" x2="640" y2="124" stroke="#a78bfa" stroke-width="2.2"/>
+  <text x="693" y="164" text-anchor="middle" class="s">Live chat, multiplayer games</text>
+</svg>

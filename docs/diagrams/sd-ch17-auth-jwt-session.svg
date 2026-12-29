@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" width="840" height="210">
+  <style>
+    .bg { fill: #0f141c; }
+    .card { fill: #17202e; stroke: #2c394f; stroke-width: 1.5; }
+    .hi { fill: #132a3e; stroke: #38bdf8; stroke-width: 1.8; }
+    .ok { fill: #102a24; stroke: #34d399; stroke-width: 1.8; }
+    .bad { fill: #2d1720; stroke: #fb7185; stroke-width: 1.8; }
+    .warn { fill: #2d2310; stroke: #fbbf24; stroke-width: 1.8; }
+    .vio { fill: #211838; stroke: #a78bfa; stroke-width: 1.8; }
+    .t { fill: #e6ecf5; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif; font-size: 13px; font-weight: 700; }
+    .s { fill: #9fb0c8; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif; font-size: 11px; }
+    .m { fill: #e6ecf5; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+    .tg { fill: #34d399; } .tr { fill: #fb7185; } .ta { fill: #fbbf24; } .tb { fill: #38bdf8; } .tv { fill: #a78bfa; }
+  </style>
+<rect width="840" height="210" rx="14" class="bg"/><text x="24" y="28" class="t tb">Authentication Trade-Off: Stateless JWT vs. Stateful Session ID</text>
+  <rect x="20" y="46" width="390" height="146" rx="12" class="card"/>
+  <text x="38" y="72" class="t tb">JWT (JSON Web Token) — Stateless</text>
+  <rect x="38" y="92" width="84" height="44" rx="7" class="hi"/><text x="80" y="118" text-anchor="middle" class="t">Client</text>
+  <rect x="178" y="92" width="100" height="44" rx="7" class="hi"/><text x="228" y="118" text-anchor="middle" class="t">API</text>
+  <rect x="312" y="92" width="80" height="44" rx="7" class="ok"/><text x="352" y="118" text-anchor="middle" class="s">Verify Sig</text>
+  <line x1="122" y1="114" x2="178" y2="114" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="278" y1="114" x2="312" y2="114" stroke="#34d399" stroke-width="2"/>
+  <text x="38" y="160" class="s">✓ Zero DB lookup per request (crypto signature).</text>
+  <text x="38" y="177" class="s">⚠ Harder to revoke immediately before expiry.</text>
+
+  <rect x="430" y="46" width="390" height="146" rx="12" class="card"/>
+  <text x="448" y="72" class="t ta">Session ID — Stateful</text>
+  <rect x="448" y="92" width="84" height="44" rx="7" class="warn"/><text x="490" y="118" text-anchor="middle" class="t">Client</text>
+  <rect x="588" y="92" width="96" height="44" rx="7" class="warn"/><text x="636" y="118" text-anchor="middle" class="t">API</text>
+  <rect x="720" y="92" width="82" height="44" rx="7" class="card"/><text x="761" y="118" text-anchor="middle" class="s">Session DB</text>
+  <line x1="532" y1="114" x2="588" y2="114" stroke="#fbbf24" stroke-width="2"/>
+  <line x1="684" y1="114" x2="720" y2="114" stroke="#fbbf24" stroke-width="2"/>
+  <text x="448" y="160" class="s">✓ Instant revocation by deleting one DB row.</text>
+  <text x="448" y="177" class="s">⚠ Requires a session lookup on every call.</text>
+</svg>

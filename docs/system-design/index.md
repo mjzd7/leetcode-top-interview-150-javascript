@@ -128,5 +128,6 @@ Work through the chapters in sequence to build each layer from first principles,
 | **08** | Rate Limiting & Traffic Shaping | Bot floods, token bucket bursts & refill, HTTP `429`, edge placement | [Chapter 08 — Rate Limiting](#docs_system-design_08-rate-limiting) |
 | **09** | Resilience & Monitoring | Cascading slot exhaustion, timeouts, backoff + jitter, circuit breakers, SRE Golden Signals & `p99` | [Chapter 09 — Resilience & Monitoring](#docs_system-design_09-resilience-and-monitoring) |
 | **10** | The Whole System & Whiteboard Playbook | Full request trace, fault-injection drills, 5-question interview framework | [Chapter 10 — The Whole System](#docs_system-design_10-the-whole-system) |
+| **11** | The Nine Core Concepts of System Design | Standalone zero-prerequisite lecture: API design, data modeling, networking, indexing, caching, sharding, consistent hashing, CAP/PACELC, numbers to know + embedded Archify blueprints | [Chapter 11 — Nine Core Concepts](#docs_system-design_11-Nine-Core-Concepts) |
 
 Start with [Chapter 00 — Foundations: Why Every Box Exists](#docs_system-design_00-overview).

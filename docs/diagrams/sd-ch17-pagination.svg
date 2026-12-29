@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240">
+  <style>
+    .bg { fill: #0f141c; }
+    .card { fill: #17202e; stroke: #2c394f; stroke-width: 1.5; }
+    .hi { fill: #132a3e; stroke: #38bdf8; stroke-width: 1.8; }
+    .ok { fill: #102a24; stroke: #34d399; stroke-width: 1.8; }
+    .bad { fill: #2d1720; stroke: #fb7185; stroke-width: 1.8; }
+    .warn { fill: #2d2310; stroke: #fbbf24; stroke-width: 1.8; }
+    .vio { fill: #211838; stroke: #a78bfa; stroke-width: 1.8; }
+    .t { fill: #e6ecf5; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif; font-size: 13px; font-weight: 700; }
+    .s { fill: #9fb0c8; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif; font-size: 11px; }
+    .m { fill: #e6ecf5; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+    .tg { fill: #34d399; } .tr { fill: #fb7185; } .ta { fill: #fbbf24; } .tb { fill: #38bdf8; } .tv { fill: #a78bfa; }
+  </style>
+<rect width="840" height="240" rx="14" class="bg"/><text x="24" y="28" class="t tb">Cursor-Based vs. Offset-Based Pagination on a Live Feed</text>
+  <rect x="20" y="44" width="390" height="178" rx="12" class="card"/>
+  <text x="38" y="70" class="t tg">✓ Cursor-Based (Safe for Live Feeds)</text>
+  <text x="38" y="88" class="s">Anchor = unique timestamp of last post seen</text>
+  <rect x="38" y="102" width="175" height="24" rx="5" class="hi"/><text x="48" y="118" class="m">12:05  New Post</text>
+  <rect x="38" y="130" width="175" height="24" rx="5" class="card"/><text x="48" y="146" class="m">12:04  Post A</text>
+  <rect x="38" y="158" width="175" height="24" rx="5" class="ok"/><text x="48" y="174" class="m">12:03  Post B ← cursor</text>
+  <rect x="38" y="186" width="175" height="24" rx="5" class="ok"/><text x="48" y="202" class="m">12:02  Post C</text>
+  <text x="228" y="154" class="t">Next page:</text>
+  <text x="228" y="174" class="m">WHERE ts &lt; 12:03</text>
+  <text x="228" y="196" class="s">Zero duplicate posts.</text>
+
+  <rect x="430" y="44" width="390" height="178" rx="12" class="card"/>
+  <text x="448" y="70" class="t tr">✗ Offset-Based (?page=2) — Shifts</text>
+  <text x="448" y="88" class="s">New arrivals push older posts into page 2</text>
+  <rect x="448" y="102" width="180" height="24" rx="5" class="hi"/><text x="458" y="118" class="m">[0] 12:05 New!</text>
+  <rect x="448" y="130" width="180" height="24" rx="5" class="card"/><text x="458" y="146" class="m">[1] 12:04 Post A</text>
+  <rect x="448" y="158" width="180" height="24" rx="5" class="bad"/><text x="458" y="174" class="m">[2] 12:03 Post B (dup)</text>
+  <rect x="448" y="186" width="180" height="24" rx="5" class="card"/><text x="458" y="202" class="m">[3] 12:02 Post C</text>
+  <text x="642" y="154" class="t">Page 2 skips [0],[1]</text>
+  <text x="642" y="174" class="s">Post B was already on</text>
+  <text x="642" y="192" class="s">page 1 → duplicate!</text>
+</svg>

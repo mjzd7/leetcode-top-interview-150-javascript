@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 225" width="840" height="225">
+  <style>
+    .bg { fill: #0f141c; }
+    .card { fill: #17202e; stroke: #2c394f; stroke-width: 1.5; }
+    .hi { fill: #132a3e; stroke: #38bdf8; stroke-width: 1.8; }
+    .ok { fill: #102a24; stroke: #34d399; stroke-width: 1.8; }
+    .bad { fill: #2d1720; stroke: #fb7185; stroke-width: 1.8; }
+    .warn { fill: #2d2310; stroke: #fbbf24; stroke-width: 1.8; }
+    .vio { fill: #211838; stroke: #a78bfa; stroke-width: 1.8; }
+    .t { fill: #e6ecf5; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif; font-size: 13px; font-weight: 700; }
+    .s { fill: #9fb0c8; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif; font-size: 11px; }
+    .m { fill: #e6ecf5; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+    .tg { fill: #34d399; } .tr { fill: #fb7185; } .ta { fill: #fbbf24; } .tb { fill: #38bdf8; } .tv { fill: #a78bfa; }
+  </style>
+<rect width="840" height="225" rx="14" class="bg"/><text x="24" y="28" class="t tb">Consistent Hashing: Avoiding Catastrophic Modulo Remapping</text>
+  <rect x="20" y="46" width="380" height="160" rx="12" class="card"/>
+  <text x="38" y="74" class="t tr">Modulo Hashing Breaks on Resize</text>
+  <text x="38" y="102" class="m">hash(user_id) % 8  →  hash(user_id) % 9</text>
+  <rect x="38" y="118" width="342" height="44" rx="8" class="bad"/>
+  <text x="209" y="145" text-anchor="middle" class="t tr">Almost every key moves to a new node!</text>
+  <text x="38" y="186" class="s">Saturates network and overloads source + target DBs.</text>
+
+  <rect x="420" y="46" width="400" height="160" rx="12" class="card"/>
+  <text x="438" y="74" class="t tg">Hash Ring + Virtual Nodes</text>
+  <circle cx="548" cy="134" r="56" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="548" cy="78" r="11" fill="#34d399"/><text x="548" y="82" text-anchor="middle" font-size="10" font-weight="800" fill="#0f141c">A</text>
+  <circle cx="604" cy="134" r="11" fill="#fbbf24"/><text x="604" y="138" text-anchor="middle" font-size="10" font-weight="800" fill="#0f141c">B</text>
+  <circle cx="548" cy="190" r="11" fill="#a78bfa"/><text x="548" y="194" text-anchor="middle" font-size="10" font-weight="800" fill="#0f141c">C</text>
+  <circle cx="492" cy="134" r="11" fill="#38bdf8"/><text x="492" y="138" text-anchor="middle" font-size="10" font-weight="800" fill="#0f141c">D</text>
+  <circle cx="588" cy="96" r="5" fill="#a78bfa"/><circle cx="508" cy="172" r="5" fill="#34d399"/>
+  <text x="548" y="138" text-anchor="middle" class="s">walk ↻</text>
+  <text x="634" y="114" class="t">Minimal migration</text>
+  <text x="634" y="134" class="s">Only 1 neighbor arc</text>
+  <text x="634" y="150" class="s">moves when a node</text>
+  <text x="634" y="166" class="s">joins or leaves.</text>
+</svg>
