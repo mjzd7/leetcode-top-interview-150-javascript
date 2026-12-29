@@ -298,7 +298,7 @@ None of it needs you to be awake. It was all designed carefully by people who sa
 ## Chapter Navigation
 
 - **Previous:** [15. The Line for the Concert](#docs_system-design_15-The-Line-for-the-Concert)
-- **Next:** End of Guide
+- **Next:** [17. The Nine Core Concepts of System Design](#docs_system-design_17-Nine-Core-Concepts)
 
 ---
 

@@ -49,6 +49,7 @@ flowchart LR
 | 14 | Please Wait Your Turn | 02:42:28 – 02:55:00 | Token bucket, sliding window, fixed window burst, exponential backoff | [Chapter 14](#docs_system-design_14-Please-Wait-Your-Turn) |
 | 15 | The Line for the Concert | 02:55:00 – 03:06:58 | Seat holding, wait-time math, fairness, priority lanes, cache separation | [Chapter 15](#docs_system-design_15-The-Line-for-the-Concert) |
 | 16 | The Shape of a Good System | 03:06:58 – 03:19:04 | Synthesis: latency envelopes, complexity cost, layers of caching, where to pay | [Chapter 16](#docs_system-design_16-The-Shape-of-a-Good-System) |
+| 17 | The Nine Core Concepts of System Design | Standalone Lecture | API design, data modeling, networking, indexing, caching, sharding, consistent hashing, CAP/PACELC, numbers to know + Archify blueprints | [Chapter 17](#docs_system-design_17-Nine-Core-Concepts) |
 
 ---
 
