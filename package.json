@@ -48,7 +48,7 @@
     "maang",
     "interview-prep"
   ],
-  "author": "",
+  "author": "mjzd7",
   "license": "MIT",
   "dependencies": {
     "@upstash/ratelimit": "^2.2.0",
