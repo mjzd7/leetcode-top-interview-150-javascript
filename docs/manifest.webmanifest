@@ -1,0 +1,63 @@
+{
+  "id": "/",
+  "name": "invariant",
+  "short_name": "invariant",
+  "author": "mjzd7",
+  "description": "Solve all 150 LeetCode Top Interview problems in JavaScript with interactive dry-run traces, V8 gotchas, live QuickJS sandbox, and MAANG interview guides.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#08090D",
+  "theme_color": "#08090D",
+  "categories": ["education", "developer"],
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "System Design",
+      "short_name": "System Design",
+      "description": "Open the System Design Masterclass",
+      "url": "/#docs_system-design_index",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "MAANG Guides",
+      "short_name": "MAANG Guides",
+      "description": "Open MAANG SDE interview guides",
+      "url": "/#24-maang-guides_01-maang-sde-roadmap",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Top 150",
+      "short_name": "Top 150",
+      "description": "Start LeetCode Top Interview 150",
+      "url": "/#01-array-string_01-merge-sorted-array",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
