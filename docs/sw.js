@@ -1,7 +1,7 @@
 /* Invariant Service Worker — offline shell & asset caching.
  * Bump CACHE_VERSION whenever you want to force-invalidate cached shell files.
  */
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const SHELL_CACHE = `invariant-shell-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `invariant-runtime-${CACHE_VERSION}`;
 
@@ -83,21 +83,41 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // Curriculum & search bundles: network-first so phones always see newly deployed chapters immediately.
+  if (isSameOrigin && (url.pathname === '/curriculum-data.js' || url.pathname === '/search-index.json')) {
+    event.respondWith(
+      fetch(request, { cache: 'no-store' })
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(RUNTIME_CACHE).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(request))
+    );
+    return;
+  }
+
   // Same-origin static assets: stale-while-revalidate for fast loads + background updates.
   if (isSameOrigin) {
     event.respondWith(
-      caches.match(request).then((cached) => {
-        const network = fetch(request)
-          .then((response) => {
-            if (response.ok) {
-              const copy = response.clone();
-              caches.open(RUNTIME_CACHE).then((cache) => cache.put(request, copy));
-            }
-            return response;
+      caches.open(RUNTIME_CACHE).then((runtime) =>
+        runtime.match(request).then((runtimeCached) =>
+          caches.match(request).then((fallbackCached) => {
+            const cached = runtimeCached || fallbackCached;
+            const network = fetch(request)
+              .then((response) => {
+                if (response.ok) {
+                  runtime.put(request, response.clone());
+                }
+                return response;
+              })
+              .catch(() => cached);
+            return cached || network;
           })
-          .catch(() => cached);
-        return cached || network;
-      })
+        )
+      )
     );
     return;
   }
