@@ -6,14 +6,14 @@
   "type": "sequence",
   "quality": "showcase",
   "specification": {
-    "path": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/candidates/portfolio-sequence.json",
-    "sha256": "f1a006a4cf92914abe6ead16efd10487bb511d245fd554901dcd9f156b5f2adf",
-    "bytes": 4633
+    "path": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/candidates/portfolio-sequence.json",
+    "sha256": "edee51801b6acb914bd767e83e900f73bbed145ef59a215be737bf8d7ae5133f",
+    "bytes": 4638
   },
   "artifact": {
-    "path": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/portfolio-sequence.html",
-    "sha256": "8cfd55ed9bc9e4314232f08da0ba5129a6da4b3a1d4ef24f7891a2a99bd3fb2b",
-    "bytes": 762973
+    "path": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/portfolio-sequence.html",
+    "sha256": "581804ebcc03d795e987e4906f6e6c6b92130d7026b0fedfd0b1ff8e38d725fb",
+    "bytes": 762963
   },
   "gates": {
     "validate": "pass",
@@ -28,9 +28,9 @@
     "truncated": false
   },
   "evidence": {
-    "receipt": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/portfolio-sequence.finalize.json",
-    "summaryReceipt": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/portfolio-sequence.finalize-summary.json",
-    "browserCheckReceipt": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/portfolio-sequence.browser-check.json"
+    "receipt": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/portfolio-sequence.finalize.json",
+    "summaryReceipt": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/portfolio-sequence.finalize-summary.json",
+    "browserCheckReceipt": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/portfolio-sequence.browser-check.json"
   },
   "update": {
     "status": "update_available",
@@ -45,5 +45,5 @@
     "eventKey": "archify@sha256:beaf5f36a6d929fcc8bde223c71ead1480236e4d7345e633d905bf366fa7d1cc"
   },
   "visualReview": "not-requested",
-  "durationMs": 1692
+  "durationMs": 1604
 }

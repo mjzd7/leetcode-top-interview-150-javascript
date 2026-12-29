@@ -3,8 +3,8 @@
   "diagram_type": "sequence",
   "meta": {
     "title": "3D Portfolio — Boot, Prewarm & Context-Loss Recovery",
-    "output": "diagrams/portfolio-sequence.html",
-    "viewBox": [1080, 680],
+    "output": "docs/project-study-guides/diagrams/portfolio-sequence.html",
+    "viewBox": [1080, 690],
     "column_fit": "spread",
     "quality_profile": "showcase",
     "repository": {
@@ -22,32 +22,32 @@
     { "id": "mdos", "type": "frontend", "label": "2D MDos", "sublabel": "fallback OS", "sources": [{ "path": "src/Experience/MDos/MDosDesktop.js", "line": 1, "end_line": 143 }] }
   ],
   "segments": [
-    { "from": 150, "to": 236, "label": "1. Pre-Paint & Capability Gate" },
-    { "from": 242, "to": 410, "label": "2. Two-Phase Load & Zero-Stall Prewarm" },
-    { "from": 416, "to": 558, "label": "3. Runtime Context Loss & Recovery" }
+    { "from": 152, "to": 248, "label": "Pre-Paint" },
+    { "from": 258, "to": 428, "label": "2. Two-Phase Load & Zero-Stall Prewarm" },
+    { "from": 438, "to": 584, "label": "3. Runtime Context Loss & Recovery" }
   ],
   "messages": [
-    { "id": "p1", "from": "html", "to": "boot", "y": 166, "label": "crash count + __TIER__ + 2d/3d", "variant": "security" },
-    { "id": "p2", "from": "html", "to": "boot", "y": 194, "label": "FCP -> preload base + decoders", "variant": "default" },
-    { "id": "p3", "from": "boot", "to": "mdos", "y": 222, "label": "mobile/basic/no-WebGL -> 2D", "variant": "dashed" },
-    { "id": "p4", "from": "boot", "to": "loader", "y": 256, "label": "load base (22 items, 6.81MB)", "variant": "emphasis" },
-    { "id": "p5", "from": "loader", "to": "world", "y": 284, "label": "groupEnd('base') -> core room", "variant": "emphasis" },
-    { "id": "p6", "from": "world", "to": "rend", "y": 312, "label": "precompile final-light proxy", "variant": "default" },
-    { "id": "p7", "from": "loader", "to": "world", "y": 340, "label": "groupEnd('secondary') -> hide new", "variant": "default" },
-    { "id": "p8", "from": "world", "to": "rend", "y": 368, "label": "compileAsync (1 obj/frame) + freeze", "variant": "emphasis" },
-    { "id": "p9", "from": "world", "to": "boot", "y": 396, "label": "__WORLD_FULLY_STREAMED__ = true", "variant": "return" },
-    { "id": "p10", "from": "rend", "to": "world", "y": 432, "label": "webglcontextlost -> preventDefault", "variant": "security" },
-    { "id": "p11", "from": "rend", "to": "world", "y": 460, "label": "tier step-down (one-way)", "variant": "security" },
-    { "id": "p12", "from": "rend", "to": "mdos", "y": 488, "label": "recovery UI / 2D escape hatch", "variant": "dashed" },
-    { "id": "p13", "from": "rend", "to": "world", "y": 516, "label": "restored: CanvasTex + envMap + shadow", "variant": "return" },
-    { "id": "p14", "from": "rend", "to": "boot", "y": 544, "label": "hideRecovery() + resume loop", "variant": "return" }
+    { "id": "p1", "from": "html", "to": "boot", "y": 178, "label": "crash count + __TIER__ + 2d/3d", "variant": "security" },
+    { "id": "p2", "from": "html", "to": "boot", "y": 206, "label": "FCP -> preload base + decoders", "variant": "default" },
+    { "id": "p3", "from": "boot", "to": "mdos", "y": 234, "label": "mobile/basic/no-WebGL -> 2D", "variant": "dashed" },
+    { "id": "p4", "from": "boot", "to": "loader", "y": 276, "label": "load base (22 items, 6.81MB)", "variant": "emphasis" },
+    { "id": "p5", "from": "loader", "to": "world", "y": 304, "label": "groupEnd('base') -> core room", "variant": "emphasis" },
+    { "id": "p6", "from": "world", "to": "rend", "y": 332, "label": "precompile final-light proxy", "variant": "default" },
+    { "id": "p7", "from": "loader", "to": "world", "y": 360, "label": "groupEnd('secondary') -> hide new", "variant": "default" },
+    { "id": "p8", "from": "world", "to": "rend", "y": 388, "label": "compileAsync (1 obj/frame) + freeze", "variant": "emphasis" },
+    { "id": "p9", "from": "world", "to": "boot", "y": 416, "label": "__WORLD_FULLY_STREAMED__ = true", "variant": "return" },
+    { "id": "p10", "from": "rend", "to": "world", "y": 456, "label": "webglcontextlost -> preventDefault", "variant": "security" },
+    { "id": "p11", "from": "rend", "to": "world", "y": 484, "label": "tier step-down (one-way)", "variant": "security" },
+    { "id": "p12", "from": "rend", "to": "mdos", "y": 512, "label": "recovery UI / 2D escape hatch", "variant": "dashed" },
+    { "id": "p13", "from": "rend", "to": "world", "y": 540, "label": "restored: CanvasTex + envMap + shadow", "variant": "return" },
+    { "id": "p14", "from": "rend", "to": "boot", "y": 568, "label": "hideRecovery() + resume loop", "variant": "return" }
   ],
   "activations": [
-    { "participant": "boot", "from": 162, "to": 552, "type": "frontend" },
-    { "participant": "loader", "from": 250, "to": 346, "type": "backend" },
-    { "participant": "world", "from": 278, "to": 524, "type": "backend" },
-    { "participant": "rend", "from": 306, "to": 550, "type": "security" },
-    { "participant": "mdos", "from": 216, "to": 230, "type": "frontend" }
+    { "participant": "boot", "from": 172, "to": 576, "type": "frontend" },
+    { "participant": "loader", "from": 270, "to": 366, "type": "backend" },
+    { "participant": "world", "from": 298, "to": 548, "type": "backend" },
+    { "participant": "rend", "from": 326, "to": 574, "type": "security" },
+    { "participant": "mdos", "from": 228, "to": 242, "type": "frontend" }
   ],
   "cards": [
     { "dot": "cyan", "title": "Crash & Tier Guard", "items": ["sessionStorage mdos_tier_boot counts crashes within 10s; 2 crashes -> basic (2D)", "Software GL (SwiftShader/llvmpipe) auto-downgrades tier"] },

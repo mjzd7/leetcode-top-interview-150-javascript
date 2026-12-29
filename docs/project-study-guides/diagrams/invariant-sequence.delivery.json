@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "4d044fb0-6720-4e93-8fab-016f009bc28c",
+  "status": "current",
+  "command": "deliver",
+  "type": "sequence",
+  "input": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/candidates/invariant-sequence.json",
+  "output": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/invariant-sequence.html",
+  "specification": {
+    "sha256": "08baa4a5a86236bb13f993861201fd08cb7554c7cf1308a6702ec603c7961d90",
+    "bytes": 3960
+  },
+  "artifact": {
+    "sha256": "9b73a91c4a0f5e12fc96cec72102ba81d256b2996527182bab6bbc9e2ce24ba0",
+    "bytes": 761376
+  }
+}

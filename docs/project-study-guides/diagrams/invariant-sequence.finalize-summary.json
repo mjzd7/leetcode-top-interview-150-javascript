@@ -6,14 +6,14 @@
   "type": "sequence",
   "quality": "showcase",
   "specification": {
-    "path": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/candidates/invariant-sequence.json",
-    "sha256": "3fa574f83c93df4bc8f12ef8f84ebc6be67879a117ce561a262a3af9271b4bd9",
-    "bytes": 4001
+    "path": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/candidates/invariant-sequence.json",
+    "sha256": "08baa4a5a86236bb13f993861201fd08cb7554c7cf1308a6702ec603c7961d90",
+    "bytes": 3960
   },
   "artifact": {
-    "path": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/invariant-sequence.html",
-    "sha256": "59bef517d2b81f7997bd03074658fe990b456daad37c12213dd8af511eaef19f",
-    "bytes": 761454
+    "path": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/invariant-sequence.html",
+    "sha256": "9b73a91c4a0f5e12fc96cec72102ba81d256b2996527182bab6bbc9e2ce24ba0",
+    "bytes": 761376
   },
   "gates": {
     "validate": "pass",
@@ -28,9 +28,9 @@
     "truncated": false
   },
   "evidence": {
-    "receipt": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/invariant-sequence.finalize.json",
-    "summaryReceipt": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/invariant-sequence.finalize-summary.json",
-    "browserCheckReceipt": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/invariant-sequence.browser-check.json"
+    "receipt": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/invariant-sequence.finalize.json",
+    "summaryReceipt": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/invariant-sequence.finalize-summary.json",
+    "browserCheckReceipt": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/invariant-sequence.browser-check.json"
   },
   "update": {
     "status": "update_available",
@@ -45,5 +45,5 @@
     "eventKey": "archify@sha256:beaf5f36a6d929fcc8bde223c71ead1480236e4d7345e633d905bf366fa7d1cc"
   },
   "visualReview": "not-requested",
-  "durationMs": 1770
+  "durationMs": 1527
 }

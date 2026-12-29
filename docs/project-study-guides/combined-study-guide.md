@@ -674,3 +674,10 @@ Nothing builds Principal-level credibility faster than proactively naming verifi
 - Live Cloudflare Pages KV/D1 bindings, env vars, and DNS (`wrangler` not installed/authed locally).
 - Runtime GPU draw calls, triangle counts, frame times, and VRAM (`npm run perf:baseline`).
 - Visual screenshot review of the 3 Archify diagrams (automated `finalize` / `browser-check` passed with `0` diagnostics).
+### Live Cloudflare Production Findings (Verified via `cf` CLI)
+- **Active Zone:** `mohitdagar.in` (`642be2a6750159760eb968b729974ec5`, full DNS: `carl.ns.cloudflare.com`, `tiffany.ns.cloudflare.com`).
+- **Live Pages Project:** `mohit-dagar` (`b96c43ac-f4ab-4d1f-91bc-fe6f80df75c1`), domains: `mohit-dagar.pages.dev`, `mohitdagar.in`, `www.mohitdagar.in` (`compatibility_date: 2026-11-10`).
+- **KV Namespace Bound (prod & preview):** `MDOS_NOTES_KV` (`28db5fde49ae4920a30bbbeeccfe0931`).
+- **D1 Databases:** `0` bound.
+- **Secret Env Vars Present (names only):** `OPENAI_API_KEY_1..4`, `OPENAI_BASE_URL_1..4`, `OPENAI_MODEL_1..4`, `WEB3FORMS_ACCESS_KEY`.
+- **⚠ Critical Finding:** **`NOTES_ADMIN_KEY` is NOT configured** in either production or preview on `mohit-dagar`! That means the hardcoded `DEFAULT_ADMIN_KEY = "mdos-curator-2026"` fallback (removed locally in `ad-round8`) is **currently active in production**. Set `NOTES_ADMIN_KEY` in Cloudflare Pages before deploying `ad-round8` so moderation fails closed cleanly.

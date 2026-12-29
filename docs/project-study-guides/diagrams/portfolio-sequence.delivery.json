@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "08d1014e-b6db-46cd-b11b-29b5aeb6dc40",
+  "status": "current",
+  "command": "deliver",
+  "type": "sequence",
+  "input": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/candidates/portfolio-sequence.json",
+  "output": "/Users/mm/orca/projects/LeetCode Solutions Manual/docs/project-study-guides/diagrams/portfolio-sequence.html",
+  "specification": {
+    "sha256": "edee51801b6acb914bd767e83e900f73bbed145ef59a215be737bf8d7ae5133f",
+    "bytes": 4638
+  },
+  "artifact": {
+    "sha256": "581804ebcc03d795e987e4906f6e6c6b92130d7026b0fedfd0b1ff8e38d725fb",
+    "bytes": 762963
+  }
+}

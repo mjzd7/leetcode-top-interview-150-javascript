@@ -26,6 +26,7 @@ const GUIDE_DIRS = [
   { dir: 'docs/fresher-roadmap', category: 'FRESHER ROADMAP', pattern: 'Fresher Roadmap' },
   { dir: 'docs/mid-level-roadmap', category: 'MID-LEVEL ROADMAP', pattern: 'Mid-level Roadmap' },
   { dir: 'docs/system-design', category: 'SYSTEM DESIGN', pattern: 'First-Principles System Design' },
+  { dir: 'docs/project-study-guides', category: 'PROJECT ARCHITECTURES', pattern: 'Production Case Studies · Archify' },
   { dir: 'docs/distributed-systems', category: 'DISTRIBUTED SYSTEMS', pattern: 'First-Principles Distributed Systems' },
   { dir: 'docs/ci-cd', category: 'CI/CD', pattern: 'Continuous Integration & Deployment' },
   { dir: 'docs/git', category: 'GIT', pattern: 'Git & GitHub Internals' },
@@ -125,11 +126,12 @@ const CATEGORY_ORDER = {
   'FRESHER ROADMAP': 3,
   'MID-LEVEL ROADMAP': 4,
   'SYSTEM DESIGN': 6,
-  'DISTRIBUTED SYSTEMS': 7,
-  'CI/CD': 8,
-  'GIT': 9,
-  'INVARIANT ARCHITECTURE': 10,
-  'ADVANCED ALGORITHMS': 11,
+  'PROJECT ARCHITECTURES': 7,
+  'DISTRIBUTED SYSTEMS': 8,
+  'CI/CD': 9,
+  'GIT': 10,
+  'INVARIANT ARCHITECTURE': 11,
+  'ADVANCED ALGORITHMS': 12,
 };
 const orderKey = (name) => (name in CATEGORY_ORDER ? CATEGORY_ORDER[name] : 5);
 curriculum.sort((a, b) => orderKey(a.category) - orderKey(b.category));
@@ -139,6 +141,7 @@ curriculum.sort((a, b) => orderKey(a.category) - orderKey(b.category));
 for (const sourceRoot of [
   path.join(ROOT_DIR, 'Advanced Algorithms'),
   path.join(DOCS_DIR, 'system-design'),
+  path.join(DOCS_DIR, 'project-study-guides'),
   path.join(DOCS_DIR, 'distributed-systems'),
   path.join(DOCS_DIR, 'ci-cd'),
   path.join(DOCS_DIR, 'git'),
