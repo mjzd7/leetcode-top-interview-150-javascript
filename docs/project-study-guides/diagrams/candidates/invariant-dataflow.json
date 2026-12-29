@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "diagram_type": "dataflow",
+  "meta": {
+    "title": "Invariant — Build, Portal, RAG & Judge Data Flow",
+    "output": "diagrams/invariant-dataflow.html",
+    "viewBox": [1080, 580],
+    "quality_profile": "showcase"
+  },
+  "stages": [
+    { "label": "Sources" },
+    { "label": "Build Compile" },
+    { "label": "Artifacts" },
+    { "label": "Runtime" },
+    { "label": "Sinks & State" }
+  ],
+  "nodes": [
+    { "id": "sd_md", "type": "database", "label": "SD Corpus*", "sublabel": "402 resources", "stage": 0, "row": 0, "tag": "uncommitted" },
+    { "id": "dsa_md", "type": "database", "label": "DSA Markdown", "sublabel": "176 guides", "stage": 0, "row": 1, "tag": "Git" },
+    { "id": "tests_src", "type": "database", "label": "Catalog + Tests", "sublabel": "150 meta / 5 pilot", "stage": 0, "row": 2, "tag": "JSON" },
+    { "id": "build_sd", "type": "backend", "label": "build-sd-site", "sublabel": "schema + chunks", "stage": 1, "row": 0 },
+    { "id": "build_dsa", "type": "backend", "label": "build-site.mjs", "sublabel": "+ gen-traces", "stage": 1, "row": 1 },
+    { "id": "bundle_j", "type": "security", "label": "problems.mjs", "sublabel": "codecs + E28", "stage": 1, "row": 2 },
+    { "id": "sd_data", "type": "cloud", "label": "SD Chunks + Index", "sublabel": "6.3MB + 400KB idx", "stage": 2, "row": 0 },
+    { "id": "portal_data", "type": "cloud", "label": "Portal JS/JSON", "sublabel": "3.1MB + 1.9MB heads", "stage": 2, "row": 1 },
+    { "id": "rag_idx", "type": "database", "label": "guide-index*.json", "sublabel": "4.6MB server RAG", "stage": 2, "row": 2, "tag": "includeFiles" },
+    { "id": "browser", "type": "frontend", "label": "Browser + SW", "sublabel": "DryRun + Worker", "stage": 3, "row": 0 },
+    { "id": "chat_api", "type": "backend", "label": "/api/chat", "sublabel": "sanitize + tiktoken", "stage": 3, "row": 1 },
+    { "id": "sandbox", "type": "security", "label": "QuickJS-WASM", "sublabel": "16MB / 3s limit", "stage": 3, "row": 2 },
+    { "id": "ls_sink", "type": "database", "label": "localStorage", "sublabel": "progress + threads", "stage": 4, "row": 0 },
+    { "id": "llm_sink", "type": "external", "label": "LLM / Tavily", "sublabel": "SSE tokens", "stage": 4, "row": 1 },
+    { "id": "kv_sink", "type": "database", "label": "Upstash KV", "sublabel": "RL + pass set", "stage": 4, "row": 2 }
+  ],
+  "flows": [
+    { "id": "sd-compile", "from": "sd_md", "to": "build_sd", "label": "SD schema", "classification": "build input", "variant": "default" },
+    { "id": "dsa-compile", "from": "dsa_md", "to": "build_dsa", "label": "markdown", "classification": "build input", "variant": "emphasis" },
+    { "id": "judge-compile", "from": "tests_src", "to": "bundle_j", "label": "wire specs", "classification": "pilot tests", "variant": "security" },
+    { "id": "sd-to-chunks", "from": "build_sd", "to": "sd_data", "label": "8 lazy chunks", "classification": "static JSON", "variant": "default" },
+    { "id": "dsa-to-portal", "from": "build_dsa", "to": "portal_data", "label": "curriculum", "classification": "static JS", "variant": "emphasis", "route": "straight", "labelAt": [408, 248] },
+    { "id": "dsa-to-rag", "from": "build_dsa", "to": "rag_idx", "label": "RAG index", "classification": "server JSON", "variant": "dashed" },
+    { "id": "bundle-sandbox", "from": "bundle_j", "to": "sandbox", "label": "JS driver", "classification": "untrusted code", "variant": "security", "route": "bottom-channel", "channelY": 500 },
+    { "id": "sd-browser", "from": "sd_data", "to": "browser", "label": "SWR fetch", "classification": "offline cache", "variant": "default", "route": "straight", "labelAt": [637.5, 134] },
+    { "id": "portal-browser", "from": "portal_data", "to": "browser", "label": "CDN GET", "classification": "public static", "variant": "emphasis" },
+    { "id": "rag-chat", "from": "rag_idx", "to": "chat_api", "label": "term sets", "classification": "cold-start read", "variant": "dashed" },
+    { "id": "browser-chat", "from": "browser", "to": "chat_api", "label": "40K ctx", "classification": "user input", "variant": "security", "fromSide": "bottom", "toSide": "top", "labelAt": [745, 206] },
+    { "id": "browser-ls", "from": "browser", "to": "ls_sink", "label": "drafts / chat", "classification": "client state", "variant": "default" },
+    { "id": "chat-llm", "from": "chat_api", "to": "llm_sink", "label": "fenced prompt", "classification": "API egress", "variant": "emphasis", "route": "straight", "labelAt": [852.5, 248] },
+    { "id": "chat-kv", "from": "chat_api", "to": "kv_sink", "label": "RL counters", "classification": "quota state", "variant": "security" },
+    { "id": "sandbox-kv", "from": "sandbox", "to": "kv_sink", "label": "pass slug", "classification": "best-effort", "variant": "dashed", "route": "straight", "labelAt": [852, 412] }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Denormalized Read Artifacts", "items": ["Normalized Markdown compiles once at build time into read-optimized JS/JSON", "Full 34.3 MiB golden traces stay in CI; only 1.9 MB heads ship to browsers"] },
+    { "dot": "rose", "title": "Security Transformations", "items": ["pageContext is scrubbed & fenced before entering chat system prompt", "QuickJS returns __VERDICT__ out-of-band so stdout spam cannot corrupt grading"] },
+    { "dot": "amber", "title": "State & Drift Notes", "items": ["Repo: main-2 c7892c3c + local SD V4.2 tree (*); build:deploy skips build:sd", "recordPass() uses non-atomic GET->SET in Upstash KV (SADD recommended)"] }
+  ]
+}

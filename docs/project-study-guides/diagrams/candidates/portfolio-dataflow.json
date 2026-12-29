@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "diagram_type": "dataflow",
+  "meta": {
+    "title": "3D Portfolio — Asset, Render & RAG Data Flow",
+    "output": "diagrams/portfolio-dataflow.html",
+    "viewBox": [1080, 580],
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/mjzd7/My-3D-Room-Portfolio.git",
+      "provider": "github",
+      "revision": "e28b3edce8b05c7937bdc49ad31a9629c46e4753"
+    }
+  },
+  "stages": [
+    { "label": "Authoring" },
+    { "label": "Webpack Build" },
+    { "label": "CF Edge CDN" },
+    { "label": "Client Decode" },
+    { "label": "GPU / API Sink" }
+  ],
+  "nodes": [
+    { "id": "glb_src", "type": "database", "label": "3D & Media Assets", "sublabel": "60.55 MB static/", "stage": 0, "row": 0, "tag": "GLB/KTX2/MP3" },
+    { "id": "facts_src", "type": "database", "label": "Portfolio Facts", "sublabel": "16 case studies", "stage": 0, "row": 1 },
+    { "id": "app_src", "type": "frontend", "label": "src/ + GLSL", "sublabel": "337 JS / 10 GLSL", "stage": 0, "row": 2 },
+    { "id": "wp_hints", "type": "backend", "label": "Early3DHintsPlugin", "sublabel": "size-sorted base", "stage": 1, "row": 0, "sources": [{ "path": "bundler/webpack.common.js", "line": 60, "end_line": 96 }] },
+    { "id": "decoders", "type": "cloud", "label": "Self-Hosted WASM", "sublabel": "Draco + Basis 0.86MB", "stage": 1, "row": 1 },
+    { "id": "wp_split", "type": "backend", "label": "Webpack splitChunks", "sublabel": "three / mdos / rag", "stage": 1, "row": 2, "sources": [{ "path": "bundler/webpack.prod.js", "line": 1, "end_line": 104 }] },
+    { "id": "edge_html", "type": "cloud", "label": "HTML + _redirects", "sublabel": "must-revalidate", "stage": 2, "row": 0 },
+    { "id": "edge_bin", "type": "cloud", "label": "Edge Binaries", "sublabel": ".glb x-protobuf", "stage": 2, "row": 1, "sources": [{ "path": "static/_headers", "line": 109, "end_line": 119 }] },
+    { "id": "edge_js", "type": "cloud", "label": "Hashed Chunks", "sublabel": "1yr immutable", "stage": 2, "row": 2 },
+    { "id": "rag_eng", "type": "security", "label": "MultiRagEngine", "sublabel": "NDA regex redact", "stage": 3, "row": 0, "sources": [{ "path": "src/os/rag/MultiRagEngine.js", "line": 26, "end_line": 108 }] },
+    { "id": "model_mgr", "type": "frontend", "label": "ModelManager", "sublabel": "KTX2->JPG / Draco", "stage": 3, "row": 1, "sources": [{ "path": "src/scene/ModelManager.js", "line": 68, "end_line": 174 }] },
+    { "id": "pref_router", "type": "frontend", "label": "Renderer + CSS3D", "sublabel": "planar matrix3d", "stage": 3, "row": 2, "sources": [{ "path": "src/Experience/Renderer.js", "line": 119, "end_line": 176 }] },
+    { "id": "edge_api", "type": "backend", "label": "Edge APIs", "sublabel": "RAG / Contact / KV", "stage": 4, "row": 0 },
+    { "id": "gpu_vram", "type": "database", "label": "WebGL2 VRAM", "sublabel": "AgX + frozen shadow", "stage": 4, "row": 1 },
+    { "id": "dom_ui", "type": "frontend", "label": "Screen / 2D DOM", "sublabel": "MDos windows", "stage": 4, "row": 2 }
+  ],
+  "flows": [
+    { "id": "f1", "from": "glb_src", "to": "wp_hints", "label": "assets.js", "classification": "manifest", "variant": "emphasis", "route": "straight" },
+    { "id": "f3", "from": "facts_src", "to": "wp_split", "label": "rag-corpus", "classification": "async chunk", "variant": "dashed" },
+    { "id": "f2", "from": "app_src", "to": "wp_split", "label": "JS + GLSL", "classification": "source", "variant": "default", "route": "straight", "labelAt": [207.5, 408] },
+    { "id": "f6", "from": "wp_hints", "to": "edge_html", "label": "preload tags", "classification": "HTML inject", "variant": "dashed", "route": "straight", "labelAt": [422.5, 134] },
+    { "id": "f4", "from": "wp_hints", "to": "edge_bin", "label": "static copy", "classification": "GLB/KTX2", "variant": "emphasis" },
+    { "id": "f7", "from": "decoders", "to": "edge_bin", "label": "WASM files", "classification": "decoder", "variant": "default", "route": "straight", "labelAt": [422.5, 294] },
+    { "id": "f5", "from": "wp_split", "to": "edge_js", "label": "contenthash", "classification": "JS/CSS", "variant": "emphasis", "route": "straight" },
+    { "id": "f10", "from": "edge_html", "to": "rag_eng", "label": "2D shell", "classification": "first paint", "variant": "default", "route": "straight" },
+    { "id": "f8", "from": "edge_bin", "to": "model_mgr", "label": "base 6.81MB", "classification": "compressed GLB", "variant": "emphasis", "route": "straight" },
+    { "id": "f9", "from": "edge_js", "to": "pref_router", "label": "experience-3d", "classification": "lazy JS", "variant": "default", "route": "straight" },
+    { "id": "f14", "from": "rag_eng", "to": "edge_api", "label": "redacted ctx", "classification": "<=4.2K chars", "variant": "security", "route": "straight" },
+    { "id": "f11", "from": "model_mgr", "to": "gpu_vram", "label": "2 tex/frame", "classification": "stagger upload", "variant": "emphasis", "route": "straight", "labelAt": [852.5, 248] },
+    { "id": "f12", "from": "pref_router", "to": "gpu_vram", "label": "AgX draw", "classification": "frame loop", "variant": "emphasis" },
+    { "id": "f13", "from": "pref_router", "to": "dom_ui", "label": "matrix3d CSS", "classification": "culled DOM", "variant": "default", "route": "straight", "labelAt": [852, 412] }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "VRAM & Compression Wins", "items": ["KTX2 Basis cuts 1K texture VRAM ~4-8x vs RGBA PNG/JPEG", "transmission > 0 downgraded to transparent opacity <= 0.28 in ModelManager"] },
+    { "dot": "amber", "title": "Known Asset Defects", "items": ["src/index.html preloads room.glb (4.1 KB) with zero runtime consumer", "trophy-x.glb is duplicated identically in static/models/ and case-studies/sol/"] },
+    { "dot": "rose", "title": "Security Data Boundary", "items": ["MultiRagEngine redacts revenue/salary/profit figures before calling /api/rag", "dist/ sizes unverified on disk (read-only audit did not emit build)"] }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Invariant — Complete System Architecture",
+    "output": "diagrams/invariant-architecture.html",
+    "quality_profile": "showcase"
+  },
+  "components": [
+    { "id": "corpus", "type": "database", "label": "Markdown Corpus", "sublabel": "176 DSA + 402 SD*", "pos": [40, 60], "size": [165, 62], "tag": "Git source of truth" },
+    { "id": "builder", "type": "backend", "label": "Build Scripts", "sublabel": "build-site / build-sd*", "pos": [290, 60], "size": [170, 62] },
+    { "id": "bundles", "type": "cloud", "label": "Static Artifacts", "sublabel": "JS, JSON, SW, traces", "pos": [555, 60], "size": [170, 62], "tag": "No runtime DB" },
+    { "id": "users", "type": "external", "label": "Browser Client", "sublabel": "Portal + SW + localStorage", "pos": [40, 260], "size": [175, 66] },
+    { "id": "cdn", "type": "cloud", "label": "Vercel / GH CDN", "sublabel": "docs/ static edge", "pos": [295, 260], "size": [165, 66] },
+    { "id": "chat", "type": "backend", "label": "POST /api/chat", "sublabel": "SSE proxy (60s max)", "pos": [555, 260], "size": [170, 66], "tag": "52s budget" },
+    { "id": "rag", "type": "database", "label": "RAG Indexes", "sublabel": "guide-index*.json 4.6MB", "pos": [555, 160], "size": [170, 56] },
+    { "id": "llm", "type": "external", "label": "LLM + Tavily", "sublabel": "Key pool + web search", "pos": [835, 260], "size": [165, 66] },
+    { "id": "judge", "type": "security", "label": "POST /api/judge/run", "sublabel": "QuickJS-WASM (5 pilot)", "pos": [555, 390], "size": [175, 66], "tag": "16MB / 3s cap" },
+    { "id": "auth", "type": "security", "label": "/api/auth/*", "sublabel": "GitHub OAuth + HS256", "pos": [295, 390], "size": [165, 66], "tag": "SESSION_EPOCH" },
+    { "id": "github", "type": "external", "label": "GitHub OAuth", "sublabel": "read:user + /user", "pos": [40, 390], "size": [170, 66] },
+    { "id": "kv", "type": "database", "label": "Upstash Redis KV", "sublabel": "RL + user progress", "pos": [835, 390], "size": [165, 66] }
+  ],
+  "boundaries": [
+    { "kind": "region", "label": "Build-Time Compilation (Node >=20 ESM)", "wraps": ["corpus", "builder", "bundles"] },
+    { "kind": "region", "label": "Vercel Platform (CDN + Serverless /api/*)", "wraps": ["cdn", "chat", "rag", "judge", "auth"] },
+    { "kind": "security-group", "label": "Auth & Sandbox Trust Boundary", "wraps": ["auth", "judge"] }
+  ],
+  "connections": [
+    { "id": "corpus-build", "from": "corpus", "to": "builder", "label": "parse", "variant": "emphasis" },
+    { "id": "build-bundles", "from": "builder", "to": "bundles", "label": "emit", "variant": "emphasis" },
+    { "id": "bundles-cdn", "from": "bundles", "to": "cdn", "label": "deploy docs/", "variant": "dashed" },
+    { "id": "bundles-rag", "from": "bundles", "to": "rag", "label": "includeFiles", "variant": "dashed" },
+    { "id": "user-cdn", "from": "users", "to": "cdn", "label": "GET assets", "variant": "emphasis" },
+    { "id": "cdn-chat", "from": "cdn", "to": "chat", "label": "POST SSE", "variant": "emphasis" },
+    { "id": "chat-rag", "from": "chat", "to": "rag", "label": "search_guides" },
+    { "id": "chat-llm", "from": "chat", "to": "llm", "label": "stream + tools", "variant": "emphasis" },
+    { "id": "chat-kv", "from": "chat", "to": "kv", "label": "rate limit", "variant": "security" },
+    { "id": "user-auth", "from": "users", "to": "auth", "label": "cookie sid", "variant": "security" },
+    { "id": "auth-gh", "from": "auth", "to": "github", "label": "OAuth", "variant": "security" },
+    { "id": "auth-judge", "from": "auth", "to": "judge", "label": "401 guard", "variant": "security" },
+    { "id": "judge-kv", "from": "judge", "to": "kv", "label": "recordPass", "variant": "dashed" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Static-First Core", "items": ["Repo: main-2 c7892c3c + uncommitted local SD V4.2 tree (*)", "Zero SQL DB: Git Markdown compiles to curriculum-data.js (3.1 MB) and sd-chunks (6.3 MB)*", "Service Worker uses Cache-First shell and SWR for /sd-chunks/*.json"] },
+    { "dot": "emerald", "title": "Thin Serverless Sidecars", "items": ["/api/chat runs 60s SSE with 10s heartbeat, 52s budget, 3 tool rounds", "Upstash Redis + memory floor enforces 5/min IP, 20/min user, 300/24h IP", "Key pool rotation retries 401/403/429 once on OPENAI_API_KEYS"] },
+    { "dot": "rose", "title": "Security & Known Gaps", "items": ["QuickJS-WASM isolates 5 pilot judge problems (16 MB RAM, 3s interrupt)", "Three-layer prompt-injection defense + WHATWG SSRF guard on fetch_page", "Gaps: judge limiter is in-memory only, CSP is Report-Only, CI timed out 30m+"] }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "3D Portfolio — Dual-Mode System Architecture",
+    "output": "diagrams/portfolio-architecture.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/mjzd7/My-3D-Room-Portfolio.git",
+      "provider": "github",
+      "revision": "e28b3edce8b05c7937bdc49ad31a9629c46e4753"
+    }
+  },
+  "components": [
+    { "id": "browser", "type": "external", "label": "Visitor Browser", "sublabel": "Desktop / Mobile / A11y", "pos": [40, 230], "size": [165, 64] },
+    { "id": "cf_edge", "type": "cloud", "label": "Cloudflare Edge", "sublabel": "_headers + _redirects", "pos": [290, 230], "size": [165, 64], "tag": "301 + Brotli .glb", "sources": [{ "path": "static/_headers", "line": 1, "end_line": 119 }, { "path": "functions/_middleware.js", "line": 1, "end_line": 16 }] },
+    { "id": "router", "type": "frontend", "label": "Pre-Paint Router", "sublabel": "tier, lite, 2d vs 3d", "pos": [545, 230], "size": [165, 64], "tag": "crash marker", "sources": [{ "path": "src/index.html", "line": 102, "end_line": 368 }, { "path": "src/script.js", "line": 34, "end_line": 148 }] },
+    { "id": "mdos_2d", "type": "frontend", "label": "2D MDos Desktop", "sublabel": "Windowed OS + Fallback", "pos": [545, 70], "size": [170, 64], "tag": "0 WebGL bytes", "sources": [{ "path": "src/Experience/MDos/MDosDesktop.js", "line": 1, "end_line": 143 }] },
+    { "id": "studio_3d", "type": "frontend", "label": "3D Studio Engine", "sublabel": "Three.js AgX + 3x CSS3D", "pos": [820, 230], "size": [180, 64], "tag": "7.67MB base", "sources": [{ "path": "src/Experience/Experience.js", "line": 1, "end_line": 231 }, { "path": "src/Experience/Renderer.js", "line": 1, "end_line": 181 }] },
+    { "id": "rag_api", "type": "backend", "label": "POST /api/rag", "sublabel": "4-slot LLM failover", "pos": [290, 410], "size": [165, 62], "sources": [{ "path": "functions/api/rag.js", "line": 1, "end_line": 315 }] },
+    { "id": "contact_api", "type": "backend", "label": "POST /api/contact", "sublabel": "Web3Forms fallback", "pos": [545, 410], "size": [170, 62], "sources": [{ "path": "functions/api/contact.js", "line": 1, "end_line": 176 }] },
+    { "id": "notes_api", "type": "backend", "label": "/api/notes CRUD", "sublabel": "160-note guestbook", "pos": [825, 410], "size": [170, 62], "sources": [{ "path": "functions/api/notes.js", "line": 1, "end_line": 389 }] },
+    { "id": "llm_ext", "type": "external", "label": "LLM Providers", "sublabel": "Gemini / OpenAI-compat", "pos": [290, 545], "size": [165, 58] },
+    { "id": "web3_ext", "type": "external", "label": "Web3Forms API", "sublabel": "api.web3forms.com", "pos": [545, 545], "size": [170, 58] },
+    { "id": "cf_kv", "type": "database", "label": "MDOS_NOTES_KV", "sublabel": "single key + mem fallback", "pos": [825, 545], "size": [170, 58], "sources": [{ "path": "functions/api/notes.js", "line": 16, "end_line": 40 }] }
+  ],
+  "boundaries": [
+    { "kind": "region", "label": "Cloudflare Pages (mohit-dagar / mohitdagar.in)", "wraps": ["cf_edge", "rag_api", "contact_api", "notes_api", "cf_kv"] },
+    { "kind": "security-group", "label": "Client Runtime (Webpack 5 Split Chunks)", "wraps": ["router", "mdos_2d", "studio_3d"] }
+  ],
+  "connections": [
+    { "id": "b-edge", "from": "browser", "to": "cf_edge", "label": "HTTPS", "variant": "emphasis" },
+    { "id": "edge-router", "from": "cf_edge", "to": "router", "label": "HTML + assets", "variant": "emphasis" },
+    { "id": "router-2d", "from": "router", "to": "mdos_2d", "label": "mobile/basic/fallback", "variant": "dashed" },
+    { "id": "router-3d", "from": "router", "to": "studio_3d", "label": "desktop WebGL2", "variant": "emphasis" },
+    { "id": "handoff-2d-3d", "from": "mdos_2d", "to": "studio_3d", "label": "idle prefetch", "variant": "dashed" },
+    { "id": "router-rag", "from": "router", "to": "rag_api", "label": "POST /api/rag", "variant": "security" },
+    { "id": "router-contact", "from": "router", "to": "contact_api", "label": "fallback JSON", "variant": "dashed" },
+    { "id": "router-notes", "from": "router", "to": "notes_api", "label": "CRUD", "variant": "default" },
+    { "id": "rag-llm", "from": "rag_api", "to": "llm_ext", "label": "6.5s timeout", "variant": "emphasis" },
+    { "id": "contact-web3", "from": "contact_api", "to": "web3_ext", "label": "proxy submit", "variant": "default" },
+    { "id": "notes-kv", "from": "notes_api", "to": "cf_kv", "label": "GET/PUT JSON", "variant": "default" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Dual-Mode Delivery", "items": ["Same MDos DOM runs standalone in 2D and inside 3 CSS3DRenderer planes in 3D", "Mobile, basic tier, reduced-motion, and WebGL failure skip 7.67 MB 3D boot"] },
+    { "dot": "emerald", "title": "Edge Optimizations", "items": ["static/_headers serves .glb as application/x-protobuf for CF Brotli compression", "1yr immutable cache for hashed chunks & binaries; must-revalidate for HTML"] },
+    { "dot": "rose", "title": "Verified Risks", "items": ["Missing CSP & X-Frame-Options headers; 102 .innerHTML assignments in src/", "Hardcoded DEFAULT_ADMIN_KEY fallback in functions/api/notes.js:16", "Per-isolate rate limiters & single-key KV race under concurrent guestbook writes"] }
+  ]
+}

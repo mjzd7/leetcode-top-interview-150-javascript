@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "dataflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/candidates/invariant-dataflow.json",
+    "sha256": "ce6901cc3ea6ac10fb4767f697e660f4bc919a2e1689b35d2855c6c3a7abcacb",
+    "bytes": 5535
+  },
+  "artifact": {
+    "path": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/invariant-dataflow.html",
+    "sha256": "643feb7e0a5ffb0a63648cf9cc9ad0bd5be5463e6cd171b33cfdc20ebb362964",
+    "bytes": 772437
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/invariant-dataflow.finalize.json",
+    "summaryReceipt": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/invariant-dataflow.finalize-summary.json",
+    "browserCheckReceipt": "/Users/mm/orca/workspaces/LeetCode Solutions Manual/main-2/docs/project-study-guides/diagrams/invariant-dataflow.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.0.1",
+    "availableVersion": "3.5.0",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.5.0",
+    "severity": "normal",
+    "checkedAt": "2026-12-29T20:26:07.939Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.0.1 → 3.5.0. A previous check at 2026-12-29T20:26:07.939Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.5.0. The installed Skill has not changed; ask to snooze or ignore this reminder.",
+    "eventKey": "archify@sha256:beaf5f36a6d929fcc8bde223c71ead1480236e4d7345e633d905bf366fa7d1cc"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 1426,
+  "visualReviewRecommendation": {
+    "action": "inspect-route-readability",
+    "signals": {
+      "routesOverSuggestedStretch": 1
+    },
+    "reason": "Automated gates passed, but crossings or detours still need perceptual review before claiming visual quality.",
+    "affectedRoutes": {
+      "crossings": [],
+      "detours": [
+        {
+          "relationship": {
+            "id": "bundle-sandbox",
+            "from": "bundle_j",
+            "to": "sandbox",
+            "label": "JS driver",
+            "collectionIndex": 6,
+            "artifactIndex": 7
+          },
+          "bends": 2,
+          "stretch": 1.723,
+          "directCorridorBlockers": [
+            {
+              "id": "rag_idx",
+              "label": "guide-index*.json",
+              "box": [
+                474,
+                356,
+                112,
+                58
+              ]
+            }
+          ]
+        }
+      ],
+      "truncated": false
+    },
+    "repair": "Trace these relationships at the desktop viewport. For Architecture, use references/architecture-layout-repair.md: reflow a blocked main path or tangled connected scene, and repair an isolated defect locally only when the surrounding composition is accepted. Preserve all semantic content and user-fixed geometry. Rerun finalize once after the edit."
+  }
+}
